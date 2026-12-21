@@ -109,7 +109,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  X-axis: [Tickets]",
+                    "value": "  X-axis: [Tickets (05)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -120,7 +120,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Tooltips: [Share of Product Tickets]",
+                    "value": "  Tooltips: [Share of Product Tickets (05)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -143,7 +143,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Tickets =",
+                    "value": "Tickets (05) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -168,7 +168,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Share of Product Tickets =",
+                    "value": "Share of Product Tickets (05) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -181,7 +181,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    DIVIDE ( [Tickets], CALCULATE ( [Tickets], REMOVEFILTERS ( v05_PctStackedBar_SupportTickets[Priority], v05_PctStackedBar_SupportTickets[PriorityOrder] ) ) )",
+                    "value": "    DIVIDE ( [Tickets (05)], CALCULATE ( [Tickets (05)], REMOVEFILTERS ( v05_PctStackedBar_SupportTickets[Priority], v05_PctStackedBar_SupportTickets[PriorityOrder] ) ) )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

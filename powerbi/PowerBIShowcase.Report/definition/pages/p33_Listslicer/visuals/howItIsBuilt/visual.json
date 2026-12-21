@@ -98,7 +98,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Chart: X-axis SalesMonth, Y-axis [Total Sales]",
+                    "value": "  Chart: X-axis SalesMonth, Y-axis [Total Sales (33)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -121,7 +121,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Sales =",
+                    "value": "Total Sales (33) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

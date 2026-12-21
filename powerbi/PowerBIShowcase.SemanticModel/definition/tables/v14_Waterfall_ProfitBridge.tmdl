@@ -1,13 +1,13 @@
 table v14_Waterfall_ProfitBridge
 	lineageTag: 85096d79-6adc-d20f-048b-83ef54c5196f
 
-	measure 'Total Amount' = SUM ( v14_Waterfall_ProfitBridge[Amount] )
+	measure 'Total Amount (14)' = SUM ( v14_Waterfall_ProfitBridge[Amount] )
 		formatString: "£"#,0;-"£"#,0
-		lineageTag: 99abb413-1db8-9c19-9f12-9e57a38594fa
+		lineageTag: 51d4edd8-9027-a0be-2b2c-e9306ae22a34
 
-	measure 'Net Profit' = CALCULATE ( [Total Amount], REMOVEFILTERS ( v14_Waterfall_ProfitBridge ) )
+	measure 'Net Profit (14)' = CALCULATE ( [Total Amount (14)], REMOVEFILTERS ( v14_Waterfall_ProfitBridge ) )
 		formatString: "£"#,0;-"£"#,0
-		lineageTag: 910427a5-f986-d8bc-f4fc-55d44850db32
+		lineageTag: 8f9a07ec-41ea-972d-58cd-d40d8fbf1503
 
 	column StepOrder
 		dataType: int64

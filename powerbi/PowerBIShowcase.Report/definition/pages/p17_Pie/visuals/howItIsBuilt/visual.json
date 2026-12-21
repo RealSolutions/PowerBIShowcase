@@ -98,7 +98,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Values: [Claimed Amount]",
+                    "value": "  Values: [Claimed Amount (17)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -121,7 +121,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Claimed Amount =",
+                    "value": "Claimed Amount (17) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

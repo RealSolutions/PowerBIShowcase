@@ -1,9 +1,9 @@
 table v33_ListSlicer_StoreSales
 	lineageTag: ab1bfd5e-d342-7508-aa50-aebf1d5ec48d
 
-	measure 'Total Sales' = SUM ( v33_ListSlicer_StoreSales[Sales] )
+	measure 'Total Sales (33)' = SUM ( v33_ListSlicer_StoreSales[Sales] )
 		formatString: "£"#,0
-		lineageTag: 2b1c686c-9965-f882-c7a6-f24da4860be0
+		lineageTag: 82b5ab65-eb9f-be12-08bd-d833a35ca0e5
 
 	column Id
 		dataType: int64

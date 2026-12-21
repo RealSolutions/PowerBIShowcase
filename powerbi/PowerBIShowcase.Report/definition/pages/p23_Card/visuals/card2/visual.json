@@ -23,11 +23,12 @@
                       "Entity": "v23_Card_Orders"
                     }
                   },
-                  "Property": "Order Count"
+                  "Property": "Order Count (23)"
                 }
               },
-              "queryRef": "v23_Card_Orders.Order Count",
-              "nativeQueryRef": "Order Count"
+              "queryRef": "v23_Card_Orders.Order Count (23)",
+              "nativeQueryRef": "Order Count (23)",
+              "displayName": "Order Count"
             }
           ]
         }

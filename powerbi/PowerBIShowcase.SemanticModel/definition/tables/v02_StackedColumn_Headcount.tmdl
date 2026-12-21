@@ -1,9 +1,9 @@
 table v02_StackedColumn_Headcount
 	lineageTag: e3f50a83-f46c-9151-eef8-ff51b552060f
 
-	measure Headcount = COUNTROWS ( v02_StackedColumn_Headcount )
+	measure 'Headcount (02)' = COUNTROWS ( v02_StackedColumn_Headcount )
 		formatString: #,0
-		lineageTag: fb0b7c1c-3f61-1ab3-d31a-d81744dd6f21
+		lineageTag: b5cb0b4d-7edf-200e-2839-dbaf7cce18ef
 
 	column Id
 		dataType: int64

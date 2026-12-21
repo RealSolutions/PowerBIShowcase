@@ -1,13 +1,13 @@
 table v24_KPI_MonthlyRevenue
 	lineageTag: 87126480-55bb-68b9-075c-3f846e7fde40
 
-	measure 'Total Revenue' = SUM ( v24_KPI_MonthlyRevenue[Revenue] )
+	measure 'Total Revenue (24)' = SUM ( v24_KPI_MonthlyRevenue[Revenue] )
 		formatString: "£"#,0
-		lineageTag: 0933a6dd-6d1c-81d4-5c8d-23dcd676e2df
+		lineageTag: a2c9f3e3-f66c-ed9f-c7b1-8b8d105514a0
 
-	measure 'Revenue Goal' = SUM ( v24_KPI_MonthlyRevenue[RevenueGoal] )
+	measure 'Revenue Goal (24)' = SUM ( v24_KPI_MonthlyRevenue[RevenueGoal] )
 		formatString: "£"#,0
-		lineageTag: 62c1a999-b9c7-8e38-4e00-ae298ffe68fd
+		lineageTag: eb594b23-a289-4e6f-c2d0-d33a7f50fc66
 
 	column RevenueMonth
 		dataType: dateTime

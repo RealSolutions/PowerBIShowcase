@@ -99,7 +99,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Value: [Sales To Date]",
+                    "value": "  Value: [Sales To Date (22)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -110,7 +110,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Minimum value: [Gauge Min]",
+                    "value": "  Minimum value: [Gauge Min (22)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -121,7 +121,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Maximum value: [Gauge Max]",
+                    "value": "  Maximum value: [Gauge Max (22)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -132,7 +132,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Target value: [Sales Target]",
+                    "value": "  Target value: [Sales Target (22)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -143,7 +143,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Card: [% of Target]",
+                    "value": "  Card: [% of Target (22)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -166,7 +166,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Sales To Date =",
+                    "value": "Sales To Date (22) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -191,7 +191,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Sales Target =",
+                    "value": "Sales Target (22) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -216,7 +216,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Gauge Min =",
+                    "value": "Gauge Min (22) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -241,7 +241,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Gauge Max =",
+                    "value": "Gauge Max (22) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -254,7 +254,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    [Sales Target] * 1.25",
+                    "value": "    [Sales Target (22)] * 1.25",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -266,7 +266,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "% of Target =",
+                    "value": "% of Target (22) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -279,7 +279,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    DIVIDE ( [Sales To Date], [Sales Target] )",
+                    "value": "    DIVIDE ( [Sales To Date (22)], [Sales Target (22)] )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

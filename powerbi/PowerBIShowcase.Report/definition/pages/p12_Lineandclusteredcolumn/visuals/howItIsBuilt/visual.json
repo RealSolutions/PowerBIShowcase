@@ -98,7 +98,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Column y-axis: [Total Revenue], [Total Cost]",
+                    "value": "  Column y-axis: [Total Revenue (12)], [Total Cost (12)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -109,7 +109,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Line y-axis: [Gross Margin %] (secondary axis)",
+                    "value": "  Line y-axis: [Gross Margin % (12)] (secondary axis)",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -132,7 +132,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Revenue =",
+                    "value": "Total Revenue (12) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -157,7 +157,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Cost =",
+                    "value": "Total Cost (12) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -182,7 +182,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Gross Margin % =",
+                    "value": "Gross Margin % (12) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -195,7 +195,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    DIVIDE ( [Total Revenue] - [Total Cost], [Total Revenue] )",
+                    "value": "    DIVIDE ( [Total Revenue (12)] - [Total Cost (12)], [Total Revenue (12)] )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

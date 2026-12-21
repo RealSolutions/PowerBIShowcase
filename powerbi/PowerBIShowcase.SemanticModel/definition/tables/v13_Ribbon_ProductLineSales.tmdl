@@ -1,13 +1,13 @@
 table v13_Ribbon_ProductLineSales
 	lineageTag: 08415745-b84b-538f-5603-0bffcdd9fa4d
 
-	measure 'Total Sales' = SUM ( v13_Ribbon_ProductLineSales[Sales] )
+	measure 'Total Sales (13)' = SUM ( v13_Ribbon_ProductLineSales[Sales] )
 		formatString: "£"#,0
-		lineageTag: 976394fc-d6cb-c979-7668-8aaf48508b4f
+		lineageTag: 98dcc9f9-7d69-446c-a1fc-8e39608ea6a8
 
-	measure 'Sales Rank' = IF ( HASONEVALUE ( v13_Ribbon_ProductLineSales[ProductLine] ), RANKX ( ALLSELECTED ( v13_Ribbon_ProductLineSales[ProductLine] ), [Total Sales] ) )
+	measure 'Sales Rank (13)' = IF ( HASONEVALUE ( v13_Ribbon_ProductLineSales[ProductLine] ), RANKX ( ALLSELECTED ( v13_Ribbon_ProductLineSales[ProductLine] ), [Total Sales (13)] ) )
 		formatString: 0
-		lineageTag: 44caa9e8-f908-499b-d5a0-07a3aa518818
+		lineageTag: b80ad0e3-c915-14cb-90b5-a5ea47116114
 
 	column Id
 		dataType: int64

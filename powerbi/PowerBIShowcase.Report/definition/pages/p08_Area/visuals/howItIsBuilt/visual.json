@@ -87,7 +87,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Top chart  X-axis: OutputMonth, Y-axis: [Output MWh]",
+                    "value": "  Top chart  X-axis: OutputMonth, Y-axis: [Output MWh (08)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -98,7 +98,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Bottom chart  X-axis: OutputMonth, Y-axis: [Cumulative Output MWh]",
+                    "value": "  Bottom chart  X-axis: OutputMonth, Y-axis: [Cumulative Output MWh (08)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -121,7 +121,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Output MWh =",
+                    "value": "Output MWh (08) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -146,7 +146,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Cumulative Output MWh =",
+                    "value": "Cumulative Output MWh (08) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -183,7 +183,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "        CALCULATE ( [Output MWh], FILTER ( ALL ( v08_Area_SolarOutput[OutputMonth] ), v08_Area_SolarOutput[OutputMonth] <= ThisMonth ) )",
+                    "value": "        CALCULATE ( [Output MWh (08)], FILTER ( ALL ( v08_Area_SolarOutput[OutputMonth] ), v08_Area_SolarOutput[OutputMonth] <= ThisMonth ) )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

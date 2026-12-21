@@ -109,7 +109,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Y-axis: [Units Sold]",
+                    "value": "  Y-axis: [Units Sold (06)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -120,7 +120,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Tooltips: [Market Share]",
+                    "value": "  Tooltips: [Market Share (06)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -143,7 +143,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Units Sold =",
+                    "value": "Units Sold (06) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -168,7 +168,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Market Share =",
+                    "value": "Market Share (06) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -181,7 +181,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    DIVIDE ( [Units Sold], CALCULATE ( [Units Sold], REMOVEFILTERS ( v06_PctStackedColumn_MarketShare[Brand] ) ) )",
+                    "value": "    DIVIDE ( [Units Sold (06)], CALCULATE ( [Units Sold (06)], REMOVEFILTERS ( v06_PctStackedColumn_MarketShare[Brand] ) ) )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

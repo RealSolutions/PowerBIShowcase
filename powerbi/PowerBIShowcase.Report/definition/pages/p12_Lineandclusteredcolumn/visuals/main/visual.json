@@ -42,11 +42,12 @@
                       "Entity": "v12_LineClusteredColumn_RevenueCost"
                     }
                   },
-                  "Property": "Total Revenue"
+                  "Property": "Total Revenue (12)"
                 }
               },
-              "queryRef": "v12_LineClusteredColumn_RevenueCost.Total Revenue",
-              "nativeQueryRef": "Total Revenue"
+              "queryRef": "v12_LineClusteredColumn_RevenueCost.Total Revenue (12)",
+              "nativeQueryRef": "Total Revenue (12)",
+              "displayName": "Total Revenue"
             },
             {
               "field": {
@@ -56,11 +57,12 @@
                       "Entity": "v12_LineClusteredColumn_RevenueCost"
                     }
                   },
-                  "Property": "Total Cost"
+                  "Property": "Total Cost (12)"
                 }
               },
-              "queryRef": "v12_LineClusteredColumn_RevenueCost.Total Cost",
-              "nativeQueryRef": "Total Cost"
+              "queryRef": "v12_LineClusteredColumn_RevenueCost.Total Cost (12)",
+              "nativeQueryRef": "Total Cost (12)",
+              "displayName": "Total Cost"
             }
           ]
         },
@@ -74,11 +76,12 @@
                       "Entity": "v12_LineClusteredColumn_RevenueCost"
                     }
                   },
-                  "Property": "Gross Margin %"
+                  "Property": "Gross Margin % (12)"
                 }
               },
-              "queryRef": "v12_LineClusteredColumn_RevenueCost.Gross Margin %",
-              "nativeQueryRef": "Gross Margin %"
+              "queryRef": "v12_LineClusteredColumn_RevenueCost.Gross Margin % (12)",
+              "nativeQueryRef": "Gross Margin % (12)",
+              "displayName": "Gross Margin %"
             }
           ]
         }

@@ -23,11 +23,12 @@
                       "Entity": "v29_DecompTree_Sales"
                     }
                   },
-                  "Property": "Total Sales"
+                  "Property": "Total Sales (29)"
                 }
               },
-              "queryRef": "v29_DecompTree_Sales.Total Sales",
-              "nativeQueryRef": "Total Sales"
+              "queryRef": "v29_DecompTree_Sales.Total Sales (29)",
+              "nativeQueryRef": "Total Sales (29)",
+              "displayName": "Total Sales"
             }
           ]
         },

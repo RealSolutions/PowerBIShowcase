@@ -98,7 +98,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Chart: Product by [Total Sales]",
+                    "value": "  Chart: Product by [Total Sales (32)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -121,7 +121,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Sales =",
+                    "value": "Total Sales (32) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

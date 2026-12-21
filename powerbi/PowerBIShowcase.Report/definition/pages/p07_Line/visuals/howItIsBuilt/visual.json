@@ -98,7 +98,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Y-axis: [Total Visits], [Visits 7 Day Avg]",
+                    "value": "  Y-axis: [Total Visits (07)], [Visits 7 Day Avg (07)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -121,7 +121,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Visits =",
+                    "value": "Total Visits (07) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -146,7 +146,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Visits 7 Day Avg =",
+                    "value": "Visits 7 Day Avg (07) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -207,7 +207,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "            CALCULATE ( [Total Visits] )",
+                    "value": "            CALCULATE ( [Total Visits (07)] )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

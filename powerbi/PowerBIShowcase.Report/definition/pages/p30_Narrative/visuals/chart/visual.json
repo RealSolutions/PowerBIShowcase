@@ -60,11 +60,12 @@
                       "Entity": "v30_Narrative_MonthlySales"
                     }
                   },
-                  "Property": "Total Sales"
+                  "Property": "Total Sales (30)"
                 }
               },
-              "queryRef": "v30_Narrative_MonthlySales.Total Sales",
-              "nativeQueryRef": "Total Sales"
+              "queryRef": "v30_Narrative_MonthlySales.Total Sales (30)",
+              "nativeQueryRef": "Total Sales (30)",
+              "displayName": "Total Sales"
             }
           ]
         }

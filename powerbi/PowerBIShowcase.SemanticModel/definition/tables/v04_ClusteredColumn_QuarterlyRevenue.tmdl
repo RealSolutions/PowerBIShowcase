@@ -1,9 +1,9 @@
 table v04_ClusteredColumn_QuarterlyRevenue
 	lineageTag: fd67427f-2936-4bf3-2877-743ea569b844
 
-	measure 'Total Revenue' = SUM ( v04_ClusteredColumn_QuarterlyRevenue[Revenue] )
+	measure 'Total Revenue (04)' = SUM ( v04_ClusteredColumn_QuarterlyRevenue[Revenue] )
 		formatString: "£"#,0
-		lineageTag: adca04c1-1673-07ff-91cb-7e7b72b4a6be
+		lineageTag: 2d0f22f2-f4d2-5c3f-7356-1dcf83f7cbff
 
 	column Id
 		dataType: int64

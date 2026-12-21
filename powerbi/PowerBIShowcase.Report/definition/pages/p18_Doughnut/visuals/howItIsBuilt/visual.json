@@ -98,7 +98,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Values: [Total Budget]",
+                    "value": "  Values: [Total Budget (18)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -109,7 +109,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  The card in the centre: [Total Budget] (total)",
+                    "value": "  The card in the centre: [Total Budget (18)] (total)",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -132,7 +132,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Budget =",
+                    "value": "Total Budget (18) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

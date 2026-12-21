@@ -60,11 +60,12 @@
                       "Entity": "v02_StackedColumn_Headcount"
                     }
                   },
-                  "Property": "Headcount"
+                  "Property": "Headcount (02)"
                 }
               },
-              "queryRef": "v02_StackedColumn_Headcount.Headcount",
-              "nativeQueryRef": "Headcount"
+              "queryRef": "v02_StackedColumn_Headcount.Headcount (02)",
+              "nativeQueryRef": "Headcount (02)",
+              "displayName": "Headcount"
             }
           ]
         }
@@ -79,7 +80,7 @@
                     "Entity": "v02_StackedColumn_Headcount"
                   }
                 },
-                "Property": "Headcount"
+                "Property": "Headcount (02)"
               }
             },
             "direction": "Descending"

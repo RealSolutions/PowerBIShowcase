@@ -98,7 +98,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Y-axis: [Total Amount]  (+ rises, - falls; Total added automatically)",
+                    "value": "  Y-axis: [Total Amount (14)]  (+ rises, - falls; Total added automatically)",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -121,7 +121,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Amount =",
+                    "value": "Total Amount (14) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -146,7 +146,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Net Profit =",
+                    "value": "Net Profit (14) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -159,7 +159,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    CALCULATE ( [Total Amount], REMOVEFILTERS ( v14_Waterfall_ProfitBridge ) )",
+                    "value": "    CALCULATE ( [Total Amount (14)], REMOVEFILTERS ( v14_Waterfall_ProfitBridge ) )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

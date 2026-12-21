@@ -91,11 +91,12 @@
                       "Entity": "v27_Matrix_Sales"
                     }
                   },
-                  "Property": "Total Sales"
+                  "Property": "Total Sales (27)"
                 }
               },
-              "queryRef": "v27_Matrix_Sales.Total Sales",
-              "nativeQueryRef": "Total Sales"
+              "queryRef": "v27_Matrix_Sales.Total Sales (27)",
+              "nativeQueryRef": "Total Sales (27)",
+              "displayName": "Total Sales"
             },
             {
               "field": {
@@ -105,11 +106,12 @@
                       "Entity": "v27_Matrix_Sales"
                     }
                   },
-                  "Property": "% of Grand Total"
+                  "Property": "% of Grand Total (27)"
                 }
               },
-              "queryRef": "v27_Matrix_Sales.% of Grand Total",
-              "nativeQueryRef": "% of Grand Total"
+              "queryRef": "v27_Matrix_Sales.% of Grand Total (27)",
+              "nativeQueryRef": "% of Grand Total (27)",
+              "displayName": "% of Grand Total"
             }
           ]
         }

@@ -109,7 +109,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Y-axis: [Headcount]",
+                    "value": "  Y-axis: [Headcount (02)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -132,7 +132,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Headcount =",
+                    "value": "Headcount (02) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

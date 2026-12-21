@@ -1,13 +1,13 @@
 table v28_KeyInfluencers_CustomerChurn
 	lineageTag: b6ecc055-68f2-36ce-e01f-90d9ffb9c2d0
 
-	measure Customers = COUNTROWS ( v28_KeyInfluencers_CustomerChurn )
+	measure 'Customers (28)' = COUNTROWS ( v28_KeyInfluencers_CustomerChurn )
 		formatString: #,0
-		lineageTag: 03baddf0-750c-1fc3-bfa9-e409cc90e96a
+		lineageTag: f504872d-69a3-5002-5dac-e92ea94c579c
 
-	measure 'Churn Rate' = DIVIDE ( CALCULATE ( [Customers], v28_KeyInfluencers_CustomerChurn[Churned] = "Yes" ), [Customers] )
+	measure 'Churn Rate (28)' = DIVIDE ( CALCULATE ( [Customers (28)], v28_KeyInfluencers_CustomerChurn[Churned] = "Yes" ), [Customers (28)] )
 		formatString: 0.0%
-		lineageTag: bac8f3b9-596a-f47d-ebe8-f35a1e7d6402
+		lineageTag: 5a9104cc-bfac-39d1-0ea7-8bb1d54fd12f
 
 	column CustomerId
 		dataType: int64

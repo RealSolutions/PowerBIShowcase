@@ -1,9 +1,9 @@
 table v09_StackedArea_EnergyMix
 	lineageTag: fee1b131-0fba-3340-48a0-a2e66c382ad7
 
-	measure 'Generation GWh' = SUM ( v09_StackedArea_EnergyMix[GenerationGWh] )
+	measure 'Generation GWh (09)' = SUM ( v09_StackedArea_EnergyMix[GenerationGWh] )
 		formatString: #,0
-		lineageTag: d0ce6fb1-362d-e066-c63e-ff8ca50b2200
+		lineageTag: 7653c03a-c470-e937-a995-eefbc37d4b2f
 
 	column Id
 		dataType: int64

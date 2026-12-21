@@ -1,16 +1,16 @@
 table v35_Image_ProductRatings
 	lineageTag: 4795d74d-d6c2-df45-82fc-965d145f8ee4
 
-	measure 'Average Rating' = AVERAGE ( v35_Image_ProductRatings[Rating] )
+	measure 'Average Rating (35)' = AVERAGE ( v35_Image_ProductRatings[Rating] )
 		formatString: 0.0
-		lineageTag: 96dc49ef-d837-80e6-87a2-262e5afc4cac
+		lineageTag: c8c2b6b3-c5eb-70fe-8574-9b8f3c5d6d17
 
-	measure Reviews = COUNTROWS ( v35_Image_ProductRatings )
+	measure 'Reviews (35)' = COUNTROWS ( v35_Image_ProductRatings )
 		formatString: #,0
-		lineageTag: 3a98055b-07a6-2484-4db9-eb1aa2aa7c9f
+		lineageTag: 31136889-55d9-3199-7ceb-7a4fe244ec2e
 
-	measure 'Rating Stars' =
-			VAR Stars = ROUND ( [Average Rating], 0 )
+	measure 'Rating Stars (35)' =
+			VAR Stars = ROUND ( [Average Rating (35)], 0 )
 			VAR Shapes =
 				CONCATENATEX (
 					GENERATESERIES ( 1, 5 ),
@@ -22,7 +22,7 @@ table v35_Image_ProductRatings
 				IF ( NOT ISBLANK ( Stars ),
 					"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='20'>" & Shapes & "</svg>" )
 		dataCategory: ImageUrl
-		lineageTag: 204cef7d-6b99-883d-3c3c-6928b7f75111
+		lineageTag: c201e9f9-fe0a-a202-be3c-f49826d826b5
 
 	column ReviewId
 		dataType: int64

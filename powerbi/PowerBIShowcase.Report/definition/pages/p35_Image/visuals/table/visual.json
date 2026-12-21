@@ -37,11 +37,12 @@
                       "Entity": "v35_Image_ProductRatings"
                     }
                   },
-                  "Property": "Rating Stars"
+                  "Property": "Rating Stars (35)"
                 }
               },
-              "queryRef": "v35_Image_ProductRatings.Rating Stars",
-              "nativeQueryRef": "Rating Stars"
+              "queryRef": "v35_Image_ProductRatings.Rating Stars (35)",
+              "nativeQueryRef": "Rating Stars (35)",
+              "displayName": "Rating Stars"
             },
             {
               "field": {
@@ -51,11 +52,12 @@
                       "Entity": "v35_Image_ProductRatings"
                     }
                   },
-                  "Property": "Average Rating"
+                  "Property": "Average Rating (35)"
                 }
               },
-              "queryRef": "v35_Image_ProductRatings.Average Rating",
-              "nativeQueryRef": "Average Rating"
+              "queryRef": "v35_Image_ProductRatings.Average Rating (35)",
+              "nativeQueryRef": "Average Rating (35)",
+              "displayName": "Average Rating"
             },
             {
               "field": {
@@ -65,11 +67,12 @@
                       "Entity": "v35_Image_ProductRatings"
                     }
                   },
-                  "Property": "Reviews"
+                  "Property": "Reviews (35)"
                 }
               },
-              "queryRef": "v35_Image_ProductRatings.Reviews",
-              "nativeQueryRef": "Reviews"
+              "queryRef": "v35_Image_ProductRatings.Reviews (35)",
+              "nativeQueryRef": "Reviews (35)",
+              "displayName": "Reviews"
             }
           ]
         }

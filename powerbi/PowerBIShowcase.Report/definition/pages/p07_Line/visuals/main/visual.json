@@ -42,11 +42,12 @@
                       "Entity": "v07_Line_WebsiteVisits"
                     }
                   },
-                  "Property": "Total Visits"
+                  "Property": "Total Visits (07)"
                 }
               },
-              "queryRef": "v07_Line_WebsiteVisits.Total Visits",
-              "nativeQueryRef": "Total Visits"
+              "queryRef": "v07_Line_WebsiteVisits.Total Visits (07)",
+              "nativeQueryRef": "Total Visits (07)",
+              "displayName": "Total Visits"
             },
             {
               "field": {
@@ -56,11 +57,12 @@
                       "Entity": "v07_Line_WebsiteVisits"
                     }
                   },
-                  "Property": "Visits 7 Day Avg"
+                  "Property": "Visits 7 Day Avg (07)"
                 }
               },
-              "queryRef": "v07_Line_WebsiteVisits.Visits 7 Day Avg",
-              "nativeQueryRef": "Visits 7 Day Avg"
+              "queryRef": "v07_Line_WebsiteVisits.Visits 7 Day Avg (07)",
+              "nativeQueryRef": "Visits 7 Day Avg (07)",
+              "displayName": "Visits 7 Day Avg"
             }
           ]
         }

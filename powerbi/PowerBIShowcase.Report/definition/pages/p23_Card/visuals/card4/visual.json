@@ -23,11 +23,12 @@
                       "Entity": "v23_Card_Orders"
                     }
                   },
-                  "Property": "Distinct Customers"
+                  "Property": "Distinct Customers (23)"
                 }
               },
-              "queryRef": "v23_Card_Orders.Distinct Customers",
-              "nativeQueryRef": "Distinct Customers"
+              "queryRef": "v23_Card_Orders.Distinct Customers (23)",
+              "nativeQueryRef": "Distinct Customers (23)",
+              "displayName": "Distinct Customers"
             }
           ]
         }

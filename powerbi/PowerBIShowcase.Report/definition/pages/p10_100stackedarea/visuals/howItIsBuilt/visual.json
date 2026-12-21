@@ -109,7 +109,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Y-axis: [Total Sessions]",
+                    "value": "  Y-axis: [Total Sessions (10)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -120,7 +120,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Tooltips: [Share of Sessions]",
+                    "value": "  Tooltips: [Share of Sessions (10)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -143,7 +143,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Sessions =",
+                    "value": "Total Sessions (10) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -168,7 +168,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Share of Sessions =",
+                    "value": "Share of Sessions (10) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -181,7 +181,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    DIVIDE ( [Total Sessions], CALCULATE ( [Total Sessions], REMOVEFILTERS ( v10_PctStackedArea_DeviceTraffic[DeviceType] ) ) )",
+                    "value": "    DIVIDE ( [Total Sessions (10)], CALCULATE ( [Total Sessions (10)], REMOVEFILTERS ( v10_PctStackedArea_DeviceTraffic[DeviceType] ) ) )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

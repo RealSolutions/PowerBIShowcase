@@ -1,13 +1,13 @@
 table v03_ClusteredBar_SurveyScores
 	lineageTag: 5ba79a5b-7ee7-5ad4-87ab-49e09f0f764a
 
-	measure 'Average Score' = AVERAGE ( v03_ClusteredBar_SurveyScores[Score] )
+	measure 'Average Score (03)' = AVERAGE ( v03_ClusteredBar_SurveyScores[Score] )
 		formatString: 0.0
-		lineageTag: 9bccc51d-23d4-5290-e3c7-ddc5b327df45
+		lineageTag: ad525402-820c-917b-66b4-5437181a3fe2
 
-	measure Responses = COUNTROWS ( v03_ClusteredBar_SurveyScores )
+	measure 'Responses (03)' = COUNTROWS ( v03_ClusteredBar_SurveyScores )
 		formatString: #,0
-		lineageTag: 25bfb54b-ae9a-52d9-bf7c-6f1c36ac24df
+		lineageTag: e641a4a8-caea-3143-6180-db06ea22e8ea
 
 	column Id
 		dataType: int64

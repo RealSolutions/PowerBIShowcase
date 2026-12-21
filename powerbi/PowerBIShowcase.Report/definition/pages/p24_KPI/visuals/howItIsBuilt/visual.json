@@ -87,7 +87,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Value: [Total Revenue]",
+                    "value": "  Value: [Total Revenue (24)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -109,7 +109,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Target: [Revenue Goal]",
+                    "value": "  Target: [Revenue Goal (24)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -132,7 +132,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Revenue =",
+                    "value": "Total Revenue (24) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -157,7 +157,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Revenue Goal =",
+                    "value": "Revenue Goal (24) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

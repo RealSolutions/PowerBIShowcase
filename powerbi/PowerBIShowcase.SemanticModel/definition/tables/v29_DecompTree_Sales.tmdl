@@ -1,9 +1,9 @@
 table v29_DecompTree_Sales
 	lineageTag: 616dfcd6-2ae4-8ae1-6894-9b37a613f992
 
-	measure 'Total Sales' = SUM ( v29_DecompTree_Sales[Sales] )
+	measure 'Total Sales (29)' = SUM ( v29_DecompTree_Sales[Sales] )
 		formatString: "£"#,0
-		lineageTag: d3df387f-0cd0-4a15-f683-e68e2a961fc3
+		lineageTag: 62aeb77e-c928-6d60-d58d-23a7b69042d7
 
 	column Id
 		dataType: int64

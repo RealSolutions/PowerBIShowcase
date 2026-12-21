@@ -120,7 +120,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Size: [Store Sales]",
+                    "value": "  Size: [Store Sales (21)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -154,7 +154,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Store Sales =",
+                    "value": "Store Sales (21) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

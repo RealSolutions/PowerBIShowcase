@@ -1,9 +1,9 @@
 table v01_StackedBar_SalesByRegion
 	lineageTag: 1ae395b6-d622-69eb-4f99-9f07e29c0c63
 
-	measure 'Total Sales' = SUM ( v01_StackedBar_SalesByRegion[SalesAmount] )
+	measure 'Total Sales (01)' = SUM ( v01_StackedBar_SalesByRegion[SalesAmount] )
 		formatString: "£"#,0
-		lineageTag: 0cffb3dd-ea2f-9de0-4453-8efae195f895
+		lineageTag: 1bc55c13-98ae-83f2-ef34-87d0bfef6441
 
 	column Id
 		dataType: int64

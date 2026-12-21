@@ -1,25 +1,25 @@
 table v22_Gauge_MonthlySales
 	lineageTag: 1c51133b-0b54-d7b6-e193-0e54085cb901
 
-	measure 'Sales To Date' = SUM ( v22_Gauge_MonthlySales[Sales] )
+	measure 'Sales To Date (22)' = SUM ( v22_Gauge_MonthlySales[Sales] )
 		formatString: "£"#,0
-		lineageTag: 9e395fed-a28e-5445-6bf9-7b98bc437ee6
+		lineageTag: 34332f2b-f448-1f20-20c5-2d7ca95610f0
 
-	measure 'Sales Target' = SUM ( v22_Gauge_Target[SalesTarget] )
+	measure 'Sales Target (22)' = SUM ( v22_Gauge_Target[SalesTarget] )
 		formatString: "£"#,0
-		lineageTag: a9952b70-6f4f-db06-c93b-4dbe64e37a19
+		lineageTag: 8235d669-87c7-dcc4-fd96-456ae6250f9c
 
-	measure 'Gauge Min' = 0
+	measure 'Gauge Min (22)' = 0
 		formatString: "£"#,0
-		lineageTag: 49f1c71b-6404-7aa7-2602-5ff05874ef86
+		lineageTag: 64c74171-3dd6-419b-8982-76e23b4ded92
 
-	measure 'Gauge Max' = [Sales Target] * 1.25
+	measure 'Gauge Max (22)' = [Sales Target (22)] * 1.25
 		formatString: "£"#,0
-		lineageTag: 83226f4e-76c9-1f1e-9f85-9baf62c1a3a1
+		lineageTag: c7801a2c-dce6-56ae-c59c-f617e78d785d
 
-	measure '% of Target' = DIVIDE ( [Sales To Date], [Sales Target] )
+	measure '% of Target (22)' = DIVIDE ( [Sales To Date (22)], [Sales Target (22)] )
 		formatString: 0.0%
-		lineageTag: 4071cdfa-7333-4f3a-edcd-2bd725384781
+		lineageTag: c6df1778-7fac-888a-a3e6-832765efed34
 
 	column SaleDate
 		dataType: dateTime

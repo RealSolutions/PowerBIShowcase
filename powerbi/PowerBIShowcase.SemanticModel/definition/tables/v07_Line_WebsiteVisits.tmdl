@@ -1,19 +1,19 @@
 table v07_Line_WebsiteVisits
 	lineageTag: 6c4bd136-b358-5a3a-f007-8ec0cd4fc3c7
 
-	measure 'Total Visits' = SUM ( v07_Line_WebsiteVisits[Visits] )
+	measure 'Total Visits (07)' = SUM ( v07_Line_WebsiteVisits[Visits] )
 		formatString: #,0
-		lineageTag: 81a3e1f4-c437-be92-067c-24a1b23bea25
+		lineageTag: 5ef61ec1-f2e8-e108-3c07-685bd9e4b318
 
-	measure 'Visits 7 Day Avg' =
+	measure 'Visits 7 Day Avg (07)' =
 			VAR LastDay = MAX ( v07_Line_WebsiteVisits[VisitDate] )
 			RETURN
 				AVERAGEX (
 					FILTER ( ALL ( v07_Line_WebsiteVisits[VisitDate] ), v07_Line_WebsiteVisits[VisitDate] > LastDay - 7 && v07_Line_WebsiteVisits[VisitDate] <= LastDay ),
-					CALCULATE ( [Total Visits] )
+					CALCULATE ( [Total Visits (07)] )
 				)
 		formatString: #,0
-		lineageTag: ec1afd5e-8537-9b35-8633-a9fa2826a12e
+		lineageTag: 9e280770-0015-e754-d4a2-1396990abe46
 
 	column VisitDate
 		dataType: dateTime

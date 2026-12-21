@@ -1,13 +1,13 @@
 table v31_Paginated_InvoiceReport
 	lineageTag: 1bff6b94-48f1-5b51-b990-8b4589a84820
 
-	measure 'Invoice Total' = SUM ( v31_Paginated_InvoiceReport[LineTotal] )
+	measure 'Invoice Total (31)' = SUM ( v31_Paginated_InvoiceReport[LineTotal] )
 		formatString: "£"#,0.00
-		lineageTag: dc1145d9-261c-e891-4ff5-42c4028a62e5
+		lineageTag: 12f7cc7f-5e02-f763-ff16-b1040ccbaa02
 
-	measure Invoices = DISTINCTCOUNT ( v31_Paginated_InvoiceReport[InvoiceNo] )
+	measure 'Invoices (31)' = DISTINCTCOUNT ( v31_Paginated_InvoiceReport[InvoiceNo] )
 		formatString: #,0
-		lineageTag: 1e514331-db85-e4f1-8f1a-7d2c52b9d21d
+		lineageTag: b377536a-894a-6733-e923-f49cdf9c4530
 
 	column InvoiceNo
 		dataType: string

@@ -42,11 +42,12 @@
                       "Entity": "v08_Area_SolarOutput"
                     }
                   },
-                  "Property": "Output MWh"
+                  "Property": "Output MWh (08)"
                 }
               },
-              "queryRef": "v08_Area_SolarOutput.Output MWh",
-              "nativeQueryRef": "Output MWh"
+              "queryRef": "v08_Area_SolarOutput.Output MWh (08)",
+              "nativeQueryRef": "Output MWh (08)",
+              "displayName": "Output MWh"
             }
           ]
         }

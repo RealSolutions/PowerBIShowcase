@@ -109,7 +109,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  X-axis: [Total Sales]",
+                    "value": "  X-axis: [Total Sales (01)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -132,7 +132,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Sales =",
+                    "value": "Total Sales (01) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

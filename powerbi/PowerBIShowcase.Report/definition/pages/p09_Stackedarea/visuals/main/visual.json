@@ -60,11 +60,12 @@
                       "Entity": "v09_StackedArea_EnergyMix"
                     }
                   },
-                  "Property": "Generation GWh"
+                  "Property": "Generation GWh (09)"
                 }
               },
-              "queryRef": "v09_StackedArea_EnergyMix.Generation GWh",
-              "nativeQueryRef": "Generation GWh"
+              "queryRef": "v09_StackedArea_EnergyMix.Generation GWh (09)",
+              "nativeQueryRef": "Generation GWh (09)",
+              "displayName": "Generation GWh"
             }
           ]
         }

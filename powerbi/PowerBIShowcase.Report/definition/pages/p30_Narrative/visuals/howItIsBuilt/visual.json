@@ -87,7 +87,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Card: [Sales Narrative] (a text measure; it updates when you click a region in the chart)",
+                    "value": "  Card: [Sales Narrative (30)] (a text measure; it updates when you click a region in the chart)",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -98,7 +98,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Chart: X-axis SalesMonth, Legend Region, Y-axis [Total Sales]",
+                    "value": "  Chart: X-axis SalesMonth, Legend Region, Y-axis [Total Sales (30)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -121,7 +121,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Sales =",
+                    "value": "Total Sales (30) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -146,7 +146,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Sales Narrative =",
+                    "value": "Sales Narrative (30) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -159,7 +159,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    VAR TotalSales = [Total Sales]",
+                    "value": "    VAR TotalSales = [Total Sales (30)]",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -195,7 +195,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    VAR FirstSales = CALCULATE ( [Total Sales], v30_Narrative_MonthlySales[SalesMonth] = FirstMonth )",
+                    "value": "    VAR FirstSales = CALCULATE ( [Total Sales (30)], v30_Narrative_MonthlySales[SalesMonth] = FirstMonth )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -207,7 +207,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    VAR LastSales = CALCULATE ( [Total Sales], v30_Narrative_MonthlySales[SalesMonth] = LastMonth )",
+                    "value": "    VAR LastSales = CALCULATE ( [Total Sales (30)], v30_Narrative_MonthlySales[SalesMonth] = LastMonth )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -231,7 +231,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    VAR TopRegion = MAXX ( TOPN ( 1, VALUES ( v30_Narrative_MonthlySales[Region] ), [Total Sales] ), v30_Narrative_MonthlySales[Region] )",
+                    "value": "    VAR TopRegion = MAXX ( TOPN ( 1, VALUES ( v30_Narrative_MonthlySales[Region] ), [Total Sales (30)] ), v30_Narrative_MonthlySales[Region] )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -243,7 +243,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    VAR TopShare = DIVIDE ( CALCULATE ( [Total Sales], v30_Narrative_MonthlySales[Region] = TopRegion ), TotalSales )",
+                    "value": "    VAR TopShare = DIVIDE ( CALCULATE ( [Total Sales (30)], v30_Narrative_MonthlySales[Region] = TopRegion ), TotalSales )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -255,7 +255,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    VAR BestMonth = MAXX ( TOPN ( 1, VALUES ( v30_Narrative_MonthlySales[SalesMonth] ), [Total Sales] ), v30_Narrative_MonthlySales[SalesMonth] )",
+                    "value": "    VAR BestMonth = MAXX ( TOPN ( 1, VALUES ( v30_Narrative_MonthlySales[SalesMonth] ), [Total Sales (30)] ), v30_Narrative_MonthlySales[SalesMonth] )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

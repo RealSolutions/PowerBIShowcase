@@ -1,9 +1,9 @@
 table v18_Doughnut_BudgetByDepartment
 	lineageTag: 1477049a-4759-72eb-d660-38d64c1901ac
 
-	measure 'Total Budget' = SUM ( v18_Doughnut_BudgetByDepartment[Budget] )
+	measure 'Total Budget (18)' = SUM ( v18_Doughnut_BudgetByDepartment[Budget] )
 		formatString: "£"#,0
-		lineageTag: b45f7783-6453-2547-8476-2fa0a4baa052
+		lineageTag: a7b281dd-69f7-c6a8-9b49-854c99aad919
 
 	column Department
 		dataType: string

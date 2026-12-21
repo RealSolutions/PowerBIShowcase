@@ -1,21 +1,21 @@
 table v16_Scatter_StorePerformance
 	lineageTag: dbefc3c0-439d-fdc8-41f1-5fbb8d4d4b6a
 
-	measure 'Floor Space sqm' = SUM ( v16_Scatter_StorePerformance[FloorSpaceSqm] )
+	measure 'Floor Space sqm (16)' = SUM ( v16_Scatter_StorePerformance[FloorSpaceSqm] )
 		formatString: #,0
-		lineageTag: 880c3159-88b1-0f27-f2eb-12d3ade1de40
+		lineageTag: c1615196-113b-9bbb-1273-f0b52c3e2872
 
-	measure 'Annual Sales' = SUM ( v16_Scatter_StorePerformance[AnnualSales] )
+	measure 'Annual Sales (16)' = SUM ( v16_Scatter_StorePerformance[AnnualSales] )
 		formatString: "£"#,0
-		lineageTag: edece97d-e728-4e2f-8433-c89a0baabd66
+		lineageTag: 945a3121-9d03-19ff-a4ea-1b896678902f
 
-	measure 'Total Staff' = SUM ( v16_Scatter_StorePerformance[Staff] )
+	measure 'Total Staff (16)' = SUM ( v16_Scatter_StorePerformance[Staff] )
 		formatString: #,0
-		lineageTag: cb535a54-a5b4-8e50-6db2-dd9f262bc277
+		lineageTag: dff75df4-6c09-6021-7c5c-a82acf65b9e1
 
-	measure 'Sales per sqm' = DIVIDE ( [Annual Sales], [Floor Space sqm] )
+	measure 'Sales per sqm (16)' = DIVIDE ( [Annual Sales (16)], [Floor Space sqm (16)] )
 		formatString: "£"#,0
-		lineageTag: 166e8b25-8d59-2bd9-a13f-2978b0fbced9
+		lineageTag: e6373689-85fb-69b3-3a9f-66acca45fd20
 
 	column StoreId
 		dataType: int64

@@ -42,11 +42,12 @@
                       "Entity": "v24_KPI_MonthlyRevenue"
                     }
                   },
-                  "Property": "Total Revenue"
+                  "Property": "Total Revenue (24)"
                 }
               },
-              "queryRef": "v24_KPI_MonthlyRevenue.Total Revenue",
-              "nativeQueryRef": "Total Revenue"
+              "queryRef": "v24_KPI_MonthlyRevenue.Total Revenue (24)",
+              "nativeQueryRef": "Total Revenue (24)",
+              "displayName": "Total Revenue"
             },
             {
               "field": {
@@ -56,11 +57,12 @@
                       "Entity": "v24_KPI_MonthlyRevenue"
                     }
                   },
-                  "Property": "Revenue Goal"
+                  "Property": "Revenue Goal (24)"
                 }
               },
-              "queryRef": "v24_KPI_MonthlyRevenue.Revenue Goal",
-              "nativeQueryRef": "Revenue Goal"
+              "queryRef": "v24_KPI_MonthlyRevenue.Revenue Goal (24)",
+              "nativeQueryRef": "Revenue Goal (24)",
+              "displayName": "Revenue Goal"
             }
           ]
         }

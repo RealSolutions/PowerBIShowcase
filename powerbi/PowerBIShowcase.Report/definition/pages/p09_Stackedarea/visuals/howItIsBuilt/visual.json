@@ -109,7 +109,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Y-axis: [Generation GWh]",
+                    "value": "  Y-axis: [Generation GWh (09)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -132,7 +132,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Generation GWh =",
+                    "value": "Generation GWh (09) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

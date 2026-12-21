@@ -42,11 +42,12 @@
                       "Entity": "v32_ButtonSlicer_SeasonalSales"
                     }
                   },
-                  "Property": "Total Sales"
+                  "Property": "Total Sales (32)"
                 }
               },
-              "queryRef": "v32_ButtonSlicer_SeasonalSales.Total Sales",
-              "nativeQueryRef": "Total Sales"
+              "queryRef": "v32_ButtonSlicer_SeasonalSales.Total Sales (32)",
+              "nativeQueryRef": "Total Sales (32)",
+              "displayName": "Total Sales"
             }
           ]
         }
@@ -61,7 +62,7 @@
                     "Entity": "v32_ButtonSlicer_SeasonalSales"
                   }
                 },
-                "Property": "Total Sales"
+                "Property": "Total Sales (32)"
               }
             },
             "direction": "Descending"

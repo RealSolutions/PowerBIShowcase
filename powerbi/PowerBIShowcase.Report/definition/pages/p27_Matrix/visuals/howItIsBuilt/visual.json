@@ -109,7 +109,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Values: [Total Sales], [% of Grand Total]",
+                    "value": "  Values: [Total Sales (27)], [% of Grand Total (27)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -132,7 +132,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Sales =",
+                    "value": "Total Sales (27) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -157,7 +157,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "% of Grand Total =",
+                    "value": "% of Grand Total (27) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -170,7 +170,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    DIVIDE ( [Total Sales], CALCULATE ( [Total Sales], ALLSELECTED ( v27_Matrix_Sales ) ) )",
+                    "value": "    DIVIDE ( [Total Sales (27)], CALCULATE ( [Total Sales (27)], ALLSELECTED ( v27_Matrix_Sales ) ) )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

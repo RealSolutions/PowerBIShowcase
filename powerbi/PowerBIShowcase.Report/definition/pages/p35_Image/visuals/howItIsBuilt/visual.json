@@ -98,7 +98,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Table: Product, [Rating Stars] (Data category = Image URL), [Average Rating], [Reviews]",
+                    "value": "  Table: Product, [Rating Stars (35)] (Data category = Image URL), [Average Rating (35)], [Reviews (35)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -121,7 +121,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Average Rating =",
+                    "value": "Average Rating (35) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -146,7 +146,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Reviews =",
+                    "value": "Reviews (35) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -171,7 +171,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Rating Stars =",
+                    "value": "Rating Stars (35) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -184,7 +184,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    VAR Stars = ROUND ( [Average Rating], 0 )",
+                    "value": "    VAR Stars = ROUND ( [Average Rating (35)], 0 )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

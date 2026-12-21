@@ -110,7 +110,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Values: [Opportunities Reaching Stage]",
+                    "value": "  Values: [Opportunities Reaching Stage (15)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -121,7 +121,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Tooltips: [Conversion from Lead]",
+                    "value": "  Tooltips: [Conversion from Lead (15)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -155,7 +155,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Opportunities Reaching Stage =",
+                    "value": "Opportunities Reaching Stage (15) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -204,7 +204,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Conversion from Lead =",
+                    "value": "Conversion from Lead (15) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -217,7 +217,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    DIVIDE ( [Opportunities Reaching Stage], CALCULATE ( [Opportunities Reaching Stage], REMOVEFILTERS ( v15_Funnel_Stage ), v15_Funnel_Stage[StageOrder] = 1 ) )",
+                    "value": "    DIVIDE ( [Opportunities Reaching Stage (15)], CALCULATE ( [Opportunities Reaching Stage (15)], REMOVEFILTERS ( v15_Funnel_Stage ), v15_Funnel_Stage[StageOrder] = 1 ) )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

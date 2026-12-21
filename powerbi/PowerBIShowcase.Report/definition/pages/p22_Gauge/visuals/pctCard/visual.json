@@ -23,11 +23,12 @@
                       "Entity": "v22_Gauge_MonthlySales"
                     }
                   },
-                  "Property": "% of Target"
+                  "Property": "% of Target (22)"
                 }
               },
-              "queryRef": "v22_Gauge_MonthlySales.% of Target",
-              "nativeQueryRef": "% of Target"
+              "queryRef": "v22_Gauge_MonthlySales.% of Target (22)",
+              "nativeQueryRef": "% of Target (22)",
+              "displayName": "% of Target"
             }
           ]
         }

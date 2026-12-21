@@ -60,11 +60,12 @@
                       "Entity": "v05_PctStackedBar_SupportTickets"
                     }
                   },
-                  "Property": "Tickets"
+                  "Property": "Tickets (05)"
                 }
               },
-              "queryRef": "v05_PctStackedBar_SupportTickets.Tickets",
-              "nativeQueryRef": "Tickets"
+              "queryRef": "v05_PctStackedBar_SupportTickets.Tickets (05)",
+              "nativeQueryRef": "Tickets (05)",
+              "displayName": "Tickets"
             }
           ]
         },
@@ -78,11 +79,12 @@
                       "Entity": "v05_PctStackedBar_SupportTickets"
                     }
                   },
-                  "Property": "Share of Product Tickets"
+                  "Property": "Share of Product Tickets (05)"
                 }
               },
-              "queryRef": "v05_PctStackedBar_SupportTickets.Share of Product Tickets",
-              "nativeQueryRef": "Share of Product Tickets"
+              "queryRef": "v05_PctStackedBar_SupportTickets.Share of Product Tickets (05)",
+              "nativeQueryRef": "Share of Product Tickets (05)",
+              "displayName": "Share of Product Tickets"
             }
           ]
         }

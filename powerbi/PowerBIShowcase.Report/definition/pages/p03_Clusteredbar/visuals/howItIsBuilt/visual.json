@@ -109,7 +109,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  X-axis: [Average Score]",
+                    "value": "  X-axis: [Average Score (03)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -132,7 +132,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Average Score =",
+                    "value": "Average Score (03) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -157,7 +157,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Responses =",
+                    "value": "Responses (03) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

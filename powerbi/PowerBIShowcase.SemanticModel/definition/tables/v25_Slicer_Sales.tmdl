@@ -1,13 +1,13 @@
 table v25_Slicer_Sales
 	lineageTag: f3b83150-27ce-5cda-85dd-a2937201151c
 
-	measure 'Total Sales' = SUM ( v25_Slicer_Sales[Sales] )
+	measure 'Total Sales (25)' = SUM ( v25_Slicer_Sales[Sales] )
 		formatString: "£"#,0
-		lineageTag: e5262728-fc7c-d2e0-30bc-5e5a7c5a2655
+		lineageTag: 121a5cb4-4991-cc14-f557-2d13c1855853
 
-	measure 'Quantity Sold' = SUM ( v25_Slicer_Sales[Quantity] )
+	measure 'Quantity Sold (25)' = SUM ( v25_Slicer_Sales[Quantity] )
 		formatString: #,0
-		lineageTag: b2f4e7e4-735d-1021-2e99-4d7c6f1772af
+		lineageTag: a86a29f9-d84e-907f-0a1a-14eff02b9ff7
 
 	column SaleId
 		dataType: int64

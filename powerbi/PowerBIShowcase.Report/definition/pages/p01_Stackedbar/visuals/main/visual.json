@@ -60,11 +60,12 @@
                       "Entity": "v01_StackedBar_SalesByRegion"
                     }
                   },
-                  "Property": "Total Sales"
+                  "Property": "Total Sales (01)"
                 }
               },
-              "queryRef": "v01_StackedBar_SalesByRegion.Total Sales",
-              "nativeQueryRef": "Total Sales"
+              "queryRef": "v01_StackedBar_SalesByRegion.Total Sales (01)",
+              "nativeQueryRef": "Total Sales (01)",
+              "displayName": "Total Sales"
             }
           ]
         }

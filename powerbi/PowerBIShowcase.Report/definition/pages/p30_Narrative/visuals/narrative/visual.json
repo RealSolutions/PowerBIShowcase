@@ -23,11 +23,12 @@
                       "Entity": "v30_Narrative_MonthlySales"
                     }
                   },
-                  "Property": "Sales Narrative"
+                  "Property": "Sales Narrative (30)"
                 }
               },
-              "queryRef": "v30_Narrative_MonthlySales.Sales Narrative",
-              "nativeQueryRef": "Sales Narrative"
+              "queryRef": "v30_Narrative_MonthlySales.Sales Narrative (30)",
+              "nativeQueryRef": "Sales Narrative (30)",
+              "displayName": "Sales Narrative"
             }
           ]
         }

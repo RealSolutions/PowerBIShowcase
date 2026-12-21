@@ -110,7 +110,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Employees =",
+                    "value": "Employees (26) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -135,7 +135,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Average Salary =",
+                    "value": "Average Salary (26) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

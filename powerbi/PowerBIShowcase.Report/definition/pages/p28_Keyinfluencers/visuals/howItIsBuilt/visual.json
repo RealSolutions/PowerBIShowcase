@@ -121,7 +121,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Customers =",
+                    "value": "Customers (28) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -146,7 +146,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Churn Rate =",
+                    "value": "Churn Rate (28) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -159,7 +159,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    DIVIDE ( CALCULATE ( [Customers], v28_KeyInfluencers_CustomerChurn[Churned] = \"Yes\" ), [Customers] )",
+                    "value": "    DIVIDE ( CALCULATE ( [Customers (28)], v28_KeyInfluencers_CustomerChurn[Churned] = \"Yes\" ), [Customers (28)] )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

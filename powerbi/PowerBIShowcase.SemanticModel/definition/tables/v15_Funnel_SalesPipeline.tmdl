@@ -1,16 +1,16 @@
 table v15_Funnel_SalesPipeline
 	lineageTag: 88f70e11-28ef-8ca9-2697-a1819072ad04
 
-	measure 'Opportunities Reaching Stage' =
+	measure 'Opportunities Reaching Stage (15)' =
 			VAR ThisStage = MAX ( v15_Funnel_Stage[StageOrder] )
 			RETURN
 				CALCULATE ( COUNTROWS ( v15_Funnel_SalesPipeline ), v15_Funnel_SalesPipeline[FurthestStageOrder] >= ThisStage )
 		formatString: #,0
-		lineageTag: 446a31cb-5090-997c-2fa6-d7ef09c44016
+		lineageTag: 3974f247-87d5-b902-51b4-faad23def4a1
 
-	measure 'Conversion from Lead' = DIVIDE ( [Opportunities Reaching Stage], CALCULATE ( [Opportunities Reaching Stage], REMOVEFILTERS ( v15_Funnel_Stage ), v15_Funnel_Stage[StageOrder] = 1 ) )
+	measure 'Conversion from Lead (15)' = DIVIDE ( [Opportunities Reaching Stage (15)], CALCULATE ( [Opportunities Reaching Stage (15)], REMOVEFILTERS ( v15_Funnel_Stage ), v15_Funnel_Stage[StageOrder] = 1 ) )
 		formatString: 0.0%
-		lineageTag: 20fa6556-d2f5-e7fe-1005-cf5a25814eae
+		lineageTag: d84a8dc0-dee1-bbd6-c172-228b6c161f2f
 
 	column OpportunityId
 		dataType: int64

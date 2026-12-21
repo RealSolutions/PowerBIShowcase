@@ -1,9 +1,9 @@
 table v17_Pie_ExpenseClaims
 	lineageTag: 8eecaf6f-b839-d687-fd65-4ceb61eca988
 
-	measure 'Claimed Amount' = SUM ( v17_Pie_ExpenseClaims[Amount] )
+	measure 'Claimed Amount (17)' = SUM ( v17_Pie_ExpenseClaims[Amount] )
 		formatString: "£"#,0
-		lineageTag: 0e52347f-6f35-53ba-effe-1611838204dc
+		lineageTag: 72c97c5f-8969-7754-e19c-8ec8d7892ce7
 
 	column ClaimId
 		dataType: int64

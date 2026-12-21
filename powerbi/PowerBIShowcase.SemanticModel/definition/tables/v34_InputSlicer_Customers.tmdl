@@ -1,13 +1,13 @@
 table v34_InputSlicer_Customers
 	lineageTag: 0ff93751-530a-4879-8cda-f4ae7e5e0a7a
 
-	measure Customers = COUNTROWS ( v34_InputSlicer_Customers )
+	measure 'Customers (34)' = COUNTROWS ( v34_InputSlicer_Customers )
 		formatString: #,0
-		lineageTag: 962b5752-609c-971a-6db7-8550a243f3f0
+		lineageTag: d3dd0528-db5d-cf67-ad33-8d9c95bcc0ec
 
-	measure 'Lifetime Spend' = SUM ( v34_InputSlicer_Customers[LifetimeSpend] )
+	measure 'Lifetime Spend (34)' = SUM ( v34_InputSlicer_Customers[LifetimeSpend] )
 		formatString: "£"#,0.00
-		lineageTag: e1b12364-97fd-cc71-9d7d-28d1692e5ac7
+		lineageTag: 6fd61674-efc7-78a6-29b5-24d6fcf71b14
 
 	column CustomerId
 		dataType: int64

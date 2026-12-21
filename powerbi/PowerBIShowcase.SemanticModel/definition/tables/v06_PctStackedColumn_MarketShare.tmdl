@@ -1,13 +1,13 @@
 table v06_PctStackedColumn_MarketShare
 	lineageTag: bc673810-aef5-d469-6931-e5cd6cf14028
 
-	measure 'Units Sold' = SUM ( v06_PctStackedColumn_MarketShare[UnitsSold] )
+	measure 'Units Sold (06)' = SUM ( v06_PctStackedColumn_MarketShare[UnitsSold] )
 		formatString: #,0
-		lineageTag: 162789cc-6dad-1ac9-3243-c61e28d9e5bf
+		lineageTag: 7ccb8980-63e6-f5cc-fbcd-ac5f638a62fd
 
-	measure 'Market Share' = DIVIDE ( [Units Sold], CALCULATE ( [Units Sold], REMOVEFILTERS ( v06_PctStackedColumn_MarketShare[Brand] ) ) )
+	measure 'Market Share (06)' = DIVIDE ( [Units Sold (06)], CALCULATE ( [Units Sold (06)], REMOVEFILTERS ( v06_PctStackedColumn_MarketShare[Brand] ) ) )
 		formatString: 0.0%
-		lineageTag: 9d193572-ec49-9284-7895-140198a71b87
+		lineageTag: b5235d6f-4491-aef5-819a-ab090b86a716
 
 	column Id
 		dataType: int64

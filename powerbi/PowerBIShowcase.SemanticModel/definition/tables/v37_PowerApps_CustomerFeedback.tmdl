@@ -1,13 +1,13 @@
 table v37_PowerApps_CustomerFeedback
 	lineageTag: 41ab7f5d-0bdb-95e3-d503-952a682dceb4
 
-	measure 'Feedback Count' = COUNTROWS ( v37_PowerApps_CustomerFeedback )
+	measure 'Feedback Count (37)' = COUNTROWS ( v37_PowerApps_CustomerFeedback )
 		formatString: #,0
-		lineageTag: ac8c00b6-9e86-4272-a0db-489a35ffc4fb
+		lineageTag: 555b456e-8ccb-0911-7dd2-87d1e7f3acb1
 
-	measure 'Average Rating' = AVERAGE ( v37_PowerApps_CustomerFeedback[Rating] )
+	measure 'Average Rating (37)' = AVERAGE ( v37_PowerApps_CustomerFeedback[Rating] )
 		formatString: 0.0
-		lineageTag: 0d8524a2-9a59-3b15-6eb1-efccd6ad877a
+		lineageTag: deda5822-6bd4-572c-60ed-5babe640b459
 
 	column FeedbackId
 		dataType: int64

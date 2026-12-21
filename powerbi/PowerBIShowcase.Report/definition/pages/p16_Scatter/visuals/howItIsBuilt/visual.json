@@ -98,7 +98,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  X-axis: [Floor Space sqm]",
+                    "value": "  X-axis: [Floor Space sqm (16)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -109,7 +109,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Y-axis: [Annual Sales]",
+                    "value": "  Y-axis: [Annual Sales (16)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -120,7 +120,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Size: [Total Staff]",
+                    "value": "  Size: [Total Staff (16)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -142,7 +142,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Tooltips: [Sales per sqm]",
+                    "value": "  Tooltips: [Sales per sqm (16)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -165,7 +165,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Floor Space sqm =",
+                    "value": "Floor Space sqm (16) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -190,7 +190,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Annual Sales =",
+                    "value": "Annual Sales (16) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -215,7 +215,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Staff =",
+                    "value": "Total Staff (16) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -240,7 +240,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Sales per sqm =",
+                    "value": "Sales per sqm (16) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -253,7 +253,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    DIVIDE ( [Annual Sales], [Floor Space sqm] )",
+                    "value": "    DIVIDE ( [Annual Sales (16)], [Floor Space sqm (16)] )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

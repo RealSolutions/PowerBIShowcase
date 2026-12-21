@@ -60,11 +60,12 @@
                       "Entity": "v03_ClusteredBar_SurveyScores"
                     }
                   },
-                  "Property": "Average Score"
+                  "Property": "Average Score (03)"
                 }
               },
-              "queryRef": "v03_ClusteredBar_SurveyScores.Average Score",
-              "nativeQueryRef": "Average Score"
+              "queryRef": "v03_ClusteredBar_SurveyScores.Average Score (03)",
+              "nativeQueryRef": "Average Score (03)",
+              "displayName": "Average Score"
             }
           ]
         }

@@ -1,17 +1,17 @@
 table v11_LineStackedColumn_Sales
 	lineageTag: da653785-9f27-f06f-8cdd-8254fd26f57f
 
-	measure 'Actual Sales' = SUM ( v11_LineStackedColumn_Sales[Sales] )
+	measure 'Actual Sales (11)' = SUM ( v11_LineStackedColumn_Sales[Sales] )
 		formatString: "£"#,0
-		lineageTag: 78e458c7-f383-db6d-8c20-9fa573a875f9
+		lineageTag: 87d855c9-cdfd-4125-6dc3-d455fb35334a
 
-	measure 'Sales Target' = SUM ( v11_LineStackedColumn_Target[SalesTarget] )
+	measure 'Sales Target (11)' = SUM ( v11_LineStackedColumn_Target[SalesTarget] )
 		formatString: "£"#,0
-		lineageTag: ee994b05-dbf3-f739-c360-402429fe23ab
+		lineageTag: 39ddca11-0aac-101e-4b67-c16ef3c411fc
 
-	measure 'Variance to Target' = [Actual Sales] - [Sales Target]
+	measure 'Variance to Target (11)' = [Actual Sales (11)] - [Sales Target (11)]
 		formatString: "£"#,0;-"£"#,0
-		lineageTag: 12c590a4-277b-4580-f388-edc2d4238852
+		lineageTag: 862ea1c7-af90-0470-e8da-f2216e665453
 
 	column Id
 		dataType: int64

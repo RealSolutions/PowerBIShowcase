@@ -60,11 +60,12 @@
                       "Entity": "v04_ClusteredColumn_QuarterlyRevenue"
                     }
                   },
-                  "Property": "Total Revenue"
+                  "Property": "Total Revenue (04)"
                 }
               },
-              "queryRef": "v04_ClusteredColumn_QuarterlyRevenue.Total Revenue",
-              "nativeQueryRef": "Total Revenue"
+              "queryRef": "v04_ClusteredColumn_QuarterlyRevenue.Total Revenue (04)",
+              "nativeQueryRef": "Total Revenue (04)",
+              "displayName": "Total Revenue"
             }
           ]
         }

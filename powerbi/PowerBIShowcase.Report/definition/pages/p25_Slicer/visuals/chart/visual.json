@@ -42,11 +42,12 @@
                       "Entity": "v25_Slicer_Sales"
                     }
                   },
-                  "Property": "Total Sales"
+                  "Property": "Total Sales (25)"
                 }
               },
-              "queryRef": "v25_Slicer_Sales.Total Sales",
-              "nativeQueryRef": "Total Sales"
+              "queryRef": "v25_Slicer_Sales.Total Sales (25)",
+              "nativeQueryRef": "Total Sales (25)",
+              "displayName": "Total Sales"
             }
           ]
         }
@@ -61,7 +62,7 @@
                     "Entity": "v25_Slicer_Sales"
                   }
                 },
-                "Property": "Total Sales"
+                "Property": "Total Sales (25)"
               }
             },
             "direction": "Descending"

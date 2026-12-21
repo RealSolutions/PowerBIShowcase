@@ -17,6 +17,8 @@ pick a visual to discuss, then copy the table, SQL and DAX into your own report.
 
 Page **`NN Title`** uses SQL table(s) **`dbo.vNN_<Visual>_<Subject>`**, created by **`sql/NN_<Visual>.sql`**.
 In the model, the Power BI table has the same name as the SQL table and holds that page's measures.
+Power BI needs measure names to be unique across the whole model, so each measure ends with its page number,
+e.g. `[Total Sales (01)]`; the visuals show the short name. Drop the suffix when you copy a measure into your own report.
 No page uses another page's tables. On every page:
 
 * the **header** says what the visual is good for (and any manual step), and

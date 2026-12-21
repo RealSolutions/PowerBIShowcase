@@ -120,7 +120,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Size: [Incidents]",
+                    "value": "  Size: [Incidents (36)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -165,7 +165,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Incidents =",
+                    "value": "Incidents (36) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

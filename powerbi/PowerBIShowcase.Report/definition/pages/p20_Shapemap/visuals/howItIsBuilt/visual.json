@@ -98,7 +98,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Color saturation: [Total Sales]",
+                    "value": "  Color saturation: [Total Sales (20)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -132,7 +132,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Sales =",
+                    "value": "Total Sales (20) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

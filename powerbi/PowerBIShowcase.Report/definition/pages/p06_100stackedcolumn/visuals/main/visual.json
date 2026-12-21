@@ -60,11 +60,12 @@
                       "Entity": "v06_PctStackedColumn_MarketShare"
                     }
                   },
-                  "Property": "Units Sold"
+                  "Property": "Units Sold (06)"
                 }
               },
-              "queryRef": "v06_PctStackedColumn_MarketShare.Units Sold",
-              "nativeQueryRef": "Units Sold"
+              "queryRef": "v06_PctStackedColumn_MarketShare.Units Sold (06)",
+              "nativeQueryRef": "Units Sold (06)",
+              "displayName": "Units Sold"
             }
           ]
         },
@@ -78,11 +79,12 @@
                       "Entity": "v06_PctStackedColumn_MarketShare"
                     }
                   },
-                  "Property": "Market Share"
+                  "Property": "Market Share (06)"
                 }
               },
-              "queryRef": "v06_PctStackedColumn_MarketShare.Market Share",
-              "nativeQueryRef": "Market Share"
+              "queryRef": "v06_PctStackedColumn_MarketShare.Market Share (06)",
+              "nativeQueryRef": "Market Share (06)",
+              "displayName": "Market Share"
             }
           ]
         }

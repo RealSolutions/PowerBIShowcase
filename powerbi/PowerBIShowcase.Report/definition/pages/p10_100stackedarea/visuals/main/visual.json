@@ -60,11 +60,12 @@
                       "Entity": "v10_PctStackedArea_DeviceTraffic"
                     }
                   },
-                  "Property": "Total Sessions"
+                  "Property": "Total Sessions (10)"
                 }
               },
-              "queryRef": "v10_PctStackedArea_DeviceTraffic.Total Sessions",
-              "nativeQueryRef": "Total Sessions"
+              "queryRef": "v10_PctStackedArea_DeviceTraffic.Total Sessions (10)",
+              "nativeQueryRef": "Total Sessions (10)",
+              "displayName": "Total Sessions"
             }
           ]
         },
@@ -78,11 +79,12 @@
                       "Entity": "v10_PctStackedArea_DeviceTraffic"
                     }
                   },
-                  "Property": "Share of Sessions"
+                  "Property": "Share of Sessions (10)"
                 }
               },
-              "queryRef": "v10_PctStackedArea_DeviceTraffic.Share of Sessions",
-              "nativeQueryRef": "Share of Sessions"
+              "queryRef": "v10_PctStackedArea_DeviceTraffic.Share of Sessions (10)",
+              "nativeQueryRef": "Share of Sessions (10)",
+              "displayName": "Share of Sessions"
             }
           ]
         }

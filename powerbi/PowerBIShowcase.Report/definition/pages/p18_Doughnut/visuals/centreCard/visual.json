@@ -23,11 +23,12 @@
                       "Entity": "v18_Doughnut_BudgetByDepartment"
                     }
                   },
-                  "Property": "Total Budget"
+                  "Property": "Total Budget (18)"
                 }
               },
-              "queryRef": "v18_Doughnut_BudgetByDepartment.Total Budget",
-              "nativeQueryRef": "Total Budget"
+              "queryRef": "v18_Doughnut_BudgetByDepartment.Total Budget (18)",
+              "nativeQueryRef": "Total Budget (18)",
+              "displayName": "Total Budget"
             }
           ]
         }

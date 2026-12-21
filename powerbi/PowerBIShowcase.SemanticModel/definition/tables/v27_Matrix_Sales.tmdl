@@ -1,13 +1,13 @@
 table v27_Matrix_Sales
 	lineageTag: 00aedeba-4721-f4a1-37c9-91d243b04fa5
 
-	measure 'Total Sales' = SUM ( v27_Matrix_Sales[Sales] )
+	measure 'Total Sales (27)' = SUM ( v27_Matrix_Sales[Sales] )
 		formatString: "£"#,0
-		lineageTag: c70fdc92-9df8-8da4-85cc-4a38fa70ddca
+		lineageTag: 3f1991a7-6c0f-44d2-ffdc-4727bafa7d39
 
-	measure '% of Grand Total' = DIVIDE ( [Total Sales], CALCULATE ( [Total Sales], ALLSELECTED ( v27_Matrix_Sales ) ) )
+	measure '% of Grand Total (27)' = DIVIDE ( [Total Sales (27)], CALCULATE ( [Total Sales (27)], ALLSELECTED ( v27_Matrix_Sales ) ) )
 		formatString: 0.0%
-		lineageTag: 13bd82e9-f9b2-f942-fa6e-438dd2222a90
+		lineageTag: aeb4d583-e590-f08c-8745-9a38849d3939
 
 	column Id
 		dataType: int64

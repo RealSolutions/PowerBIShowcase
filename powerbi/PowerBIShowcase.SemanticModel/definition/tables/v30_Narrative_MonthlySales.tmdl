@@ -1,20 +1,20 @@
 table v30_Narrative_MonthlySales
 	lineageTag: cc0dc818-a979-264d-c150-faeccd863ab9
 
-	measure 'Total Sales' = SUM ( v30_Narrative_MonthlySales[Sales] )
+	measure 'Total Sales (30)' = SUM ( v30_Narrative_MonthlySales[Sales] )
 		formatString: "£"#,0
-		lineageTag: d33e595d-895f-fbe8-468b-59e1f0982654
+		lineageTag: bb7c34d9-bc25-1074-645d-c76deac4f30c
 
-	measure 'Sales Narrative' =
-			VAR TotalSales = [Total Sales]
+	measure 'Sales Narrative (30)' =
+			VAR TotalSales = [Total Sales (30)]
 			VAR FirstMonth = MIN ( v30_Narrative_MonthlySales[SalesMonth] )
 			VAR LastMonth = MAX ( v30_Narrative_MonthlySales[SalesMonth] )
-			VAR FirstSales = CALCULATE ( [Total Sales], v30_Narrative_MonthlySales[SalesMonth] = FirstMonth )
-			VAR LastSales = CALCULATE ( [Total Sales], v30_Narrative_MonthlySales[SalesMonth] = LastMonth )
+			VAR FirstSales = CALCULATE ( [Total Sales (30)], v30_Narrative_MonthlySales[SalesMonth] = FirstMonth )
+			VAR LastSales = CALCULATE ( [Total Sales (30)], v30_Narrative_MonthlySales[SalesMonth] = LastMonth )
 			VAR Growth = DIVIDE ( LastSales - FirstSales, FirstSales )
-			VAR TopRegion = MAXX ( TOPN ( 1, VALUES ( v30_Narrative_MonthlySales[Region] ), [Total Sales] ), v30_Narrative_MonthlySales[Region] )
-			VAR TopShare = DIVIDE ( CALCULATE ( [Total Sales], v30_Narrative_MonthlySales[Region] = TopRegion ), TotalSales )
-			VAR BestMonth = MAXX ( TOPN ( 1, VALUES ( v30_Narrative_MonthlySales[SalesMonth] ), [Total Sales] ), v30_Narrative_MonthlySales[SalesMonth] )
+			VAR TopRegion = MAXX ( TOPN ( 1, VALUES ( v30_Narrative_MonthlySales[Region] ), [Total Sales (30)] ), v30_Narrative_MonthlySales[Region] )
+			VAR TopShare = DIVIDE ( CALCULATE ( [Total Sales (30)], v30_Narrative_MonthlySales[Region] = TopRegion ), TotalSales )
+			VAR BestMonth = MAXX ( TOPN ( 1, VALUES ( v30_Narrative_MonthlySales[SalesMonth] ), [Total Sales (30)] ), v30_Narrative_MonthlySales[SalesMonth] )
 			RETURN
 				"Sales from " & FORMAT ( FirstMonth, "mmm yyyy" ) & " to " & FORMAT ( LastMonth, "mmm yyyy" )
 					& " totalled " & FORMAT ( TotalSales, "£#,0" ) & ". "
@@ -22,7 +22,7 @@ table v30_Narrative_MonthlySales
 					& "Monthly sales " & IF ( Growth >= 0, "grew ", "fell " ) & FORMAT ( ABS ( Growth ), "0%" )
 					& " from " & FORMAT ( FirstMonth, "mmmm" ) & " to " & FORMAT ( LastMonth, "mmmm" )
 					& ", and the best month was " & FORMAT ( BestMonth, "mmmm" ) & "."
-		lineageTag: 51023bd3-5294-cbe1-52b0-94bb3b2f6667
+		lineageTag: 8867b3f2-0bf6-7a54-90f6-0837842a4982
 
 	column Id
 		dataType: int64

@@ -42,11 +42,12 @@
                       "Entity": "v15_Funnel_SalesPipeline"
                     }
                   },
-                  "Property": "Opportunities Reaching Stage"
+                  "Property": "Opportunities Reaching Stage (15)"
                 }
               },
-              "queryRef": "v15_Funnel_SalesPipeline.Opportunities Reaching Stage",
-              "nativeQueryRef": "Opportunities Reaching Stage"
+              "queryRef": "v15_Funnel_SalesPipeline.Opportunities Reaching Stage (15)",
+              "nativeQueryRef": "Opportunities Reaching Stage (15)",
+              "displayName": "Opportunities Reaching Stage"
             }
           ]
         },
@@ -60,11 +61,12 @@
                       "Entity": "v15_Funnel_SalesPipeline"
                     }
                   },
-                  "Property": "Conversion from Lead"
+                  "Property": "Conversion from Lead (15)"
                 }
               },
-              "queryRef": "v15_Funnel_SalesPipeline.Conversion from Lead",
-              "nativeQueryRef": "Conversion from Lead"
+              "queryRef": "v15_Funnel_SalesPipeline.Conversion from Lead (15)",
+              "nativeQueryRef": "Conversion from Lead (15)",
+              "displayName": "Conversion from Lead"
             }
           ]
         }

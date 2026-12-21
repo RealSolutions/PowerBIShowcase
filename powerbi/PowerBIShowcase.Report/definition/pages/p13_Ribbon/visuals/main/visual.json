@@ -60,11 +60,12 @@
                       "Entity": "v13_Ribbon_ProductLineSales"
                     }
                   },
-                  "Property": "Total Sales"
+                  "Property": "Total Sales (13)"
                 }
               },
-              "queryRef": "v13_Ribbon_ProductLineSales.Total Sales",
-              "nativeQueryRef": "Total Sales"
+              "queryRef": "v13_Ribbon_ProductLineSales.Total Sales (13)",
+              "nativeQueryRef": "Total Sales (13)",
+              "displayName": "Total Sales"
             }
           ]
         },
@@ -78,11 +79,12 @@
                       "Entity": "v13_Ribbon_ProductLineSales"
                     }
                   },
-                  "Property": "Sales Rank"
+                  "Property": "Sales Rank (13)"
                 }
               },
-              "queryRef": "v13_Ribbon_ProductLineSales.Sales Rank",
-              "nativeQueryRef": "Sales Rank"
+              "queryRef": "v13_Ribbon_ProductLineSales.Sales Rank (13)",
+              "nativeQueryRef": "Sales Rank (13)",
+              "displayName": "Sales Rank"
             }
           ]
         }

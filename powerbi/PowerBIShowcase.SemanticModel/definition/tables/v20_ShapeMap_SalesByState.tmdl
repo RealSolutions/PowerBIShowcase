@@ -1,9 +1,9 @@
 table v20_ShapeMap_SalesByState
 	lineageTag: 01b025d9-f02e-ab32-e858-f23b33beab25
 
-	measure 'Total Sales' = SUM ( v20_ShapeMap_SalesByState[Sales] )
+	measure 'Total Sales (20)' = SUM ( v20_ShapeMap_SalesByState[Sales] )
 		formatString: "£"#,0
-		lineageTag: 12a81939-98ea-f211-f969-dfa2d7ad8357
+		lineageTag: fe55292c-b4d6-92b2-af15-73446bb6d0b8
 
 	column StateCode
 		dataType: string

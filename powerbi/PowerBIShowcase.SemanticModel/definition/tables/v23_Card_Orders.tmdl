@@ -1,21 +1,21 @@
 table v23_Card_Orders
 	lineageTag: 3d1e08ee-0e91-a50b-6dbb-6b1f3dc426ef
 
-	measure 'Total Revenue' = SUM ( v23_Card_Orders[Amount] )
+	measure 'Total Revenue (23)' = SUM ( v23_Card_Orders[Amount] )
 		formatString: "£"#,0
-		lineageTag: 4aedb2e1-035a-de65-576e-5918afc6214e
+		lineageTag: 043493c2-7df5-71b5-54f3-28fd1d0197dc
 
-	measure 'Order Count' = COUNTROWS ( v23_Card_Orders )
+	measure 'Order Count (23)' = COUNTROWS ( v23_Card_Orders )
 		formatString: #,0
-		lineageTag: 3616d041-58fd-4e9c-a1ce-9d33ecc5eeac
+		lineageTag: dd686f5c-0ed8-9172-b8a6-6f8ee04be8a3
 
-	measure 'Average Order Value' = DIVIDE ( [Total Revenue], [Order Count] )
+	measure 'Average Order Value (23)' = DIVIDE ( [Total Revenue (23)], [Order Count (23)] )
 		formatString: "£"#,0.00
-		lineageTag: 8d694818-6977-eac8-9c20-3c0dffe67c7e
+		lineageTag: 0a32f944-4bd1-58c7-2c14-cd65a318571b
 
-	measure 'Distinct Customers' = DISTINCTCOUNT ( v23_Card_Orders[CustomerId] )
+	measure 'Distinct Customers (23)' = DISTINCTCOUNT ( v23_Card_Orders[CustomerId] )
 		formatString: #,0
-		lineageTag: cc9d6ce6-bcdd-e9cc-5bcc-6e16c06992c7
+		lineageTag: cf3be7e7-14b3-5629-5245-844140e8490c
 
 	column OrderId
 		dataType: int64

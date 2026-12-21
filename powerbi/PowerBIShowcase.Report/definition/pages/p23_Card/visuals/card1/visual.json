@@ -23,11 +23,12 @@
                       "Entity": "v23_Card_Orders"
                     }
                   },
-                  "Property": "Total Revenue"
+                  "Property": "Total Revenue (23)"
                 }
               },
-              "queryRef": "v23_Card_Orders.Total Revenue",
-              "nativeQueryRef": "Total Revenue"
+              "queryRef": "v23_Card_Orders.Total Revenue (23)",
+              "nativeQueryRef": "Total Revenue (23)",
+              "displayName": "Total Revenue"
             }
           ]
         }

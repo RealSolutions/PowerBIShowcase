@@ -60,11 +60,12 @@
                       "Entity": "v19_Treemap_ProductSales"
                     }
                   },
-                  "Property": "Total Sales"
+                  "Property": "Total Sales (19)"
                 }
               },
-              "queryRef": "v19_Treemap_ProductSales.Total Sales",
-              "nativeQueryRef": "Total Sales"
+              "queryRef": "v19_Treemap_ProductSales.Total Sales (19)",
+              "nativeQueryRef": "Total Sales (19)",
+              "displayName": "Total Sales"
             }
           ]
         }

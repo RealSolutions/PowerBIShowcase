@@ -121,7 +121,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Amount Due =",
+                    "value": "Amount Due (38) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -146,7 +146,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Overdue Invoices =",
+                    "value": "Overdue Invoices (38) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

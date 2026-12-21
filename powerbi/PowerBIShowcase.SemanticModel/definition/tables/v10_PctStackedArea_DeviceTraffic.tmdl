@@ -1,13 +1,13 @@
 table v10_PctStackedArea_DeviceTraffic
 	lineageTag: 8c8210cd-f10f-502f-45ab-480cae617392
 
-	measure 'Total Sessions' = SUM ( v10_PctStackedArea_DeviceTraffic[Sessions] )
+	measure 'Total Sessions (10)' = SUM ( v10_PctStackedArea_DeviceTraffic[Sessions] )
 		formatString: #,0
-		lineageTag: 7c93c088-cc1e-d22f-bd65-b83434541c13
+		lineageTag: 6eb80ebd-aa86-830e-657a-391384ec7f91
 
-	measure 'Share of Sessions' = DIVIDE ( [Total Sessions], CALCULATE ( [Total Sessions], REMOVEFILTERS ( v10_PctStackedArea_DeviceTraffic[DeviceType] ) ) )
+	measure 'Share of Sessions (10)' = DIVIDE ( [Total Sessions (10)], CALCULATE ( [Total Sessions (10)], REMOVEFILTERS ( v10_PctStackedArea_DeviceTraffic[DeviceType] ) ) )
 		formatString: 0.0%
-		lineageTag: 8be2c601-38ce-0595-dbff-ba5915d7c787
+		lineageTag: 0552a74a-2002-05fc-e6ec-f7c7309ef9ff
 
 	column Id
 		dataType: int64

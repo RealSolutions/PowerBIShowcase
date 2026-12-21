@@ -23,11 +23,12 @@
                       "Entity": "v23_Card_Orders"
                     }
                   },
-                  "Property": "Average Order Value"
+                  "Property": "Average Order Value (23)"
                 }
               },
-              "queryRef": "v23_Card_Orders.Average Order Value",
-              "nativeQueryRef": "Average Order Value"
+              "queryRef": "v23_Card_Orders.Average Order Value (23)",
+              "nativeQueryRef": "Average Order Value (23)",
+              "displayName": "Average Order Value"
             }
           ]
         }

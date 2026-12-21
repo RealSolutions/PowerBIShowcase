@@ -42,11 +42,12 @@
                       "Entity": "v17_Pie_ExpenseClaims"
                     }
                   },
-                  "Property": "Claimed Amount"
+                  "Property": "Claimed Amount (17)"
                 }
               },
-              "queryRef": "v17_Pie_ExpenseClaims.Claimed Amount",
-              "nativeQueryRef": "Claimed Amount"
+              "queryRef": "v17_Pie_ExpenseClaims.Claimed Amount (17)",
+              "nativeQueryRef": "Claimed Amount (17)",
+              "displayName": "Claimed Amount"
             }
           ]
         }

@@ -23,11 +23,12 @@
                       "Entity": "v22_Gauge_MonthlySales"
                     }
                   },
-                  "Property": "Sales To Date"
+                  "Property": "Sales To Date (22)"
                 }
               },
-              "queryRef": "v22_Gauge_MonthlySales.Sales To Date",
-              "nativeQueryRef": "Sales To Date"
+              "queryRef": "v22_Gauge_MonthlySales.Sales To Date (22)",
+              "nativeQueryRef": "Sales To Date (22)",
+              "displayName": "Sales To Date"
             }
           ]
         },
@@ -41,11 +42,12 @@
                       "Entity": "v22_Gauge_MonthlySales"
                     }
                   },
-                  "Property": "Gauge Min"
+                  "Property": "Gauge Min (22)"
                 }
               },
-              "queryRef": "v22_Gauge_MonthlySales.Gauge Min",
-              "nativeQueryRef": "Gauge Min"
+              "queryRef": "v22_Gauge_MonthlySales.Gauge Min (22)",
+              "nativeQueryRef": "Gauge Min (22)",
+              "displayName": "Gauge Min"
             }
           ]
         },
@@ -59,11 +61,12 @@
                       "Entity": "v22_Gauge_MonthlySales"
                     }
                   },
-                  "Property": "Gauge Max"
+                  "Property": "Gauge Max (22)"
                 }
               },
-              "queryRef": "v22_Gauge_MonthlySales.Gauge Max",
-              "nativeQueryRef": "Gauge Max"
+              "queryRef": "v22_Gauge_MonthlySales.Gauge Max (22)",
+              "nativeQueryRef": "Gauge Max (22)",
+              "displayName": "Gauge Max"
             }
           ]
         },
@@ -77,11 +80,12 @@
                       "Entity": "v22_Gauge_MonthlySales"
                     }
                   },
-                  "Property": "Sales Target"
+                  "Property": "Sales Target (22)"
                 }
               },
-              "queryRef": "v22_Gauge_MonthlySales.Sales Target",
-              "nativeQueryRef": "Sales Target"
+              "queryRef": "v22_Gauge_MonthlySales.Sales Target (22)",
+              "nativeQueryRef": "Sales Target (22)",
+              "displayName": "Sales Target"
             }
           ]
         }

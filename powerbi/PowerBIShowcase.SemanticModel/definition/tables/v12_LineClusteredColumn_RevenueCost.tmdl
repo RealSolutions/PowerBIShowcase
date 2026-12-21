@@ -1,17 +1,17 @@
 table v12_LineClusteredColumn_RevenueCost
 	lineageTag: 0aa89706-02a9-7123-8892-0106c059b80e
 
-	measure 'Total Revenue' = SUM ( v12_LineClusteredColumn_RevenueCost[Revenue] )
+	measure 'Total Revenue (12)' = SUM ( v12_LineClusteredColumn_RevenueCost[Revenue] )
 		formatString: "£"#,0
-		lineageTag: c38cba89-6249-80ed-a14f-40f4dc943634
+		lineageTag: 334bfe0b-b1f9-34fc-ddba-c93ea222e883
 
-	measure 'Total Cost' = SUM ( v12_LineClusteredColumn_RevenueCost[Cost] )
+	measure 'Total Cost (12)' = SUM ( v12_LineClusteredColumn_RevenueCost[Cost] )
 		formatString: "£"#,0
-		lineageTag: deda0fe5-0fc8-9162-14f3-865222017805
+		lineageTag: ace512cb-8f79-f412-6985-909bd757def8
 
-	measure 'Gross Margin %' = DIVIDE ( [Total Revenue] - [Total Cost], [Total Revenue] )
+	measure 'Gross Margin % (12)' = DIVIDE ( [Total Revenue (12)] - [Total Cost (12)], [Total Revenue (12)] )
 		formatString: 0.0%
-		lineageTag: 97393059-110d-893a-14d0-0400eb374d79
+		lineageTag: 526215ba-118b-0561-3183-5dfcc11b9018
 
 	column FinancialMonth
 		dataType: dateTime

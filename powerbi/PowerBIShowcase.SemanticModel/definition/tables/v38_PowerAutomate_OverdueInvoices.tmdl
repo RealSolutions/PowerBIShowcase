@@ -1,13 +1,13 @@
 table v38_PowerAutomate_OverdueInvoices
 	lineageTag: a10c99e7-4f71-57e8-3d32-8a2cb270cf22
 
-	measure 'Amount Due' = SUM ( v38_PowerAutomate_OverdueInvoices[AmountDue] )
+	measure 'Amount Due (38)' = SUM ( v38_PowerAutomate_OverdueInvoices[AmountDue] )
 		formatString: "£"#,0.00
-		lineageTag: 99f1e438-cdd3-3be8-d2f2-28cf8feae79a
+		lineageTag: 1cefec09-85d2-cc7a-111d-d7bb2f147192
 
-	measure 'Overdue Invoices' = COUNTROWS ( v38_PowerAutomate_OverdueInvoices )
+	measure 'Overdue Invoices (38)' = COUNTROWS ( v38_PowerAutomate_OverdueInvoices )
 		formatString: #,0
-		lineageTag: 63246d76-0799-5c63-0a55-448ba2e9278c
+		lineageTag: 12ab0bc4-ea85-0a62-b460-d42641c7d345
 
 	column InvoiceNo
 		dataType: string

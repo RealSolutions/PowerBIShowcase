@@ -42,11 +42,12 @@
                       "Entity": "v14_Waterfall_ProfitBridge"
                     }
                   },
-                  "Property": "Total Amount"
+                  "Property": "Total Amount (14)"
                 }
               },
-              "queryRef": "v14_Waterfall_ProfitBridge.Total Amount",
-              "nativeQueryRef": "Total Amount"
+              "queryRef": "v14_Waterfall_ProfitBridge.Total Amount (14)",
+              "nativeQueryRef": "Total Amount (14)",
+              "displayName": "Total Amount"
             }
           ]
         }

@@ -1,9 +1,9 @@
 table v21_AzureMap_StoreLocations
 	lineageTag: 461471cd-bca9-c0ed-1113-750e5417b1c8
 
-	measure 'Store Sales' = SUM ( v21_AzureMap_StoreLocations[AnnualSales] )
+	measure 'Store Sales (21)' = SUM ( v21_AzureMap_StoreLocations[AnnualSales] )
 		formatString: "£"#,0
-		lineageTag: 67c4cba2-d260-6da3-9ea6-130dd330db26
+		lineageTag: f939de23-8a58-f102-cc20-693d2f76a831
 
 	column StoreId
 		dataType: int64

@@ -33,7 +33,10 @@ const q = (n) => (/^[A-Za-z_][A-Za-z0-9_]*$/.test(n) ? n : `'${n.replace(/'/g, "
 
 /* ============================================================== field helpers used by the pages */
 const col = (t, c) => ({ Column: { Expression: { SourceRef: { Entity: t } }, Property: c } });
-const msr = (t, m) => ({ Measure: { Expression: { SourceRef: { Entity: t } }, Property: m } });
+// Measure names must be unique across the WHOLE model, so each page's measures get the page number as a
+// suffix, e.g. [Total Sales (01)]. Visuals show the short name via the projection's displayName.
+const RENAME = {};                       // 'table|short name' -> model name
+const msr = (t, m) => ({ Measure: { Expression: { SourceRef: { Entity: t } }, Property: RENAME[`${t}|${m}`] ?? m }, _short: m });
 const lit = (v) => ({ expr: { Literal: { Value: v } } });
 const str = (s) => lit(`'${String(s).replace(/'/g, "''")}'`);
 const colour = (c) => ({ solid: { color: str(c) } });
@@ -420,13 +423,29 @@ page({ no: 38, title: 'Power Automate', visual: 'Power Automate for Power BI', s
   visuals: (b) => [['table', b, table([col(V38, 'InvoiceNo'), col(V38, 'CustomerName'), col(V38, 'ContactEmail'), col(V38, 'DueDate'), col(V38, 'DaysOverdue'), sumOf(V38, 'AmountDue')], 'Overdue invoices the flow would chase (add the Power Automate button in this space)')]],
 });
 
+/* ============================================================== unique measure names */
+const escRe = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+for (const p of PAGES) {
+  const names = p.measures.map(m => m[1]);
+  const map = Object.fromEntries(names.map(n => [n, `${n} (${pad(p.no)})`]));
+  for (const m of p.measures) RENAME[`${m[0]}|${m[1]}`] = map[m[1]];
+  // longest first so [Total Sales] is not touched by a rename of [Sales]
+  const order = [...names].sort((a, b) => b.length - a.length);
+  const fix = (text) => order.reduce((t, n) => t.replace(new RegExp(`(?<![\\w}'])\\[${escRe(n)}\\]`, 'g'), `[${map[n]}]`), text);
+  for (const m of p.measures) { m[1] = map[m[1]]; m[2] = fix(m[2]); }
+  p.wells = p.wells.map(fix);
+}
+{ const all = PAGES.flatMap(p => p.measures.map(m => m[1])); const dup = all.filter((n, i) => all.indexOf(n) !== i); if (dup.length) throw new Error('Duplicate measure names: ' + dup.join(', ')); }
+
 /* ============================================================== visual builders */
 function projs(fields, active) {
   return { projections: fields.map((f) => {
     const e = f.Column ?? f.Measure ?? f.Aggregation?.Expression?.Column;
     const entity = e.Expression.SourceRef.Entity, prop = e.Property;
     const queryRef = f.Aggregation ? `Sum(${entity}.${prop})` : `${entity}.${prop}`;
-    return { field: f, queryRef, nativeQueryRef: f.Aggregation ? `Sum of ${prop}` : prop, ...(active ? { active: true } : {}) };
+    const short = f._short && f._short !== prop ? f._short : null;
+    const field = { ...f }; delete field._short;
+    return { field, queryRef, nativeQueryRef: f.Aggregation ? `Sum of ${prop}` : prop, ...(short ? { displayName: short } : {}), ...(active ? { active: true } : {}) };
   }) };
 }
 const sumOf = (t, c) => ({ Aggregation: { Expression: { Column: { Expression: { SourceRef: { Entity: t } }, Property: c } }, Function: 0 } });
@@ -649,10 +668,11 @@ write(`${rp}/definition/report.json`, {
 const pagesDir = path.join(root, rp, 'definition', 'pages');
 fs.rmSync(pagesDir, { recursive: true, force: true });
 let z = 0;
-const writeVisual = (pageName, id, b, body) => write(`${rp}/definition/pages/${pageName}/visuals/${id}/visual.json`, {
+const strip = (o) => JSON.parse(JSON.stringify(o, (k, v) => (k === '_short' ? undefined : v)));
+const writeVisual = (pageName, id, b, body) => write(`${rp}/definition/pages/${pageName}/visuals/${id}/visual.json`, strip({
   $schema: `${S}/item/report/definition/visualContainer/2.4.0/schema.json`,
   name: id, position: { x: Math.round(b.x), y: Math.round(b.y), z: (z += 100), height: Math.round(b.h), width: Math.round(b.w), tabOrder: z }, visual: body,
-});
+}));
 const writePage = (name, displayName) => write(`${rp}/definition/pages/${name}/page.json`, {
   $schema: `${S}/item/report/definition/page/2.0.0/schema.json`, name, displayName, displayOption: 'FitToPage', height: 720, width: 1280,
 });

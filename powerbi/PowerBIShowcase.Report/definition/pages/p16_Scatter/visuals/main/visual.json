@@ -60,11 +60,12 @@
                       "Entity": "v16_Scatter_StorePerformance"
                     }
                   },
-                  "Property": "Floor Space sqm"
+                  "Property": "Floor Space sqm (16)"
                 }
               },
-              "queryRef": "v16_Scatter_StorePerformance.Floor Space sqm",
-              "nativeQueryRef": "Floor Space sqm"
+              "queryRef": "v16_Scatter_StorePerformance.Floor Space sqm (16)",
+              "nativeQueryRef": "Floor Space sqm (16)",
+              "displayName": "Floor Space sqm"
             }
           ]
         },
@@ -78,11 +79,12 @@
                       "Entity": "v16_Scatter_StorePerformance"
                     }
                   },
-                  "Property": "Annual Sales"
+                  "Property": "Annual Sales (16)"
                 }
               },
-              "queryRef": "v16_Scatter_StorePerformance.Annual Sales",
-              "nativeQueryRef": "Annual Sales"
+              "queryRef": "v16_Scatter_StorePerformance.Annual Sales (16)",
+              "nativeQueryRef": "Annual Sales (16)",
+              "displayName": "Annual Sales"
             }
           ]
         },
@@ -96,11 +98,12 @@
                       "Entity": "v16_Scatter_StorePerformance"
                     }
                   },
-                  "Property": "Total Staff"
+                  "Property": "Total Staff (16)"
                 }
               },
-              "queryRef": "v16_Scatter_StorePerformance.Total Staff",
-              "nativeQueryRef": "Total Staff"
+              "queryRef": "v16_Scatter_StorePerformance.Total Staff (16)",
+              "nativeQueryRef": "Total Staff (16)",
+              "displayName": "Total Staff"
             }
           ]
         },
@@ -114,11 +117,12 @@
                       "Entity": "v16_Scatter_StorePerformance"
                     }
                   },
-                  "Property": "Sales per sqm"
+                  "Property": "Sales per sqm (16)"
                 }
               },
-              "queryRef": "v16_Scatter_StorePerformance.Sales per sqm",
-              "nativeQueryRef": "Sales per sqm"
+              "queryRef": "v16_Scatter_StorePerformance.Sales per sqm (16)",
+              "nativeQueryRef": "Sales per sqm (16)",
+              "displayName": "Sales per sqm"
             }
           ]
         }

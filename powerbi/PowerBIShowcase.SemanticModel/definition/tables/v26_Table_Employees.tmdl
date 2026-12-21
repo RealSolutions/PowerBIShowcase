@@ -1,13 +1,13 @@
 table v26_Table_Employees
 	lineageTag: a60e6865-d55f-a508-a701-14d490e7e699
 
-	measure Employees = COUNTROWS ( v26_Table_Employees )
+	measure 'Employees (26)' = COUNTROWS ( v26_Table_Employees )
 		formatString: #,0
-		lineageTag: f6592c66-b3e4-411a-355c-f202dfad89b2
+		lineageTag: 8b5dba90-6b38-6a24-0a50-06d099520bbd
 
-	measure 'Average Salary' = AVERAGE ( v26_Table_Employees[Salary] )
+	measure 'Average Salary (26)' = AVERAGE ( v26_Table_Employees[Salary] )
 		formatString: "£"#,0
-		lineageTag: f8802755-3803-d4ac-6b25-b10d59ad0c95
+		lineageTag: 0ae82d62-b36b-b2ee-317d-a2c29b5b4a30
 
 	column EmployeeId
 		dataType: int64

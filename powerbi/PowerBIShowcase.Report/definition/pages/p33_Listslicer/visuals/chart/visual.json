@@ -42,11 +42,12 @@
                       "Entity": "v33_ListSlicer_StoreSales"
                     }
                   },
-                  "Property": "Total Sales"
+                  "Property": "Total Sales (33)"
                 }
               },
-              "queryRef": "v33_ListSlicer_StoreSales.Total Sales",
-              "nativeQueryRef": "Total Sales"
+              "queryRef": "v33_ListSlicer_StoreSales.Total Sales (33)",
+              "nativeQueryRef": "Total Sales (33)",
+              "displayName": "Total Sales"
             }
           ]
         }

@@ -121,7 +121,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Invoice Total =",
+                    "value": "Invoice Total (31) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -146,7 +146,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Invoices =",
+                    "value": "Invoices (31) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

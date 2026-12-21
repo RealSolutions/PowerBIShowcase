@@ -110,7 +110,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Revenue =",
+                    "value": "Total Revenue (23) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -135,7 +135,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Order Count =",
+                    "value": "Order Count (23) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -160,7 +160,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Average Order Value =",
+                    "value": "Average Order Value (23) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -173,7 +173,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    DIVIDE ( [Total Revenue], [Order Count] )",
+                    "value": "    DIVIDE ( [Total Revenue (23)], [Order Count (23)] )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -185,7 +185,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Distinct Customers =",
+                    "value": "Distinct Customers (23) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

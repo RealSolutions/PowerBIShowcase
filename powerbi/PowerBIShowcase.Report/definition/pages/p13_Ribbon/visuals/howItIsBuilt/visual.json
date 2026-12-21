@@ -109,7 +109,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Y-axis: [Total Sales]",
+                    "value": "  Y-axis: [Total Sales (13)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -120,7 +120,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Tooltips: [Sales Rank]",
+                    "value": "  Tooltips: [Sales Rank (13)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -143,7 +143,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Sales =",
+                    "value": "Total Sales (13) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -168,7 +168,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Sales Rank =",
+                    "value": "Sales Rank (13) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -181,7 +181,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "    IF ( HASONEVALUE ( v13_Ribbon_ProductLineSales[ProductLine] ), RANKX ( ALLSELECTED ( v13_Ribbon_ProductLineSales[ProductLine] ), [Total Sales] ) )",
+                    "value": "    IF ( HASONEVALUE ( v13_Ribbon_ProductLineSales[ProductLine] ), RANKX ( ALLSELECTED ( v13_Ribbon_ProductLineSales[ProductLine] ), [Total Sales (13)] ) )",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

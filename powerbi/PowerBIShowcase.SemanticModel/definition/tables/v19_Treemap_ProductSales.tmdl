@@ -1,9 +1,9 @@
 table v19_Treemap_ProductSales
 	lineageTag: feb16104-1e1c-8d51-b870-fd2895f9d40e
 
-	measure 'Total Sales' = SUM ( v19_Treemap_ProductSales[Sales] )
+	measure 'Total Sales (19)' = SUM ( v19_Treemap_ProductSales[Sales] )
 		formatString: "£"#,0
-		lineageTag: 157666bb-8617-a69e-7f31-09d73324c5fe
+		lineageTag: 68caa8d0-0154-d0f3-bbf6-3ae9cb414f4c
 
 	column Id
 		dataType: int64

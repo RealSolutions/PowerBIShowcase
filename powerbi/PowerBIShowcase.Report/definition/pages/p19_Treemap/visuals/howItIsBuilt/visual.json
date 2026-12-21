@@ -109,7 +109,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "  Values: [Total Sales]",
+                    "value": "  Values: [Total Sales (19)]",
                     "textStyle": {
                       "fontSize": "10pt",
                       "color": "#3D4A5C"
@@ -132,7 +132,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Total Sales =",
+                    "value": "Total Sales (19) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

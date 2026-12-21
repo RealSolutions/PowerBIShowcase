@@ -1,9 +1,9 @@
 table v36_ArcGIS_Incidents
 	lineageTag: 818e0a44-501d-f6db-cd42-b23801648924
 
-	measure Incidents = COUNTROWS ( v36_ArcGIS_Incidents )
+	measure 'Incidents (36)' = COUNTROWS ( v36_ArcGIS_Incidents )
 		formatString: #,0
-		lineageTag: 74c9e65e-5281-605b-01b4-94bf55a240d4
+		lineageTag: 0ae40918-d84d-93b0-1e2f-74d243cd25ea
 
 	column IncidentId
 		dataType: int64

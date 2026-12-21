@@ -96,11 +96,12 @@
                       "Entity": "v21_AzureMap_StoreLocations"
                     }
                   },
-                  "Property": "Store Sales"
+                  "Property": "Store Sales (21)"
                 }
               },
-              "queryRef": "v21_AzureMap_StoreLocations.Store Sales",
-              "nativeQueryRef": "Store Sales"
+              "queryRef": "v21_AzureMap_StoreLocations.Store Sales (21)",
+              "nativeQueryRef": "Store Sales (21)",
+              "displayName": "Store Sales"
             }
           ]
         }

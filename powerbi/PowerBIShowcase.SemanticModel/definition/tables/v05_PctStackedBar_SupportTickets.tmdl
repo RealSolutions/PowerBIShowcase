@@ -1,13 +1,13 @@
 table v05_PctStackedBar_SupportTickets
 	lineageTag: c681cc65-efb8-9a43-6e64-db9c1dd5eedb
 
-	measure Tickets = COUNTROWS ( v05_PctStackedBar_SupportTickets )
+	measure 'Tickets (05)' = COUNTROWS ( v05_PctStackedBar_SupportTickets )
 		formatString: #,0
-		lineageTag: c9103c05-f526-1c30-7fef-1689b7f2f9fa
+		lineageTag: a4699a4d-63fd-f7c8-2b52-49f3e4c79022
 
-	measure 'Share of Product Tickets' = DIVIDE ( [Tickets], CALCULATE ( [Tickets], REMOVEFILTERS ( v05_PctStackedBar_SupportTickets[Priority], v05_PctStackedBar_SupportTickets[PriorityOrder] ) ) )
+	measure 'Share of Product Tickets (05)' = DIVIDE ( [Tickets (05)], CALCULATE ( [Tickets (05)], REMOVEFILTERS ( v05_PctStackedBar_SupportTickets[Priority], v05_PctStackedBar_SupportTickets[PriorityOrder] ) ) )
 		formatString: 0.0%
-		lineageTag: 5dcd83cf-8a32-7311-a912-ff1a0adb7cd1
+		lineageTag: 4305098e-23e6-af29-7312-8c5591960961
 
 	column TicketId
 		dataType: int64

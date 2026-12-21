@@ -42,11 +42,12 @@
                       "Entity": "v20_ShapeMap_SalesByState"
                     }
                   },
-                  "Property": "Total Sales"
+                  "Property": "Total Sales (20)"
                 }
               },
-              "queryRef": "v20_ShapeMap_SalesByState.Total Sales",
-              "nativeQueryRef": "Total Sales"
+              "queryRef": "v20_ShapeMap_SalesByState.Total Sales (20)",
+              "nativeQueryRef": "Total Sales (20)",
+              "displayName": "Total Sales"
             }
           ]
         }

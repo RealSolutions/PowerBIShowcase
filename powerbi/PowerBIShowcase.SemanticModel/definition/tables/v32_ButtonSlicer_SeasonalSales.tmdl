@@ -1,9 +1,9 @@
 table v32_ButtonSlicer_SeasonalSales
 	lineageTag: 24ad49b3-3559-01b9-b95d-61b8bc63501d
 
-	measure 'Total Sales' = SUM ( v32_ButtonSlicer_SeasonalSales[Sales] )
+	measure 'Total Sales (32)' = SUM ( v32_ButtonSlicer_SeasonalSales[Sales] )
 		formatString: "£"#,0
-		lineageTag: e4d458f0-9189-43a7-0e76-7b8ebdcc7d75
+		lineageTag: d5f71d13-6077-83d8-2c03-1f2c9d0873d2
 
 	column Id
 		dataType: int64

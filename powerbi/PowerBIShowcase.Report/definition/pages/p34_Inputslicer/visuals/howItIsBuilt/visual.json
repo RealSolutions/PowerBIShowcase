@@ -121,7 +121,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Customers =",
+                    "value": "Customers (34) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",
@@ -146,7 +146,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Lifetime Spend =",
+                    "value": "Lifetime Spend (34) =",
                     "textStyle": {
                       "fontFamily": "Consolas",
                       "fontSize": "9pt",

@@ -60,11 +60,12 @@
                       "Entity": "v11_LineStackedColumn_Sales"
                     }
                   },
-                  "Property": "Actual Sales"
+                  "Property": "Actual Sales (11)"
                 }
               },
-              "queryRef": "v11_LineStackedColumn_Sales.Actual Sales",
-              "nativeQueryRef": "Actual Sales"
+              "queryRef": "v11_LineStackedColumn_Sales.Actual Sales (11)",
+              "nativeQueryRef": "Actual Sales (11)",
+              "displayName": "Actual Sales"
             }
           ]
         },
@@ -78,11 +79,12 @@
                       "Entity": "v11_LineStackedColumn_Sales"
                     }
                   },
-                  "Property": "Sales Target"
+                  "Property": "Sales Target (11)"
                 }
               },
-              "queryRef": "v11_LineStackedColumn_Sales.Sales Target",
-              "nativeQueryRef": "Sales Target"
+              "queryRef": "v11_LineStackedColumn_Sales.Sales Target (11)",
+              "nativeQueryRef": "Sales Target (11)",
+              "displayName": "Sales Target"
             }
           ]
         },
@@ -96,11 +98,12 @@
                       "Entity": "v11_LineStackedColumn_Sales"
                     }
                   },
-                  "Property": "Variance to Target"
+                  "Property": "Variance to Target (11)"
                 }
               },
-              "queryRef": "v11_LineStackedColumn_Sales.Variance to Target",
-              "nativeQueryRef": "Variance to Target"
+              "queryRef": "v11_LineStackedColumn_Sales.Variance to Target (11)",
+              "nativeQueryRef": "Variance to Target (11)",
+              "displayName": "Variance to Target"
             }
           ]
         }
