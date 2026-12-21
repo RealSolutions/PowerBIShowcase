@@ -1,0 +1,72 @@
+table v21_AzureMap_StoreLocations
+	lineageTag: 461471cd-bca9-c0ed-1113-750e5417b1c8
+
+	measure 'Store Sales' = SUM ( v21_AzureMap_StoreLocations[AnnualSales] )
+		formatString: "£"#,0
+		lineageTag: 67c4cba2-d260-6da3-9ea6-130dd330db26
+
+	column StoreId
+		dataType: int64
+		formatString: 0
+		lineageTag: d4508f31-13e3-59c4-4102-23284876de07
+		summarizeBy: none
+		sourceColumn: StoreId
+
+		annotation SummarizationSetBy = Automatic
+
+	column City
+		dataType: string
+		dataCategory: City
+		lineageTag: 5c03360f-1844-8f5d-7054-958308ee0db3
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = Automatic
+
+	column StoreFormat
+		dataType: string
+		lineageTag: f1472bb4-f762-41ff-93b7-6139195f1da0
+		summarizeBy: none
+		sourceColumn: StoreFormat
+
+		annotation SummarizationSetBy = Automatic
+
+	column Latitude
+		dataType: double
+		formatString: 0.000000
+		dataCategory: Latitude
+		lineageTag: 067a86bc-84a6-3dd7-7c89-6747ac3b55d7
+		summarizeBy: none
+		sourceColumn: Latitude
+
+		annotation SummarizationSetBy = Automatic
+
+	column Longitude
+		dataType: double
+		formatString: 0.000000
+		dataCategory: Longitude
+		lineageTag: 50e48da2-2c55-64cc-169d-a39eb3557dfa
+		summarizeBy: none
+		sourceColumn: Longitude
+
+		annotation SummarizationSetBy = Automatic
+
+	column AnnualSales
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3adee5e0-53a6-c15f-013e-fe943f4e815c
+		summarizeBy: none
+		sourceColumn: AnnualSales
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v21_AzureMap_StoreLocations = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v21_AzureMap_StoreLocations"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

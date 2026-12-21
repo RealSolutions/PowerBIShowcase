@@ -1,0 +1,72 @@
+table v27_Matrix_Sales
+	lineageTag: 00aedeba-4721-f4a1-37c9-91d243b04fa5
+
+	measure 'Total Sales' = SUM ( v27_Matrix_Sales[Sales] )
+		formatString: "£"#,0
+		lineageTag: c70fdc92-9df8-8da4-85cc-4a38fa70ddca
+
+	measure '% of Grand Total' = DIVIDE ( [Total Sales], CALCULATE ( [Total Sales], ALLSELECTED ( v27_Matrix_Sales ) ) )
+		formatString: 0.0%
+		lineageTag: 13bd82e9-f9b2-f942-fa6e-438dd2222a90
+
+	column Id
+		dataType: int64
+		formatString: 0
+		lineageTag: 95d8f382-c135-d1d9-4d7c-923ce02e9fb2
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: 583a0622-ae1d-cc6b-ca05-7c457d367dc5
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: 0e859b89-e5e9-0d8d-fd56-e3a7066dc457
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column SalesYear
+		dataType: int64
+		formatString: 0
+		lineageTag: eaeee43c-9079-0d7b-3587-1e2c8c104b94
+		summarizeBy: none
+		sourceColumn: SalesYear
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: string
+		lineageTag: e05f3b97-e707-4055-df73-f4412143a7dd
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 92146ea2-fe52-1fcc-c2e3-b912508df7c6
+		summarizeBy: none
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v27_Matrix_Sales = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v27_Matrix_Sales"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

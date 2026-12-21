@@ -1,0 +1,22 @@
+table v11_LineStackedColumn_Month
+	lineageTag: de4359cf-c128-aaf6-6fdb-c6063aaf5319
+
+	column SalesMonth
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 59dc2091-dc15-3ba4-4ff4-a3d7ca297f9c
+		summarizeBy: none
+		sourceColumn: SalesMonth
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v11_LineStackedColumn_Month = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v11_LineStackedColumn_Month"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

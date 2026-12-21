@@ -1,0 +1,71 @@
+table v30_Narrative_MonthlySales
+	lineageTag: cc0dc818-a979-264d-c150-faeccd863ab9
+
+	measure 'Total Sales' = SUM ( v30_Narrative_MonthlySales[Sales] )
+		formatString: "£"#,0
+		lineageTag: d33e595d-895f-fbe8-468b-59e1f0982654
+
+	measure 'Sales Narrative' =
+			VAR TotalSales = [Total Sales]
+			VAR FirstMonth = MIN ( v30_Narrative_MonthlySales[SalesMonth] )
+			VAR LastMonth = MAX ( v30_Narrative_MonthlySales[SalesMonth] )
+			VAR FirstSales = CALCULATE ( [Total Sales], v30_Narrative_MonthlySales[SalesMonth] = FirstMonth )
+			VAR LastSales = CALCULATE ( [Total Sales], v30_Narrative_MonthlySales[SalesMonth] = LastMonth )
+			VAR Growth = DIVIDE ( LastSales - FirstSales, FirstSales )
+			VAR TopRegion = MAXX ( TOPN ( 1, VALUES ( v30_Narrative_MonthlySales[Region] ), [Total Sales] ), v30_Narrative_MonthlySales[Region] )
+			VAR TopShare = DIVIDE ( CALCULATE ( [Total Sales], v30_Narrative_MonthlySales[Region] = TopRegion ), TotalSales )
+			VAR BestMonth = MAXX ( TOPN ( 1, VALUES ( v30_Narrative_MonthlySales[SalesMonth] ), [Total Sales] ), v30_Narrative_MonthlySales[SalesMonth] )
+			RETURN
+				"Sales from " & FORMAT ( FirstMonth, "mmm yyyy" ) & " to " & FORMAT ( LastMonth, "mmm yyyy" )
+					& " totalled " & FORMAT ( TotalSales, "£#,0" ) & ". "
+					& TopRegion & " was the strongest region with " & FORMAT ( TopShare, "0%" ) & " of sales. "
+					& "Monthly sales " & IF ( Growth >= 0, "grew ", "fell " ) & FORMAT ( ABS ( Growth ), "0%" )
+					& " from " & FORMAT ( FirstMonth, "mmmm" ) & " to " & FORMAT ( LastMonth, "mmmm" )
+					& ", and the best month was " & FORMAT ( BestMonth, "mmmm" ) & "."
+		lineageTag: 51023bd3-5294-cbe1-52b0-94bb3b2f6667
+
+	column Id
+		dataType: int64
+		formatString: 0
+		lineageTag: 1262ab67-2d09-6f5a-fa13-c2b5a562037c
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column SalesMonth
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: e0e97d78-1fe7-74a2-1b90-07c805926ad8
+		summarizeBy: none
+		sourceColumn: SalesMonth
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: c5a64790-e74c-e2f8-26a7-917b4e676819
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4c9c3bbd-6967-72ea-33da-fcdb2059d6f6
+		summarizeBy: none
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v30_Narrative_MonthlySales = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v30_Narrative_MonthlySales"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

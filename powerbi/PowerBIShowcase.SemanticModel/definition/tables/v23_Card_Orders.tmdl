@@ -1,0 +1,65 @@
+table v23_Card_Orders
+	lineageTag: 3d1e08ee-0e91-a50b-6dbb-6b1f3dc426ef
+
+	measure 'Total Revenue' = SUM ( v23_Card_Orders[Amount] )
+		formatString: "£"#,0
+		lineageTag: 4aedb2e1-035a-de65-576e-5918afc6214e
+
+	measure 'Order Count' = COUNTROWS ( v23_Card_Orders )
+		formatString: #,0
+		lineageTag: 3616d041-58fd-4e9c-a1ce-9d33ecc5eeac
+
+	measure 'Average Order Value' = DIVIDE ( [Total Revenue], [Order Count] )
+		formatString: "£"#,0.00
+		lineageTag: 8d694818-6977-eac8-9c20-3c0dffe67c7e
+
+	measure 'Distinct Customers' = DISTINCTCOUNT ( v23_Card_Orders[CustomerId] )
+		formatString: #,0
+		lineageTag: cc9d6ce6-bcdd-e9cc-5bcc-6e16c06992c7
+
+	column OrderId
+		dataType: int64
+		formatString: 0
+		lineageTag: f724df6d-55a2-e94c-d059-61284067e973
+		summarizeBy: none
+		sourceColumn: OrderId
+
+		annotation SummarizationSetBy = Automatic
+
+	column OrderDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: b7c90663-d325-9aa1-47c6-35a727a777c1
+		summarizeBy: none
+		sourceColumn: OrderDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column CustomerId
+		dataType: int64
+		formatString: 0
+		lineageTag: 54b7fbba-6c22-a8f2-bee1-76bd96357c54
+		summarizeBy: none
+		sourceColumn: CustomerId
+
+		annotation SummarizationSetBy = Automatic
+
+	column Amount
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4ce8c8b0-618c-ea9c-3cbf-136cc1b2a09f
+		summarizeBy: none
+		sourceColumn: Amount
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v23_Card_Orders = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v23_Card_Orders"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

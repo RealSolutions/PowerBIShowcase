@@ -1,0 +1,56 @@
+table v10_PctStackedArea_DeviceTraffic
+	lineageTag: 8c8210cd-f10f-502f-45ab-480cae617392
+
+	measure 'Total Sessions' = SUM ( v10_PctStackedArea_DeviceTraffic[Sessions] )
+		formatString: #,0
+		lineageTag: 7c93c088-cc1e-d22f-bd65-b83434541c13
+
+	measure 'Share of Sessions' = DIVIDE ( [Total Sessions], CALCULATE ( [Total Sessions], REMOVEFILTERS ( v10_PctStackedArea_DeviceTraffic[DeviceType] ) ) )
+		formatString: 0.0%
+		lineageTag: 8be2c601-38ce-0595-dbff-ba5915d7c787
+
+	column Id
+		dataType: int64
+		formatString: 0
+		lineageTag: 37c51a2c-b9db-ecd2-eb38-032b39058ea6
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column SessionMonth
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: c951158b-f1e4-6958-f5ab-5d91de042078
+		summarizeBy: none
+		sourceColumn: SessionMonth
+
+		annotation SummarizationSetBy = Automatic
+
+	column DeviceType
+		dataType: string
+		lineageTag: 8f473d1d-b734-5bf1-4560-56f90461fa54
+		summarizeBy: none
+		sourceColumn: DeviceType
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sessions
+		dataType: int64
+		formatString: #,0
+		lineageTag: 5d892bcb-6c09-e249-5c04-3ca402f2e085
+		summarizeBy: none
+		sourceColumn: Sessions
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v10_PctStackedArea_DeviceTraffic = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v10_PctStackedArea_DeviceTraffic"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

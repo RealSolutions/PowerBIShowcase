@@ -1,0 +1,59 @@
+table v15_Funnel_SalesPipeline
+	lineageTag: 88f70e11-28ef-8ca9-2697-a1819072ad04
+
+	measure 'Opportunities Reaching Stage' =
+			VAR ThisStage = MAX ( v15_Funnel_Stage[StageOrder] )
+			RETURN
+				CALCULATE ( COUNTROWS ( v15_Funnel_SalesPipeline ), v15_Funnel_SalesPipeline[FurthestStageOrder] >= ThisStage )
+		formatString: #,0
+		lineageTag: 446a31cb-5090-997c-2fa6-d7ef09c44016
+
+	measure 'Conversion from Lead' = DIVIDE ( [Opportunities Reaching Stage], CALCULATE ( [Opportunities Reaching Stage], REMOVEFILTERS ( v15_Funnel_Stage ), v15_Funnel_Stage[StageOrder] = 1 ) )
+		formatString: 0.0%
+		lineageTag: 20fa6556-d2f5-e7fe-1005-cf5a25814eae
+
+	column OpportunityId
+		dataType: int64
+		formatString: 0
+		lineageTag: 958bf77c-4a9a-7c31-3311-4674148b1107
+		summarizeBy: none
+		sourceColumn: OpportunityId
+
+		annotation SummarizationSetBy = Automatic
+
+	column Owner
+		dataType: string
+		lineageTag: b85b7d69-aeae-fa5f-e595-27cfca1dfdb4
+		summarizeBy: none
+		sourceColumn: Owner
+
+		annotation SummarizationSetBy = Automatic
+
+	column FurthestStageOrder
+		dataType: int64
+		formatString: 0
+		lineageTag: 47f9262b-f381-149c-6a7f-ba0255eec545
+		summarizeBy: none
+		sourceColumn: FurthestStageOrder
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 31c50409-5a41-8400-ee7d-d37ddd0181b1
+		summarizeBy: none
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v15_Funnel_SalesPipeline = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v15_Funnel_SalesPipeline"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

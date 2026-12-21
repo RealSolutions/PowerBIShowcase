@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "slicer",
+  "position": {
+    "x": 16,
+    "y": 104,
+    "z": 10900,
+    "height": 110,
+    "width": 884,
+    "tabOrder": 10900
+  },
+  "visual": {
+    "visualType": "advancedSlicerVisual",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v32_ButtonSlicer_SeasonalSales"
+                    }
+                  },
+                  "Property": "Season"
+                }
+              },
+              "queryRef": "v32_ButtonSlicer_SeasonalSales.Season",
+              "nativeQueryRef": "Season",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Pick a season'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

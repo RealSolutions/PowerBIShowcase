@@ -1,0 +1,55 @@
+model Model
+	culture: en-GB
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-GB
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["SqlServer","SqlDatabase","v00_Contents_VisualCatalogue","v01_StackedBar_SalesByRegion","v02_StackedColumn_Headcount","v03_ClusteredBar_SurveyScores","v04_ClusteredColumn_QuarterlyRevenue","v05_PctStackedBar_SupportTickets","v06_PctStackedColumn_MarketShare","v07_Line_WebsiteVisits","v08_Area_SolarOutput","v09_StackedArea_EnergyMix","v10_PctStackedArea_DeviceTraffic","v11_LineStackedColumn_Month","v11_LineStackedColumn_Sales","v11_LineStackedColumn_Target","v12_LineClusteredColumn_RevenueCost","v13_Ribbon_ProductLineSales","v14_Waterfall_ProfitBridge","v15_Funnel_Stage","v15_Funnel_SalesPipeline","v16_Scatter_StorePerformance","v17_Pie_ExpenseClaims","v18_Doughnut_BudgetByDepartment","v19_Treemap_ProductSales","v20_ShapeMap_SalesByState","v21_AzureMap_StoreLocations","v22_Gauge_MonthlySales","v22_Gauge_Target","v23_Card_Orders","v24_KPI_MonthlyRevenue","v25_Slicer_Sales","v26_Table_Employees","v27_Matrix_Sales","v28_KeyInfluencers_CustomerChurn","v29_DecompTree_Sales","v30_Narrative_MonthlySales","v31_Paginated_InvoiceReport","v32_ButtonSlicer_SeasonalSales","v33_ListSlicer_StoreSales","v34_InputSlicer_Customers","v35_Image_ProductRatings","v36_ArcGIS_Incidents","v37_PowerApps_CustomerFeedback","v38_PowerAutomate_OverdueInvoices"]
+
+ref table v00_Contents_VisualCatalogue
+ref table v01_StackedBar_SalesByRegion
+ref table v02_StackedColumn_Headcount
+ref table v03_ClusteredBar_SurveyScores
+ref table v04_ClusteredColumn_QuarterlyRevenue
+ref table v05_PctStackedBar_SupportTickets
+ref table v06_PctStackedColumn_MarketShare
+ref table v07_Line_WebsiteVisits
+ref table v08_Area_SolarOutput
+ref table v09_StackedArea_EnergyMix
+ref table v10_PctStackedArea_DeviceTraffic
+ref table v11_LineStackedColumn_Month
+ref table v11_LineStackedColumn_Sales
+ref table v11_LineStackedColumn_Target
+ref table v12_LineClusteredColumn_RevenueCost
+ref table v13_Ribbon_ProductLineSales
+ref table v14_Waterfall_ProfitBridge
+ref table v15_Funnel_Stage
+ref table v15_Funnel_SalesPipeline
+ref table v16_Scatter_StorePerformance
+ref table v17_Pie_ExpenseClaims
+ref table v18_Doughnut_BudgetByDepartment
+ref table v19_Treemap_ProductSales
+ref table v20_ShapeMap_SalesByState
+ref table v21_AzureMap_StoreLocations
+ref table v22_Gauge_MonthlySales
+ref table v22_Gauge_Target
+ref table v23_Card_Orders
+ref table v24_KPI_MonthlyRevenue
+ref table v25_Slicer_Sales
+ref table v26_Table_Employees
+ref table v27_Matrix_Sales
+ref table v28_KeyInfluencers_CustomerChurn
+ref table v29_DecompTree_Sales
+ref table v30_Narrative_MonthlySales
+ref table v31_Paginated_InvoiceReport
+ref table v32_ButtonSlicer_SeasonalSales
+ref table v33_ListSlicer_StoreSales
+ref table v34_InputSlicer_Customers
+ref table v35_Image_ProductRatings
+ref table v36_ArcGIS_Incidents
+ref table v37_PowerApps_CustomerFeedback
+ref table v38_PowerAutomate_OverdueInvoices

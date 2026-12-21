@@ -1,0 +1,51 @@
+table v19_Treemap_ProductSales
+	lineageTag: feb16104-1e1c-8d51-b870-fd2895f9d40e
+
+	measure 'Total Sales' = SUM ( v19_Treemap_ProductSales[Sales] )
+		formatString: "£"#,0
+		lineageTag: 157666bb-8617-a69e-7f31-09d73324c5fe
+
+	column Id
+		dataType: int64
+		formatString: 0
+		lineageTag: ed7c2e84-ee9c-1fb4-3e50-084ab4c3646f
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: d9c6f227-0664-52b1-ffad-0658533a8c1e
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column SubCategory
+		dataType: string
+		lineageTag: 595e9857-2eec-e39c-234a-bba8b61e4263
+		summarizeBy: none
+		sourceColumn: SubCategory
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1799f95e-caa3-2b71-28fb-308587a2162e
+		summarizeBy: none
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v19_Treemap_ProductSales = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v19_Treemap_ProductSales"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

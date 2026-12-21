@@ -1,0 +1,62 @@
+table v35_Image_ProductRatings
+	lineageTag: 4795d74d-d6c2-df45-82fc-965d145f8ee4
+
+	measure 'Average Rating' = AVERAGE ( v35_Image_ProductRatings[Rating] )
+		formatString: 0.0
+		lineageTag: 96dc49ef-d837-80e6-87a2-262e5afc4cac
+
+	measure Reviews = COUNTROWS ( v35_Image_ProductRatings )
+		formatString: #,0
+		lineageTag: 3a98055b-07a6-2484-4db9-eb1aa2aa7c9f
+
+	measure 'Rating Stars' =
+			VAR Stars = ROUND ( [Average Rating], 0 )
+			VAR Shapes =
+				CONCATENATEX (
+					GENERATESERIES ( 1, 5 ),
+					"<polygon transform='translate(" & ( [Value] - 1 ) * 22 & ",0)' points='10,1 12.9,7 19.5,7.6 14.5,12 16,18.5 10,15 4,18.5 5.5,12 0.5,7.6 7.1,7' fill='"
+						& IF ( [Value] <= Stars, "orange", "lightgrey" ) & "'/>",
+					""
+				)
+			RETURN
+				IF ( NOT ISBLANK ( Stars ),
+					"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='20'>" & Shapes & "</svg>" )
+		dataCategory: ImageUrl
+		lineageTag: 204cef7d-6b99-883d-3c3c-6928b7f75111
+
+	column ReviewId
+		dataType: int64
+		formatString: 0
+		lineageTag: 778fd509-a14a-f6a8-1bd4-c462debeb377
+		summarizeBy: none
+		sourceColumn: ReviewId
+
+		annotation SummarizationSetBy = Automatic
+
+	column Product
+		dataType: string
+		lineageTag: 2adfc085-def6-8364-99f0-705195a3b0dd
+		summarizeBy: none
+		sourceColumn: Product
+
+		annotation SummarizationSetBy = Automatic
+
+	column Rating
+		dataType: int64
+		formatString: #,0
+		lineageTag: 829148cd-8d60-cd79-6d70-7799ec8a6915
+		summarizeBy: none
+		sourceColumn: Rating
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v35_Image_ProductRatings = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v35_Image_ProductRatings"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

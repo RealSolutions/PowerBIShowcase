@@ -1,0 +1,45 @@
+table v07_Line_WebsiteVisits
+	lineageTag: 6c4bd136-b358-5a3a-f007-8ec0cd4fc3c7
+
+	measure 'Total Visits' = SUM ( v07_Line_WebsiteVisits[Visits] )
+		formatString: #,0
+		lineageTag: 81a3e1f4-c437-be92-067c-24a1b23bea25
+
+	measure 'Visits 7 Day Avg' =
+			VAR LastDay = MAX ( v07_Line_WebsiteVisits[VisitDate] )
+			RETURN
+				AVERAGEX (
+					FILTER ( ALL ( v07_Line_WebsiteVisits[VisitDate] ), v07_Line_WebsiteVisits[VisitDate] > LastDay - 7 && v07_Line_WebsiteVisits[VisitDate] <= LastDay ),
+					CALCULATE ( [Total Visits] )
+				)
+		formatString: #,0
+		lineageTag: ec1afd5e-8537-9b35-8633-a9fa2826a12e
+
+	column VisitDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: b2385eed-83d4-0ed5-7dc8-2a2ca40d01bb
+		summarizeBy: none
+		sourceColumn: VisitDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column Visits
+		dataType: int64
+		formatString: #,0
+		lineageTag: 1ec55c26-9fd4-aba2-4ad1-917053a0054e
+		summarizeBy: none
+		sourceColumn: Visits
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v07_Line_WebsiteVisits = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v07_Line_WebsiteVisits"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

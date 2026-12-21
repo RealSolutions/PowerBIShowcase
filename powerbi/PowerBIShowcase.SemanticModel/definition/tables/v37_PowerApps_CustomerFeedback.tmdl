@@ -1,0 +1,80 @@
+table v37_PowerApps_CustomerFeedback
+	lineageTag: 41ab7f5d-0bdb-95e3-d503-952a682dceb4
+
+	measure 'Feedback Count' = COUNTROWS ( v37_PowerApps_CustomerFeedback )
+		formatString: #,0
+		lineageTag: ac8c00b6-9e86-4272-a0db-489a35ffc4fb
+
+	measure 'Average Rating' = AVERAGE ( v37_PowerApps_CustomerFeedback[Rating] )
+		formatString: 0.0
+		lineageTag: 0d8524a2-9a59-3b15-6eb1-efccd6ad877a
+
+	column FeedbackId
+		dataType: int64
+		formatString: 0
+		lineageTag: 6fe4ffed-95ce-2a4a-74a0-4eb1c653dd81
+		summarizeBy: none
+		sourceColumn: FeedbackId
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReceivedOn
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 9f905696-2751-7205-2e0a-208668899ef0
+		summarizeBy: none
+		sourceColumn: ReceivedOn
+
+		annotation SummarizationSetBy = Automatic
+
+	column CustomerName
+		dataType: string
+		lineageTag: c5cbf898-e456-2885-d787-1a127ec9676b
+		summarizeBy: none
+		sourceColumn: CustomerName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Rating
+		dataType: int64
+		formatString: #,0
+		lineageTag: 2a687da9-de24-a521-c9a3-918c39aa5d38
+		summarizeBy: none
+		sourceColumn: Rating
+
+		annotation SummarizationSetBy = Automatic
+
+	column Comment
+		dataType: string
+		lineageTag: 4455bcd1-f459-d14f-d847-f6b529f4a22e
+		summarizeBy: none
+		sourceColumn: Comment
+
+		annotation SummarizationSetBy = Automatic
+
+	column FollowUpStatus
+		dataType: string
+		lineageTag: 7ef6e877-d12d-b121-da84-cdf2afe514ea
+		summarizeBy: none
+		sourceColumn: FollowUpStatus
+
+		annotation SummarizationSetBy = Automatic
+
+	column FollowUpNote
+		dataType: string
+		lineageTag: 579ef7f8-e5df-6845-b406-a32a43916548
+		summarizeBy: none
+		sourceColumn: FollowUpNote
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v37_PowerApps_CustomerFeedback = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v37_PowerApps_CustomerFeedback"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

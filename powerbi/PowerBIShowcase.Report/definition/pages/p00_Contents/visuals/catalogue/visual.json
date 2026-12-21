@@ -1,0 +1,172 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "catalogue",
+  "position": {
+    "x": 16,
+    "y": 108,
+    "z": 200,
+    "height": 600,
+    "width": 1248,
+    "tabOrder": 200
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v00_Contents_VisualCatalogue"
+                    }
+                  },
+                  "Property": "PageNo"
+                }
+              },
+              "queryRef": "v00_Contents_VisualCatalogue.PageNo",
+              "nativeQueryRef": "PageNo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v00_Contents_VisualCatalogue"
+                    }
+                  },
+                  "Property": "Visual"
+                }
+              },
+              "queryRef": "v00_Contents_VisualCatalogue.Visual",
+              "nativeQueryRef": "Visual"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v00_Contents_VisualCatalogue"
+                    }
+                  },
+                  "Property": "BestFor"
+                }
+              },
+              "queryRef": "v00_Contents_VisualCatalogue.BestFor",
+              "nativeQueryRef": "BestFor"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v00_Contents_VisualCatalogue"
+                    }
+                  },
+                  "Property": "SqlScript"
+                }
+              },
+              "queryRef": "v00_Contents_VisualCatalogue.SqlScript",
+              "nativeQueryRef": "SqlScript"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v00_Contents_VisualCatalogue"
+                    }
+                  },
+                  "Property": "SqlTables"
+                }
+              },
+              "queryRef": "v00_Contents_VisualCatalogue.SqlTables",
+              "nativeQueryRef": "SqlTables"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v00_Contents_VisualCatalogue"
+                    }
+                  },
+                  "Property": "DaxMeasures"
+                }
+              },
+              "queryRef": "v00_Contents_VisualCatalogue.DaxMeasures",
+              "nativeQueryRef": "DaxMeasures"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v00_Contents_VisualCatalogue"
+                    }
+                  },
+                  "Property": "ManualStep"
+                }
+              },
+              "queryRef": "v00_Contents_VisualCatalogue.ManualStep",
+              "nativeQueryRef": "ManualStep"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Visual catalogue (also in SQL: dbo.v00_Contents_VisualCatalogue)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

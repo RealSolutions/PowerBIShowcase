@@ -1,0 +1,63 @@
+table v34_InputSlicer_Customers
+	lineageTag: 0ff93751-530a-4879-8cda-f4ae7e5e0a7a
+
+	measure Customers = COUNTROWS ( v34_InputSlicer_Customers )
+		formatString: #,0
+		lineageTag: 962b5752-609c-971a-6db7-8550a243f3f0
+
+	measure 'Lifetime Spend' = SUM ( v34_InputSlicer_Customers[LifetimeSpend] )
+		formatString: "£"#,0.00
+		lineageTag: e1b12364-97fd-cc71-9d7d-28d1692e5ac7
+
+	column CustomerId
+		dataType: int64
+		formatString: 0
+		lineageTag: 2cc47840-925d-b5d8-95cf-998ea932c4d4
+		summarizeBy: none
+		sourceColumn: CustomerId
+
+		annotation SummarizationSetBy = Automatic
+
+	column CustomerName
+		dataType: string
+		lineageTag: 20056521-2cdf-560c-e27d-854e89989737
+		summarizeBy: none
+		sourceColumn: CustomerName
+
+		annotation SummarizationSetBy = Automatic
+
+	column City
+		dataType: string
+		lineageTag: 7bc2e95a-0873-933d-58ef-a5f7022b7398
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = Automatic
+
+	column Email
+		dataType: string
+		lineageTag: 840c2e39-05a5-e5fe-ec03-648f482fd152
+		summarizeBy: none
+		sourceColumn: Email
+
+		annotation SummarizationSetBy = Automatic
+
+	column LifetimeSpend
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f2b506d5-72fd-810e-1161-392f6b3e57fe
+		summarizeBy: sum
+		sourceColumn: LifetimeSpend
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v34_InputSlicer_Customers = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v34_InputSlicer_Customers"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

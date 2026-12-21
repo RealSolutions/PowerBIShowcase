@@ -1,0 +1,155 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "main",
+  "position": {
+    "x": 16,
+    "y": 104,
+    "z": 6600,
+    "height": 604,
+    "width": 884,
+    "tabOrder": 6600
+  },
+  "visual": {
+    "visualType": "azureMap",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v21_AzureMap_StoreLocations"
+                    }
+                  },
+                  "Property": "City"
+                }
+              },
+              "queryRef": "v21_AzureMap_StoreLocations.City",
+              "nativeQueryRef": "City",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v21_AzureMap_StoreLocations"
+                    }
+                  },
+                  "Property": "StoreFormat"
+                }
+              },
+              "queryRef": "v21_AzureMap_StoreLocations.StoreFormat",
+              "nativeQueryRef": "StoreFormat"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v21_AzureMap_StoreLocations"
+                    }
+                  },
+                  "Property": "Latitude"
+                }
+              },
+              "queryRef": "v21_AzureMap_StoreLocations.Latitude",
+              "nativeQueryRef": "Latitude"
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v21_AzureMap_StoreLocations"
+                    }
+                  },
+                  "Property": "Longitude"
+                }
+              },
+              "queryRef": "v21_AzureMap_StoreLocations.Longitude",
+              "nativeQueryRef": "Longitude"
+            }
+          ]
+        },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v21_AzureMap_StoreLocations"
+                    }
+                  },
+                  "Property": "Store Sales"
+                }
+              },
+              "queryRef": "v21_AzureMap_StoreLocations.Store Sales",
+              "nativeQueryRef": "Store Sales"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "legend": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'UK stores by annual sales'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

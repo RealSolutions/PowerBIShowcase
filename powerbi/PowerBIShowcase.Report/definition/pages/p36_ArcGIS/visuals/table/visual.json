@@ -1,0 +1,144 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "table",
+  "position": {
+    "x": 16,
+    "y": 104,
+    "z": 12500,
+    "height": 604,
+    "width": 884,
+    "tabOrder": 12500
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v36_ArcGIS_Incidents"
+                    }
+                  },
+                  "Property": "Town"
+                }
+              },
+              "queryRef": "v36_ArcGIS_Incidents.Town",
+              "nativeQueryRef": "Town"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v36_ArcGIS_Incidents"
+                    }
+                  },
+                  "Property": "Severity"
+                }
+              },
+              "queryRef": "v36_ArcGIS_Incidents.Severity",
+              "nativeQueryRef": "Severity"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v36_ArcGIS_Incidents"
+                    }
+                  },
+                  "Property": "Latitude"
+                }
+              },
+              "queryRef": "v36_ArcGIS_Incidents.Latitude",
+              "nativeQueryRef": "Latitude"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v36_ArcGIS_Incidents"
+                    }
+                  },
+                  "Property": "Longitude"
+                }
+              },
+              "queryRef": "v36_ArcGIS_Incidents.Longitude",
+              "nativeQueryRef": "Longitude"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v36_ArcGIS_Incidents"
+                    }
+                  },
+                  "Property": "ReportedOn"
+                }
+              },
+              "queryRef": "v36_ArcGIS_Incidents.ReportedOn",
+              "nativeQueryRef": "ReportedOn"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Incident data ready for the ArcGIS visual (add it in this space)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

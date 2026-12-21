@@ -1,0 +1,60 @@
+table v01_StackedBar_SalesByRegion
+	lineageTag: 1ae395b6-d622-69eb-4f99-9f07e29c0c63
+
+	measure 'Total Sales' = SUM ( v01_StackedBar_SalesByRegion[SalesAmount] )
+		formatString: "£"#,0
+		lineageTag: 0cffb3dd-ea2f-9de0-4453-8efae195f895
+
+	column Id
+		dataType: int64
+		formatString: 0
+		lineageTag: 29c22936-273a-ae68-223a-c8df33f850d9
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: 5f8fa431-d520-3362-73e7-b043118fd17c
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductCategory
+		dataType: string
+		lineageTag: 47a74b97-6813-2420-f3fe-7a852cc13c8c
+		summarizeBy: none
+		sourceColumn: ProductCategory
+
+		annotation SummarizationSetBy = Automatic
+
+	column SaleMonth
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 8b989169-bde9-6b40-6c05-3f877ce8c873
+		summarizeBy: none
+		sourceColumn: SaleMonth
+
+		annotation SummarizationSetBy = Automatic
+
+	column SalesAmount
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 8cb378b2-a5bd-8be8-eb47-d6f80e53ee1a
+		summarizeBy: none
+		sourceColumn: SalesAmount
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v01_StackedBar_SalesByRegion = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v01_StackedBar_SalesByRegion"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

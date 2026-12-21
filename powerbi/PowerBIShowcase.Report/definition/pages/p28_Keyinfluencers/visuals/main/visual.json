@@ -1,0 +1,133 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "main",
+  "position": {
+    "x": 16,
+    "y": 104,
+    "z": 9600,
+    "height": 604,
+    "width": 884,
+    "tabOrder": 9600
+  },
+  "visual": {
+    "visualType": "keyDriversVisual",
+    "query": {
+      "queryState": {
+        "Target": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v28_KeyInfluencers_CustomerChurn"
+                    }
+                  },
+                  "Property": "Churned"
+                }
+              },
+              "queryRef": "v28_KeyInfluencers_CustomerChurn.Churned",
+              "nativeQueryRef": "Churned"
+            }
+          ]
+        },
+        "ExplainBy": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v28_KeyInfluencers_CustomerChurn"
+                    }
+                  },
+                  "Property": "ContractType"
+                }
+              },
+              "queryRef": "v28_KeyInfluencers_CustomerChurn.ContractType",
+              "nativeQueryRef": "ContractType"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v28_KeyInfluencers_CustomerChurn"
+                    }
+                  },
+                  "Property": "PaymentMethod"
+                }
+              },
+              "queryRef": "v28_KeyInfluencers_CustomerChurn.PaymentMethod",
+              "nativeQueryRef": "PaymentMethod"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v28_KeyInfluencers_CustomerChurn"
+                    }
+                  },
+                  "Property": "TenureBand"
+                }
+              },
+              "queryRef": "v28_KeyInfluencers_CustomerChurn.TenureBand",
+              "nativeQueryRef": "TenureBand"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v28_KeyInfluencers_CustomerChurn"
+                    }
+                  },
+                  "Property": "SupportCallsBand"
+                }
+              },
+              "queryRef": "v28_KeyInfluencers_CustomerChurn.SupportCallsBand",
+              "nativeQueryRef": "SupportCallsBand"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v28_KeyInfluencers_CustomerChurn"
+                    }
+                  },
+                  "Property": "MonthlyCharge"
+                }
+              },
+              "queryRef": "v28_KeyInfluencers_CustomerChurn.MonthlyCharge",
+              "nativeQueryRef": "MonthlyCharge"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'What influences customers to churn?'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

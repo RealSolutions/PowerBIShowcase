@@ -1,0 +1,51 @@
+table v04_ClusteredColumn_QuarterlyRevenue
+	lineageTag: fd67427f-2936-4bf3-2877-743ea569b844
+
+	measure 'Total Revenue' = SUM ( v04_ClusteredColumn_QuarterlyRevenue[Revenue] )
+		formatString: "£"#,0
+		lineageTag: adca04c1-1673-07ff-91cb-7e7b72b4a6be
+
+	column Id
+		dataType: int64
+		formatString: 0
+		lineageTag: ef7ee0ed-c2cc-7d1a-85be-d4888e8e3765
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: string
+		lineageTag: e3eea296-cb8a-4582-33f2-df07d187ec8b
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column Channel
+		dataType: string
+		lineageTag: f0abf172-fe08-1473-fbfa-504150f45f77
+		summarizeBy: none
+		sourceColumn: Channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column Revenue
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2f42080e-8535-3f7e-4617-a2cc9010526e
+		summarizeBy: none
+		sourceColumn: Revenue
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v04_ClusteredColumn_QuarterlyRevenue = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v04_ClusteredColumn_QuarterlyRevenue"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

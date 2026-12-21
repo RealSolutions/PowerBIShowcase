@@ -1,0 +1,96 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "main",
+  "position": {
+    "x": 16,
+    "y": 104,
+    "z": 8000,
+    "height": 300,
+    "width": 884,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "kpi",
+    "query": {
+      "queryState": {
+        "Indicator": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v24_KPI_MonthlyRevenue"
+                    }
+                  },
+                  "Property": "Total Revenue"
+                }
+              },
+              "queryRef": "v24_KPI_MonthlyRevenue.Total Revenue",
+              "nativeQueryRef": "Total Revenue"
+            }
+          ]
+        },
+        "TrendLine": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v24_KPI_MonthlyRevenue"
+                    }
+                  },
+                  "Property": "RevenueMonth"
+                }
+              },
+              "queryRef": "v24_KPI_MonthlyRevenue.RevenueMonth",
+              "nativeQueryRef": "RevenueMonth",
+              "active": true
+            }
+          ]
+        },
+        "Goal": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v24_KPI_MonthlyRevenue"
+                    }
+                  },
+                  "Property": "Revenue Goal"
+                }
+              },
+              "queryRef": "v24_KPI_MonthlyRevenue.Revenue Goal",
+              "nativeQueryRef": "Revenue Goal"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Revenue this month against goal'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

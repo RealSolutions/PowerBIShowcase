@@ -1,0 +1,97 @@
+table v28_KeyInfluencers_CustomerChurn
+	lineageTag: b6ecc055-68f2-36ce-e01f-90d9ffb9c2d0
+
+	measure Customers = COUNTROWS ( v28_KeyInfluencers_CustomerChurn )
+		formatString: #,0
+		lineageTag: 03baddf0-750c-1fc3-bfa9-e409cc90e96a
+
+	measure 'Churn Rate' = DIVIDE ( CALCULATE ( [Customers], v28_KeyInfluencers_CustomerChurn[Churned] = "Yes" ), [Customers] )
+		formatString: 0.0%
+		lineageTag: bac8f3b9-596a-f47d-ebe8-f35a1e7d6402
+
+	column CustomerId
+		dataType: int64
+		formatString: 0
+		lineageTag: b17edf9e-15be-5540-dc73-faa5dd801489
+		summarizeBy: none
+		sourceColumn: CustomerId
+
+		annotation SummarizationSetBy = Automatic
+
+	column ContractType
+		dataType: string
+		lineageTag: 520d489f-0ea6-574f-7174-047001f14726
+		summarizeBy: none
+		sourceColumn: ContractType
+
+		annotation SummarizationSetBy = Automatic
+
+	column PaymentMethod
+		dataType: string
+		lineageTag: 49ed2c69-0791-3ea0-db15-38b6432d90eb
+		summarizeBy: none
+		sourceColumn: PaymentMethod
+
+		annotation SummarizationSetBy = Automatic
+
+	column TenureMonths
+		dataType: int64
+		formatString: #,0
+		lineageTag: 23bf713d-26e0-fdf0-1f44-ab8038a427b2
+		summarizeBy: none
+		sourceColumn: TenureMonths
+
+		annotation SummarizationSetBy = Automatic
+
+	column TenureBand
+		dataType: string
+		lineageTag: fa68d23c-b333-aeac-3946-4aa09489458d
+		summarizeBy: none
+		sourceColumn: TenureBand
+
+		annotation SummarizationSetBy = Automatic
+
+	column SupportCalls
+		dataType: int64
+		formatString: #,0
+		lineageTag: 808b8080-c424-adeb-643c-99e137283257
+		summarizeBy: none
+		sourceColumn: SupportCalls
+
+		annotation SummarizationSetBy = Automatic
+
+	column SupportCallsBand
+		dataType: string
+		lineageTag: 6b4ad9ff-773c-4195-7ff9-b6ca92148beb
+		summarizeBy: none
+		sourceColumn: SupportCallsBand
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthlyCharge
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0c1f4ec4-5834-f1ca-b902-7db266994412
+		summarizeBy: none
+		sourceColumn: MonthlyCharge
+
+		annotation SummarizationSetBy = Automatic
+
+	column Churned
+		dataType: string
+		lineageTag: 4c60f0ef-b543-0a12-1e94-ec6e82e4ea0d
+		summarizeBy: none
+		sourceColumn: Churned
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v28_KeyInfluencers_CustomerChurn = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v28_KeyInfluencers_CustomerChurn"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

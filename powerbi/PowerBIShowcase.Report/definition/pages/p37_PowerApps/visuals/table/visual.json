@@ -1,0 +1,158 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "table",
+  "position": {
+    "x": 16,
+    "y": 104,
+    "z": 12800,
+    "height": 604,
+    "width": 884,
+    "tabOrder": 12800
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v37_PowerApps_CustomerFeedback"
+                    }
+                  },
+                  "Property": "FeedbackId"
+                }
+              },
+              "queryRef": "v37_PowerApps_CustomerFeedback.FeedbackId",
+              "nativeQueryRef": "FeedbackId"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v37_PowerApps_CustomerFeedback"
+                    }
+                  },
+                  "Property": "ReceivedOn"
+                }
+              },
+              "queryRef": "v37_PowerApps_CustomerFeedback.ReceivedOn",
+              "nativeQueryRef": "ReceivedOn"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v37_PowerApps_CustomerFeedback"
+                    }
+                  },
+                  "Property": "CustomerName"
+                }
+              },
+              "queryRef": "v37_PowerApps_CustomerFeedback.CustomerName",
+              "nativeQueryRef": "CustomerName"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v37_PowerApps_CustomerFeedback"
+                    }
+                  },
+                  "Property": "Rating"
+                }
+              },
+              "queryRef": "v37_PowerApps_CustomerFeedback.Rating",
+              "nativeQueryRef": "Rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v37_PowerApps_CustomerFeedback"
+                    }
+                  },
+                  "Property": "Comment"
+                }
+              },
+              "queryRef": "v37_PowerApps_CustomerFeedback.Comment",
+              "nativeQueryRef": "Comment"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v37_PowerApps_CustomerFeedback"
+                    }
+                  },
+                  "Property": "FollowUpStatus"
+                }
+              },
+              "queryRef": "v37_PowerApps_CustomerFeedback.FollowUpStatus",
+              "nativeQueryRef": "FollowUpStatus"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Feedback the app would act on (add the Power Apps visual in this space)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

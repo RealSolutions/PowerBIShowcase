@@ -1,0 +1,7 @@
+relationship c76b0da5-62e3-529a-ef1b-849f144735bb
+	fromColumn: v11_LineStackedColumn_Sales.SalesMonth
+	toColumn: v11_LineStackedColumn_Month.SalesMonth
+
+relationship 6f9b2677-cec0-0668-503d-0f8301726cc9
+	fromColumn: v11_LineStackedColumn_Target.SalesMonth
+	toColumn: v11_LineStackedColumn_Month.SalesMonth

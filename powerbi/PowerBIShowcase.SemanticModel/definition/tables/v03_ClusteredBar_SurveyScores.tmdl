@@ -1,0 +1,64 @@
+table v03_ClusteredBar_SurveyScores
+	lineageTag: 5ba79a5b-7ee7-5ad4-87ab-49e09f0f764a
+
+	measure 'Average Score' = AVERAGE ( v03_ClusteredBar_SurveyScores[Score] )
+		formatString: 0.0
+		lineageTag: 9bccc51d-23d4-5290-e3c7-ddc5b327df45
+
+	measure Responses = COUNTROWS ( v03_ClusteredBar_SurveyScores )
+		formatString: #,0
+		lineageTag: 25bfb54b-ae9a-52d9-bf7c-6f1c36ac24df
+
+	column Id
+		dataType: int64
+		formatString: 0
+		lineageTag: 333495ec-5ecc-ebbf-71ab-298f074e76e1
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Team
+		dataType: string
+		lineageTag: 7314b0be-6257-679f-3a43-0cf3246b3fc8
+		summarizeBy: none
+		sourceColumn: Team
+
+		annotation SummarizationSetBy = Automatic
+
+	column SurveyYear
+		dataType: string
+		lineageTag: 64612b9d-7617-03dd-74d2-85f647f6d026
+		summarizeBy: none
+		sourceColumn: SurveyYear
+
+		annotation SummarizationSetBy = Automatic
+
+	column Respondent
+		dataType: int64
+		formatString: #,0
+		lineageTag: 9b2c5d8a-b8b8-414d-e8ba-11888645fce4
+		summarizeBy: none
+		sourceColumn: Respondent
+
+		annotation SummarizationSetBy = Automatic
+
+	column Score
+		dataType: int64
+		formatString: #,0
+		lineageTag: 07e2f7fa-a999-f9ed-f32a-ede25eed67b7
+		summarizeBy: none
+		sourceColumn: Score
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v03_ClusteredBar_SurveyScores = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v03_ClusteredBar_SurveyScores"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

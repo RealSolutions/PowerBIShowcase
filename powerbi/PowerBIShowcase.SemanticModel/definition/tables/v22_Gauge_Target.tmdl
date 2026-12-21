@@ -1,0 +1,31 @@
+table v22_Gauge_Target
+	lineageTag: 7ecdc057-06fe-ded6-99c3-629d71ca7c32
+
+	column TargetMonth
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 9ec48157-b685-9a57-3538-e9160b0fdd80
+		summarizeBy: none
+		sourceColumn: TargetMonth
+
+		annotation SummarizationSetBy = Automatic
+
+	column SalesTarget
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4d00d720-1988-d647-84d1-9ca8cb8eff4f
+		summarizeBy: none
+		sourceColumn: SalesTarget
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v22_Gauge_Target = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v22_Gauge_Target"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

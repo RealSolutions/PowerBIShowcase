@@ -1,0 +1,52 @@
+table v12_LineClusteredColumn_RevenueCost
+	lineageTag: 0aa89706-02a9-7123-8892-0106c059b80e
+
+	measure 'Total Revenue' = SUM ( v12_LineClusteredColumn_RevenueCost[Revenue] )
+		formatString: "£"#,0
+		lineageTag: c38cba89-6249-80ed-a14f-40f4dc943634
+
+	measure 'Total Cost' = SUM ( v12_LineClusteredColumn_RevenueCost[Cost] )
+		formatString: "£"#,0
+		lineageTag: deda0fe5-0fc8-9162-14f3-865222017805
+
+	measure 'Gross Margin %' = DIVIDE ( [Total Revenue] - [Total Cost], [Total Revenue] )
+		formatString: 0.0%
+		lineageTag: 97393059-110d-893a-14d0-0400eb374d79
+
+	column FinancialMonth
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: ae348edf-37b3-3ba1-d4d0-f294b9e533f3
+		summarizeBy: none
+		sourceColumn: FinancialMonth
+
+		annotation SummarizationSetBy = Automatic
+
+	column Revenue
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 15829391-0cf3-1c40-2a76-0fe1659b8465
+		summarizeBy: none
+		sourceColumn: Revenue
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cost
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d8561b46-18cc-d8c7-049e-b23d88fe7445
+		summarizeBy: none
+		sourceColumn: Cost
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v12_LineClusteredColumn_RevenueCost = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v12_LineClusteredColumn_RevenueCost"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

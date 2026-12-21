@@ -1,0 +1,51 @@
+table v22_Gauge_MonthlySales
+	lineageTag: 1c51133b-0b54-d7b6-e193-0e54085cb901
+
+	measure 'Sales To Date' = SUM ( v22_Gauge_MonthlySales[Sales] )
+		formatString: "£"#,0
+		lineageTag: 9e395fed-a28e-5445-6bf9-7b98bc437ee6
+
+	measure 'Sales Target' = SUM ( v22_Gauge_Target[SalesTarget] )
+		formatString: "£"#,0
+		lineageTag: a9952b70-6f4f-db06-c93b-4dbe64e37a19
+
+	measure 'Gauge Min' = 0
+		formatString: "£"#,0
+		lineageTag: 49f1c71b-6404-7aa7-2602-5ff05874ef86
+
+	measure 'Gauge Max' = [Sales Target] * 1.25
+		formatString: "£"#,0
+		lineageTag: 83226f4e-76c9-1f1e-9f85-9baf62c1a3a1
+
+	measure '% of Target' = DIVIDE ( [Sales To Date], [Sales Target] )
+		formatString: 0.0%
+		lineageTag: 4071cdfa-7333-4f3a-edcd-2bd725384781
+
+	column SaleDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 9d750311-912d-b2e5-c317-928672c71f13
+		summarizeBy: none
+		sourceColumn: SaleDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b31468ac-f395-5b76-3868-7e140c27a4ac
+		summarizeBy: none
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v22_Gauge_MonthlySales = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v22_Gauge_MonthlySales"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

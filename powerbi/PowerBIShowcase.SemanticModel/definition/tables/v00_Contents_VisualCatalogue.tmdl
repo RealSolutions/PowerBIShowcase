@@ -1,0 +1,78 @@
+table v00_Contents_VisualCatalogue
+	lineageTag: ea371d61-35fa-aa95-7a35-76b1a666ad80
+
+	column PageNo
+		dataType: int64
+		formatString: 0
+		lineageTag: c6893895-fb60-0ac3-cb95-681ddd8ceadd
+		summarizeBy: none
+		sourceColumn: PageNo
+
+		annotation SummarizationSetBy = Automatic
+
+	column PageName
+		dataType: string
+		lineageTag: 8700e188-8338-f4e3-e4a4-ba5d2b55135f
+		summarizeBy: none
+		sourceColumn: PageName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Visual
+		dataType: string
+		lineageTag: 3c0f1bd1-758e-044c-d7f2-40876c403f85
+		summarizeBy: none
+		sourceColumn: Visual
+
+		annotation SummarizationSetBy = Automatic
+
+	column BestFor
+		dataType: string
+		lineageTag: 738fd090-a734-dcef-e589-dec0060e4b28
+		summarizeBy: none
+		sourceColumn: BestFor
+
+		annotation SummarizationSetBy = Automatic
+
+	column SqlScript
+		dataType: string
+		lineageTag: 649070c8-c5a2-5c53-5485-15518c6a2ad5
+		summarizeBy: none
+		sourceColumn: SqlScript
+
+		annotation SummarizationSetBy = Automatic
+
+	column SqlTables
+		dataType: string
+		lineageTag: 55648869-031a-f094-2232-f2c3cca996b5
+		summarizeBy: none
+		sourceColumn: SqlTables
+
+		annotation SummarizationSetBy = Automatic
+
+	column DaxMeasures
+		dataType: string
+		lineageTag: 0443edcc-1f29-6a2c-ae51-df24a5e5c6b7
+		summarizeBy: none
+		sourceColumn: DaxMeasures
+
+		annotation SummarizationSetBy = Automatic
+
+	column ManualStep
+		dataType: string
+		lineageTag: c7edd341-dfd6-ce87-5e8e-4030eefaa5f8
+		summarizeBy: none
+		sourceColumn: ManualStep
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v00_Contents_VisualCatalogue = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v00_Contents_VisualCatalogue"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

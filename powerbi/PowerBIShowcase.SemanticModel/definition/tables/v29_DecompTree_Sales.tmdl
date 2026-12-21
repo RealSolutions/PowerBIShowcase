@@ -1,0 +1,67 @@
+table v29_DecompTree_Sales
+	lineageTag: 616dfcd6-2ae4-8ae1-6894-9b37a613f992
+
+	measure 'Total Sales' = SUM ( v29_DecompTree_Sales[Sales] )
+		formatString: "£"#,0
+		lineageTag: d3df387f-0cd0-4a15-f683-e68e2a961fc3
+
+	column Id
+		dataType: int64
+		formatString: 0
+		lineageTag: 070d10aa-da80-fcc2-c7db-a54b84e101d4
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: a3a57064-7e08-eb38-8d1a-dd94d3becc38
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column Channel
+		dataType: string
+		lineageTag: 884ec917-dee4-7ab8-d63f-b0d634c54774
+		summarizeBy: none
+		sourceColumn: Channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductCategory
+		dataType: string
+		lineageTag: b2529c18-9958-cb79-f496-751faa4786ff
+		summarizeBy: none
+		sourceColumn: ProductCategory
+
+		annotation SummarizationSetBy = Automatic
+
+	column CustomerSegment
+		dataType: string
+		lineageTag: ea25512d-ea54-4870-5ac6-2545da1e2495
+		summarizeBy: none
+		sourceColumn: CustomerSegment
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b639c487-bc63-58e2-e9a8-1dc732add3a7
+		summarizeBy: none
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v29_DecompTree_Sales = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v29_DecompTree_Sales"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

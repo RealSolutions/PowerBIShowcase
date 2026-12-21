@@ -1,0 +1,149 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "table",
+  "position": {
+    "x": 16,
+    "y": 216,
+    "z": 11800,
+    "height": 492,
+    "width": 884,
+    "tabOrder": 11800
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v34_InputSlicer_Customers"
+                    }
+                  },
+                  "Property": "CustomerId"
+                }
+              },
+              "queryRef": "v34_InputSlicer_Customers.CustomerId",
+              "nativeQueryRef": "CustomerId"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v34_InputSlicer_Customers"
+                    }
+                  },
+                  "Property": "CustomerName"
+                }
+              },
+              "queryRef": "v34_InputSlicer_Customers.CustomerName",
+              "nativeQueryRef": "CustomerName"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v34_InputSlicer_Customers"
+                    }
+                  },
+                  "Property": "City"
+                }
+              },
+              "queryRef": "v34_InputSlicer_Customers.City",
+              "nativeQueryRef": "City"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v34_InputSlicer_Customers"
+                    }
+                  },
+                  "Property": "Email"
+                }
+              },
+              "queryRef": "v34_InputSlicer_Customers.Email",
+              "nativeQueryRef": "Email"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "v34_InputSlicer_Customers"
+                        }
+                      },
+                      "Property": "LifetimeSpend"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(v34_InputSlicer_Customers.LifetimeSpend)",
+              "nativeQueryRef": "Sum of LifetimeSpend"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Customers'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

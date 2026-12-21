@@ -1,0 +1,52 @@
+table v17_Pie_ExpenseClaims
+	lineageTag: 8eecaf6f-b839-d687-fd65-4ceb61eca988
+
+	measure 'Claimed Amount' = SUM ( v17_Pie_ExpenseClaims[Amount] )
+		formatString: "£"#,0
+		lineageTag: 0e52347f-6f35-53ba-effe-1611838204dc
+
+	column ClaimId
+		dataType: int64
+		formatString: 0
+		lineageTag: 4796e06d-c3bb-f57f-2223-f74fc24dd6f2
+		summarizeBy: none
+		sourceColumn: ClaimId
+
+		annotation SummarizationSetBy = Automatic
+
+	column ClaimDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: beaa68a1-0c25-ea70-a0b5-35a730b3b8c7
+		summarizeBy: none
+		sourceColumn: ClaimDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column ExpenseCategory
+		dataType: string
+		lineageTag: 52bdea8f-c078-a4af-350c-b9fc6f996478
+		summarizeBy: none
+		sourceColumn: ExpenseCategory
+
+		annotation SummarizationSetBy = Automatic
+
+	column Amount
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7cd149a1-5dd3-a039-59f0-0644e8f75b51
+		summarizeBy: none
+		sourceColumn: Amount
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v17_Pie_ExpenseClaims = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v17_Pie_ExpenseClaims"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

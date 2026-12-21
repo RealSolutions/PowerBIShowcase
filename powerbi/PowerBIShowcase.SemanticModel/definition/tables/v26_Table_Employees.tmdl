@@ -1,0 +1,81 @@
+table v26_Table_Employees
+	lineageTag: a60e6865-d55f-a508-a701-14d490e7e699
+
+	measure Employees = COUNTROWS ( v26_Table_Employees )
+		formatString: #,0
+		lineageTag: f6592c66-b3e4-411a-355c-f202dfad89b2
+
+	measure 'Average Salary' = AVERAGE ( v26_Table_Employees[Salary] )
+		formatString: "£"#,0
+		lineageTag: f8802755-3803-d4ac-6b25-b10d59ad0c95
+
+	column EmployeeId
+		dataType: int64
+		formatString: 0
+		lineageTag: 7bbf67a8-4034-4219-88c3-a767040ec40a
+		summarizeBy: none
+		sourceColumn: EmployeeId
+
+		annotation SummarizationSetBy = Automatic
+
+	column EmployeeName
+		dataType: string
+		lineageTag: f6811fad-ee84-00a6-6d71-ee13c3e8f38b
+		summarizeBy: none
+		sourceColumn: EmployeeName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Department
+		dataType: string
+		lineageTag: 48a8e6aa-3d2f-ab09-44da-dbf92cf279f5
+		summarizeBy: none
+		sourceColumn: Department
+
+		annotation SummarizationSetBy = Automatic
+
+	column JobTitle
+		dataType: string
+		lineageTag: 4163bae6-ae20-fb6b-da0d-46d799fed58d
+		summarizeBy: none
+		sourceColumn: JobTitle
+
+		annotation SummarizationSetBy = Automatic
+
+	column StartDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 17c31254-1527-1469-881e-50ba7f70bbe2
+		summarizeBy: none
+		sourceColumn: StartDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column Salary
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c4adf4e2-f5bc-5f86-bdcc-b9aafa11d457
+		summarizeBy: sum
+		sourceColumn: Salary
+
+		annotation SummarizationSetBy = Automatic
+
+	column PerformanceRating
+		dataType: int64
+		formatString: #,0
+		lineageTag: 5fda3a4c-e682-a029-8e2f-eb40e2409a16
+		summarizeBy: none
+		sourceColumn: PerformanceRating
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v26_Table_Employees = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v26_Table_Employees"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

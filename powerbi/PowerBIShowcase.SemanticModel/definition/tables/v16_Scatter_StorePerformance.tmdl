@@ -1,0 +1,81 @@
+table v16_Scatter_StorePerformance
+	lineageTag: dbefc3c0-439d-fdc8-41f1-5fbb8d4d4b6a
+
+	measure 'Floor Space sqm' = SUM ( v16_Scatter_StorePerformance[FloorSpaceSqm] )
+		formatString: #,0
+		lineageTag: 880c3159-88b1-0f27-f2eb-12d3ade1de40
+
+	measure 'Annual Sales' = SUM ( v16_Scatter_StorePerformance[AnnualSales] )
+		formatString: "£"#,0
+		lineageTag: edece97d-e728-4e2f-8433-c89a0baabd66
+
+	measure 'Total Staff' = SUM ( v16_Scatter_StorePerformance[Staff] )
+		formatString: #,0
+		lineageTag: cb535a54-a5b4-8e50-6db2-dd9f262bc277
+
+	measure 'Sales per sqm' = DIVIDE ( [Annual Sales], [Floor Space sqm] )
+		formatString: "£"#,0
+		lineageTag: 166e8b25-8d59-2bd9-a13f-2978b0fbced9
+
+	column StoreId
+		dataType: int64
+		formatString: 0
+		lineageTag: 63b2fb45-6b8d-347b-5af5-a6df1e7fbb2c
+		summarizeBy: none
+		sourceColumn: StoreId
+
+		annotation SummarizationSetBy = Automatic
+
+	column StoreName
+		dataType: string
+		lineageTag: 939e806d-6b90-e02b-ec43-9a2eb2d50c9c
+		summarizeBy: none
+		sourceColumn: StoreName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: 966e92f9-6b83-80f6-cee6-ba5bca54ca51
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column FloorSpaceSqm
+		dataType: int64
+		formatString: #,0
+		lineageTag: ad51623d-0899-0e58-a629-4b375072b349
+		summarizeBy: none
+		sourceColumn: FloorSpaceSqm
+
+		annotation SummarizationSetBy = Automatic
+
+	column AnnualSales
+		dataType: double
+		formatString: #,0.00
+		lineageTag: dfdd7176-ead3-7934-0cb0-e4d7875704c2
+		summarizeBy: none
+		sourceColumn: AnnualSales
+
+		annotation SummarizationSetBy = Automatic
+
+	column Staff
+		dataType: int64
+		formatString: #,0
+		lineageTag: 2402d7d8-f989-6a71-0c89-8aa85a55b1ce
+		summarizeBy: none
+		sourceColumn: Staff
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v16_Scatter_StorePerformance = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v16_Scatter_StorePerformance"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

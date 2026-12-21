@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 31 Paginated report: one invoice per page, every line printed.
+     Open in Power BI Report Builder. Data: dbo.v31_Paginated_InvoiceReport (sql\31_PaginatedReport.sql). -->
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="PowerBIShowcase">
+      <ConnectionProperties>
+        <DataProvider>SQL</DataProvider>
+        <ConnectString>Data Source=NUC-PC\NUCPCSQL1;Initial Catalog=PowerBIShowcase</ConnectString>
+        <IntegratedSecurity>true</IntegratedSecurity>
+      </ConnectionProperties>
+      <rd:DataSourceID>6f1f6c1e-3c1b-4d0a-9a43-0d3c5e6b7a31</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <DataSets>
+    <DataSet Name="InvoiceLines">
+      <Query>
+        <DataSourceName>PowerBIShowcase</DataSourceName>
+        <CommandText>SELECT InvoiceNo, InvoiceDate, CustomerName, CustomerCity, LineNumber, Product, Quantity, UnitPrice, LineTotal
+FROM dbo.v31_Paginated_InvoiceReport
+ORDER BY InvoiceNo, LineNumber</CommandText>
+      </Query>
+      <Fields>
+        <Field Name="InvoiceNo"><DataField>InvoiceNo</DataField><rd:TypeName>System.String</rd:TypeName></Field>
+        <Field Name="InvoiceDate"><DataField>InvoiceDate</DataField><rd:TypeName>System.DateTime</rd:TypeName></Field>
+        <Field Name="CustomerName"><DataField>CustomerName</DataField><rd:TypeName>System.String</rd:TypeName></Field>
+        <Field Name="CustomerCity"><DataField>CustomerCity</DataField><rd:TypeName>System.String</rd:TypeName></Field>
+        <Field Name="LineNumber"><DataField>LineNumber</DataField><rd:TypeName>System.Int32</rd:TypeName></Field>
+        <Field Name="Product"><DataField>Product</DataField><rd:TypeName>System.String</rd:TypeName></Field>
+        <Field Name="Quantity"><DataField>Quantity</DataField><rd:TypeName>System.Int32</rd:TypeName></Field>
+        <Field Name="UnitPrice"><DataField>UnitPrice</DataField><rd:TypeName>System.Decimal</rd:TypeName></Field>
+        <Field Name="LineTotal"><DataField>LineTotal</DataField><rd:TypeName>System.Decimal</rd:TypeName></Field>
+      </Fields>
+    </DataSet>
+  </DataSets>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <ReportItems>
+          <Tablix Name="Invoices">
+            <TablixBody>
+              <TablixColumns>
+                <TablixColumn><Width>0.6in</Width></TablixColumn>
+                <TablixColumn><Width>3in</Width></TablixColumn>
+                <TablixColumn><Width>0.9in</Width></TablixColumn>
+                <TablixColumn><Width>1.1in</Width></TablixColumn>
+                <TablixColumn><Width>1.2in</Width></TablixColumn>
+              </TablixColumns>
+              <TablixRows>
+                <!-- invoice header (group header) -->
+                <TablixRow>
+                  <Height>0.45in</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="InvoiceTitle">
+                          <CanGrow>true</CanGrow>
+                          <Paragraphs>
+                            <Paragraph><TextRuns><TextRun><Value>="Invoice " &amp; Fields!InvoiceNo.Value &amp; "   " &amp; Format(Fields!InvoiceDate.Value, "dd MMM yyyy")</Value><Style><FontSize>14pt</FontSize><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns></Paragraph>
+                            <Paragraph><TextRuns><TextRun><Value>=Fields!CustomerName.Value &amp; ", " &amp; Fields!CustomerCity.Value</Value><Style><FontSize>10pt</FontSize></Style></TextRun></TextRuns></Paragraph>
+                          </Paragraphs>
+                          <Style><PaddingBottom>6pt</PaddingBottom></Style>
+                        </Textbox>
+                        <ColSpan>5</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell /><TablixCell /><TablixCell /><TablixCell />
+                  </TablixCells>
+                </TablixRow>
+                <!-- column captions -->
+                <TablixRow>
+                  <Height>0.25in</Height>
+                  <TablixCells>
+                    <TablixCell><CellContents><Textbox Name="HLine"><Paragraphs><Paragraph><TextRuns><TextRun><Value>Line</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns></Paragraph></Paragraphs><Style><BackgroundColor>#DCE6F5</BackgroundColor><PaddingLeft>2pt</PaddingLeft></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="HProduct"><Paragraphs><Paragraph><TextRuns><TextRun><Value>Product</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns></Paragraph></Paragraphs><Style><BackgroundColor>#DCE6F5</BackgroundColor><PaddingLeft>2pt</PaddingLeft></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="HQty"><Paragraphs><Paragraph><TextRuns><TextRun><Value>Qty</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style><TextAlign>Right</TextAlign></Style></Paragraph></Paragraphs><Style><BackgroundColor>#DCE6F5</BackgroundColor><PaddingRight>2pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="HPrice"><Paragraphs><Paragraph><TextRuns><TextRun><Value>Unit price</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style><TextAlign>Right</TextAlign></Style></Paragraph></Paragraphs><Style><BackgroundColor>#DCE6F5</BackgroundColor><PaddingRight>2pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="HTotal"><Paragraphs><Paragraph><TextRuns><TextRun><Value>Line total</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style><TextAlign>Right</TextAlign></Style></Paragraph></Paragraphs><Style><BackgroundColor>#DCE6F5</BackgroundColor><PaddingRight>2pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <!-- detail -->
+                <TablixRow>
+                  <Height>0.22in</Height>
+                  <TablixCells>
+                    <TablixCell><CellContents><Textbox Name="LineNumber"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Fields!LineNumber.Value</Value></TextRun></TextRuns></Paragraph></Paragraphs><Style><PaddingLeft>2pt</PaddingLeft></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="Product"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Fields!Product.Value</Value></TextRun></TextRuns></Paragraph></Paragraphs><Style><PaddingLeft>2pt</PaddingLeft></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="Quantity"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Fields!Quantity.Value</Value></TextRun></TextRuns><Style><TextAlign>Right</TextAlign></Style></Paragraph></Paragraphs><Style><PaddingRight>2pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="UnitPrice"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Fields!UnitPrice.Value</Value><Style><Format>£#,0.00</Format></Style></TextRun></TextRuns><Style><TextAlign>Right</TextAlign></Style></Paragraph></Paragraphs><Style><PaddingRight>2pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+                    <TablixCell><CellContents><Textbox Name="LineTotal"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Fields!LineTotal.Value</Value><Style><Format>£#,0.00</Format></Style></TextRun></TextRuns><Style><TextAlign>Right</TextAlign></Style></Paragraph></Paragraphs><Style><PaddingRight>2pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+                  </TablixCells>
+                </TablixRow>
+                <!-- invoice total (group footer) -->
+                <TablixRow>
+                  <Height>0.3in</Height>
+                  <TablixCells>
+                    <TablixCell>
+                      <CellContents>
+                        <Textbox Name="TotalLabel"><Paragraphs><Paragraph><TextRuns><TextRun><Value>Invoice total</Value><Style><FontWeight>Bold</FontWeight></Style></TextRun></TextRuns><Style><TextAlign>Right</TextAlign></Style></Paragraph></Paragraphs><Style><Border><Style>None</Style></Border><TopBorder><Style>Solid</Style></TopBorder><PaddingRight>2pt</PaddingRight></Style></Textbox>
+                        <ColSpan>4</ColSpan>
+                      </CellContents>
+                    </TablixCell>
+                    <TablixCell /><TablixCell /><TablixCell />
+                    <TablixCell><CellContents><Textbox Name="InvoiceTotal"><Paragraphs><Paragraph><TextRuns><TextRun><Value>=Sum(Fields!LineTotal.Value)</Value><Style><FontWeight>Bold</FontWeight><Format>£#,0.00</Format></Style></TextRun></TextRuns><Style><TextAlign>Right</TextAlign></Style></Paragraph></Paragraphs><Style><TopBorder><Style>Solid</Style></TopBorder><PaddingRight>2pt</PaddingRight></Style></Textbox></CellContents></TablixCell>
+                  </TablixCells>
+                </TablixRow>
+              </TablixRows>
+            </TablixBody>
+            <TablixColumnHierarchy>
+              <TablixMembers><TablixMember /><TablixMember /><TablixMember /><TablixMember /><TablixMember /></TablixMembers>
+            </TablixColumnHierarchy>
+            <TablixRowHierarchy>
+              <TablixMembers>
+                <TablixMember>
+                  <Group Name="Invoice">
+                    <GroupExpressions><GroupExpression>=Fields!InvoiceNo.Value</GroupExpression></GroupExpressions>
+                    <PageBreak><BreakLocation>Between</BreakLocation></PageBreak>
+                  </Group>
+                  <SortExpressions><SortExpression><Value>=Fields!InvoiceNo.Value</Value></SortExpression></SortExpressions>
+                  <TablixMembers>
+                    <TablixMember><KeepWithGroup>After</KeepWithGroup></TablixMember>
+                    <TablixMember><KeepWithGroup>After</KeepWithGroup><RepeatOnNewPage>true</RepeatOnNewPage></TablixMember>
+                    <TablixMember><Group Name="Details" /></TablixMember>
+                    <TablixMember><KeepWithGroup>Before</KeepWithGroup></TablixMember>
+                  </TablixMembers>
+                </TablixMember>
+              </TablixMembers>
+            </TablixRowHierarchy>
+            <DataSetName>InvoiceLines</DataSetName>
+            <Top>0in</Top><Left>0in</Left><Height>1.22in</Height><Width>6.8in</Width>
+          </Tablix>
+        </ReportItems>
+        <Height>1.3in</Height>
+      </Body>
+      <Width>6.8in</Width>
+      <Page>
+        <PageHeader>
+          <Height>0.4in</Height><PrintOnFirstPage>true</PrintOnFirstPage><PrintOnLastPage>true</PrintOnLastPage>
+          <ReportItems>
+            <Textbox Name="PageTitle"><Paragraphs><Paragraph><TextRuns><TextRun><Value>Power BI visual showcase - paginated invoice list</Value><Style><FontSize>9pt</FontSize><Color>#6B7A8F</Color></Style></TextRun></TextRuns></Paragraph></Paragraphs><Top>0in</Top><Left>0in</Left><Height>0.3in</Height><Width>6.8in</Width></Textbox>
+          </ReportItems>
+        </PageHeader>
+        <PageFooter>
+          <Height>0.35in</Height><PrintOnFirstPage>true</PrintOnFirstPage><PrintOnLastPage>true</PrintOnLastPage>
+          <ReportItems>
+            <Textbox Name="PageNumber"><Paragraphs><Paragraph><TextRuns><TextRun><Value>="Page " &amp; Globals!PageNumber &amp; " of " &amp; Globals!TotalPages</Value><Style><FontSize>9pt</FontSize></Style></TextRun></TextRuns><Style><TextAlign>Right</TextAlign></Style></Paragraph></Paragraphs><Top>0.05in</Top><Left>0in</Left><Height>0.25in</Height><Width>6.8in</Width></Textbox>
+          </ReportItems>
+        </PageFooter>
+        <PageHeight>11.69in</PageHeight><PageWidth>8.27in</PageWidth>
+        <LeftMargin>0.7in</LeftMargin><RightMargin>0.7in</RightMargin><TopMargin>0.6in</TopMargin><BottomMargin>0.6in</BottomMargin>
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>2b7d1a5e-9c4f-4e8a-b1d2-7f3e5c6a8b90</rd:ReportID>
+</Report>

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "slicer",
+  "position": {
+    "x": 16,
+    "y": 104,
+    "z": 11300,
+    "height": 604,
+    "width": 280,
+    "tabOrder": 11300
+  },
+  "visual": {
+    "visualType": "listSlicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v33_ListSlicer_StoreSales"
+                    }
+                  },
+                  "Property": "Region"
+                }
+              },
+              "queryRef": "v33_ListSlicer_StoreSales.Region",
+              "nativeQueryRef": "Region",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v33_ListSlicer_StoreSales"
+                    }
+                  },
+                  "Property": "City"
+                }
+              },
+              "queryRef": "v33_ListSlicer_StoreSales.City",
+              "nativeQueryRef": "City",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Region and city'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+table v36_ArcGIS_Incidents
+	lineageTag: 818e0a44-501d-f6db-cd42-b23801648924
+
+	measure Incidents = COUNTROWS ( v36_ArcGIS_Incidents )
+		formatString: #,0
+		lineageTag: 74c9e65e-5281-605b-01b4-94bf55a240d4
+
+	column IncidentId
+		dataType: int64
+		formatString: 0
+		lineageTag: bac346f9-19f7-a42a-9ef3-e28977ea0bee
+		summarizeBy: none
+		sourceColumn: IncidentId
+
+		annotation SummarizationSetBy = Automatic
+
+	column Town
+		dataType: string
+		dataCategory: City
+		lineageTag: 1c2a24c9-7bf9-9735-809b-fc524426df95
+		summarizeBy: none
+		sourceColumn: Town
+
+		annotation SummarizationSetBy = Automatic
+
+	column Latitude
+		dataType: double
+		formatString: 0.000000
+		dataCategory: Latitude
+		lineageTag: 60545294-67fb-6481-5856-0c3597ebe8da
+		summarizeBy: none
+		sourceColumn: Latitude
+
+		annotation SummarizationSetBy = Automatic
+
+	column Longitude
+		dataType: double
+		formatString: 0.000000
+		dataCategory: Longitude
+		lineageTag: cf098e42-c221-ee21-61cc-6b3297762f08
+		summarizeBy: none
+		sourceColumn: Longitude
+
+		annotation SummarizationSetBy = Automatic
+
+	column Severity
+		dataType: string
+		lineageTag: 67dabc03-4cd5-258b-ddf3-ec97a055a952
+		summarizeBy: none
+		sourceColumn: Severity
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReportedOn
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 36405658-8757-50a0-1275-c33ae2a61357
+		summarizeBy: none
+		sourceColumn: ReportedOn
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v36_ArcGIS_Incidents = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v36_ArcGIS_Incidents"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

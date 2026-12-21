@@ -1,0 +1,34 @@
+table v18_Doughnut_BudgetByDepartment
+	lineageTag: 1477049a-4759-72eb-d660-38d64c1901ac
+
+	measure 'Total Budget' = SUM ( v18_Doughnut_BudgetByDepartment[Budget] )
+		formatString: "£"#,0
+		lineageTag: b45f7783-6453-2547-8476-2fa0a4baa052
+
+	column Department
+		dataType: string
+		lineageTag: bcfcad96-075a-def3-86cb-196c9e98a54d
+		summarizeBy: none
+		sourceColumn: Department
+
+		annotation SummarizationSetBy = Automatic
+
+	column Budget
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c251c6c1-4cec-fb77-380e-cc8cd6d71923
+		summarizeBy: none
+		sourceColumn: Budget
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v18_Doughnut_BudgetByDepartment = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v18_Doughnut_BudgetByDepartment"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

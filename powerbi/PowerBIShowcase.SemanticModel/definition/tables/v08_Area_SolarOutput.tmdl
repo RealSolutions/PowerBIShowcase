@@ -1,0 +1,42 @@
+table v08_Area_SolarOutput
+	lineageTag: ae917a42-0fd8-40b0-3db2-9436c9e4625c
+
+	measure 'Output MWh' = SUM ( v08_Area_SolarOutput[OutputMWh] )
+		formatString: #,0
+		lineageTag: c0dba25f-aa76-e49f-2715-2bac7d362f33
+
+	measure 'Cumulative Output MWh' =
+			VAR ThisMonth = MAX ( v08_Area_SolarOutput[OutputMonth] )
+			RETURN
+				CALCULATE ( [Output MWh], FILTER ( ALL ( v08_Area_SolarOutput[OutputMonth] ), v08_Area_SolarOutput[OutputMonth] <= ThisMonth ) )
+		formatString: #,0
+		lineageTag: 7fe54cd0-000d-f57f-08a2-1fe5f4b13922
+
+	column OutputMonth
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 14ce6b3b-3872-7f36-3bbc-8552fcf6d478
+		summarizeBy: none
+		sourceColumn: OutputMonth
+
+		annotation SummarizationSetBy = Automatic
+
+	column OutputMWh
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 77380088-9833-6aea-8fa9-62c7f786bcd1
+		summarizeBy: none
+		sourceColumn: OutputMWh
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v08_Area_SolarOutput = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v08_Area_SolarOutput"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

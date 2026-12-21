@@ -1,0 +1,72 @@
+table v38_PowerAutomate_OverdueInvoices
+	lineageTag: a10c99e7-4f71-57e8-3d32-8a2cb270cf22
+
+	measure 'Amount Due' = SUM ( v38_PowerAutomate_OverdueInvoices[AmountDue] )
+		formatString: "£"#,0.00
+		lineageTag: 99f1e438-cdd3-3be8-d2f2-28cf8feae79a
+
+	measure 'Overdue Invoices' = COUNTROWS ( v38_PowerAutomate_OverdueInvoices )
+		formatString: #,0
+		lineageTag: 63246d76-0799-5c63-0a55-448ba2e9278c
+
+	column InvoiceNo
+		dataType: string
+		lineageTag: 6f708cfb-f9a1-69d1-6d98-5bf3d7c4fab5
+		summarizeBy: none
+		sourceColumn: InvoiceNo
+
+		annotation SummarizationSetBy = Automatic
+
+	column CustomerName
+		dataType: string
+		lineageTag: 919dde65-3e00-bfbb-cc15-8098642f5cc0
+		summarizeBy: none
+		sourceColumn: CustomerName
+
+		annotation SummarizationSetBy = Automatic
+
+	column ContactEmail
+		dataType: string
+		lineageTag: 6d6230c3-efc1-bd77-d988-9ff5c5ebfd57
+		summarizeBy: none
+		sourceColumn: ContactEmail
+
+		annotation SummarizationSetBy = Automatic
+
+	column DueDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 19d7b1e1-6056-6b1a-ebc4-6119d857e700
+		summarizeBy: none
+		sourceColumn: DueDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column AmountDue
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 46f23124-6d2f-fa82-ee0c-0a7e40d62ac2
+		summarizeBy: sum
+		sourceColumn: AmountDue
+
+		annotation SummarizationSetBy = Automatic
+
+	column DaysOverdue
+		dataType: int64
+		formatString: #,0
+		lineageTag: 90f46898-840e-f3d0-926e-d874a1015536
+		summarizeBy: none
+		sourceColumn: DaysOverdue
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v38_PowerAutomate_OverdueInvoices = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v38_PowerAutomate_OverdueInvoices"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

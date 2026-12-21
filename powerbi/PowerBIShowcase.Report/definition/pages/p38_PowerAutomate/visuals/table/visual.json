@@ -1,0 +1,163 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "table",
+  "position": {
+    "x": 16,
+    "y": 104,
+    "z": 13100,
+    "height": 604,
+    "width": 884,
+    "tabOrder": 13100
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v38_PowerAutomate_OverdueInvoices"
+                    }
+                  },
+                  "Property": "InvoiceNo"
+                }
+              },
+              "queryRef": "v38_PowerAutomate_OverdueInvoices.InvoiceNo",
+              "nativeQueryRef": "InvoiceNo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v38_PowerAutomate_OverdueInvoices"
+                    }
+                  },
+                  "Property": "CustomerName"
+                }
+              },
+              "queryRef": "v38_PowerAutomate_OverdueInvoices.CustomerName",
+              "nativeQueryRef": "CustomerName"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v38_PowerAutomate_OverdueInvoices"
+                    }
+                  },
+                  "Property": "ContactEmail"
+                }
+              },
+              "queryRef": "v38_PowerAutomate_OverdueInvoices.ContactEmail",
+              "nativeQueryRef": "ContactEmail"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v38_PowerAutomate_OverdueInvoices"
+                    }
+                  },
+                  "Property": "DueDate"
+                }
+              },
+              "queryRef": "v38_PowerAutomate_OverdueInvoices.DueDate",
+              "nativeQueryRef": "DueDate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v38_PowerAutomate_OverdueInvoices"
+                    }
+                  },
+                  "Property": "DaysOverdue"
+                }
+              },
+              "queryRef": "v38_PowerAutomate_OverdueInvoices.DaysOverdue",
+              "nativeQueryRef": "DaysOverdue"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "v38_PowerAutomate_OverdueInvoices"
+                        }
+                      },
+                      "Property": "AmountDue"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(v38_PowerAutomate_OverdueInvoices.AmountDue)",
+              "nativeQueryRef": "Sum of AmountDue"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Overdue invoices the flow would chase (add the Power Automate button in this space)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

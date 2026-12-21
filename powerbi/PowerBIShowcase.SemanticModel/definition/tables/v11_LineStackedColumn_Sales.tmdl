@@ -1,0 +1,60 @@
+table v11_LineStackedColumn_Sales
+	lineageTag: da653785-9f27-f06f-8cdd-8254fd26f57f
+
+	measure 'Actual Sales' = SUM ( v11_LineStackedColumn_Sales[Sales] )
+		formatString: "£"#,0
+		lineageTag: 78e458c7-f383-db6d-8c20-9fa573a875f9
+
+	measure 'Sales Target' = SUM ( v11_LineStackedColumn_Target[SalesTarget] )
+		formatString: "£"#,0
+		lineageTag: ee994b05-dbf3-f739-c360-402429fe23ab
+
+	measure 'Variance to Target' = [Actual Sales] - [Sales Target]
+		formatString: "£"#,0;-"£"#,0
+		lineageTag: 12c590a4-277b-4580-f388-edc2d4238852
+
+	column Id
+		dataType: int64
+		formatString: 0
+		lineageTag: 2a6b99a6-26a6-7f9f-d81b-e634fb436b17
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column SalesMonth
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 3278ce8a-ecfc-bef0-610b-1a15905a7f46
+		summarizeBy: none
+		sourceColumn: SalesMonth
+
+		annotation SummarizationSetBy = Automatic
+
+	column Channel
+		dataType: string
+		lineageTag: 5c9e7ba6-9dfc-450e-48f2-15c3f0729373
+		summarizeBy: none
+		sourceColumn: Channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1bb9cde5-2a89-3a9c-9c31-b13efe21e090
+		summarizeBy: none
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v11_LineStackedColumn_Sales = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v11_LineStackedColumn_Sales"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

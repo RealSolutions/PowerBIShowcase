@@ -1,0 +1,55 @@
+table v06_PctStackedColumn_MarketShare
+	lineageTag: bc673810-aef5-d469-6931-e5cd6cf14028
+
+	measure 'Units Sold' = SUM ( v06_PctStackedColumn_MarketShare[UnitsSold] )
+		formatString: #,0
+		lineageTag: 162789cc-6dad-1ac9-3243-c61e28d9e5bf
+
+	measure 'Market Share' = DIVIDE ( [Units Sold], CALCULATE ( [Units Sold], REMOVEFILTERS ( v06_PctStackedColumn_MarketShare[Brand] ) ) )
+		formatString: 0.0%
+		lineageTag: 9d193572-ec49-9284-7895-140198a71b87
+
+	column Id
+		dataType: int64
+		formatString: 0
+		lineageTag: 2b27b126-8064-534c-8578-9b6885a4012d
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column SalesYear
+		dataType: string
+		lineageTag: b23ecb1d-6a30-9dd9-3853-2634572bd68b
+		summarizeBy: none
+		sourceColumn: SalesYear
+
+		annotation SummarizationSetBy = Automatic
+
+	column Brand
+		dataType: string
+		lineageTag: c8ee5417-3a23-f449-eb97-f17fe526b587
+		summarizeBy: none
+		sourceColumn: Brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column UnitsSold
+		dataType: int64
+		formatString: #,0
+		lineageTag: 74ca1ad4-ae05-e555-d28e-1478308352f5
+		summarizeBy: none
+		sourceColumn: UnitsSold
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v06_PctStackedColumn_MarketShare = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v06_PctStackedColumn_MarketShare"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

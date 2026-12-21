@@ -1,0 +1,61 @@
+table v02_StackedColumn_Headcount
+	lineageTag: e3f50a83-f46c-9151-eef8-ff51b552060f
+
+	measure Headcount = COUNTROWS ( v02_StackedColumn_Headcount )
+		formatString: #,0
+		lineageTag: fb0b7c1c-3f61-1ab3-d31a-d81744dd6f21
+
+	column Id
+		dataType: int64
+		formatString: 0
+		lineageTag: 2d69394b-e84c-36eb-5999-bcc80f68de78
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column EmployeeNo
+		dataType: int64
+		formatString: 0
+		lineageTag: e912bdb0-4f99-3572-bded-94098c879257
+		summarizeBy: none
+		sourceColumn: EmployeeNo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Department
+		dataType: string
+		lineageTag: fa1316da-3ab4-bf69-0941-801c4cbd2394
+		summarizeBy: none
+		sourceColumn: Department
+
+		annotation SummarizationSetBy = Automatic
+
+	column Grade
+		dataType: string
+		sortByColumn: GradeOrder
+		lineageTag: d6a3f688-96f3-18ac-17ba-e63ed528246f
+		summarizeBy: none
+		sourceColumn: Grade
+
+		annotation SummarizationSetBy = Automatic
+
+	column GradeOrder
+		dataType: int64
+		formatString: 0
+		lineageTag: cd13b7cf-e081-1edc-8b74-b1a13aec3538
+		summarizeBy: none
+		sourceColumn: GradeOrder
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v02_StackedColumn_Headcount = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v02_StackedColumn_Headcount"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,48 @@
+table v14_Waterfall_ProfitBridge
+	lineageTag: 85096d79-6adc-d20f-048b-83ef54c5196f
+
+	measure 'Total Amount' = SUM ( v14_Waterfall_ProfitBridge[Amount] )
+		formatString: "£"#,0;-"£"#,0
+		lineageTag: 99abb413-1db8-9c19-9f12-9e57a38594fa
+
+	measure 'Net Profit' = CALCULATE ( [Total Amount], REMOVEFILTERS ( v14_Waterfall_ProfitBridge ) )
+		formatString: "£"#,0;-"£"#,0
+		lineageTag: 910427a5-f986-d8bc-f4fc-55d44850db32
+
+	column StepOrder
+		dataType: int64
+		formatString: 0
+		lineageTag: cc228910-2167-2c3b-f01e-ed78903838ab
+		summarizeBy: none
+		sourceColumn: StepOrder
+
+		annotation SummarizationSetBy = Automatic
+
+	column Step
+		dataType: string
+		sortByColumn: StepOrder
+		lineageTag: 54cc94ec-59e0-02e5-05a1-2bf3c4543b74
+		summarizeBy: none
+		sourceColumn: Step
+
+		annotation SummarizationSetBy = Automatic
+
+	column Amount
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 00bfa1a6-367a-a3b4-2b2c-9b92dd7d2700
+		summarizeBy: none
+		sourceColumn: Amount
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v14_Waterfall_ProfitBridge = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v14_Waterfall_ProfitBridge"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

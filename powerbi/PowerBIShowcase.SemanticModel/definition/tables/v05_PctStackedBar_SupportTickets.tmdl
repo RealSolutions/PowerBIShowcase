@@ -1,0 +1,65 @@
+table v05_PctStackedBar_SupportTickets
+	lineageTag: c681cc65-efb8-9a43-6e64-db9c1dd5eedb
+
+	measure Tickets = COUNTROWS ( v05_PctStackedBar_SupportTickets )
+		formatString: #,0
+		lineageTag: c9103c05-f526-1c30-7fef-1689b7f2f9fa
+
+	measure 'Share of Product Tickets' = DIVIDE ( [Tickets], CALCULATE ( [Tickets], REMOVEFILTERS ( v05_PctStackedBar_SupportTickets[Priority], v05_PctStackedBar_SupportTickets[PriorityOrder] ) ) )
+		formatString: 0.0%
+		lineageTag: 5dcd83cf-8a32-7311-a912-ff1a0adb7cd1
+
+	column TicketId
+		dataType: int64
+		formatString: 0
+		lineageTag: 87a08a93-acb2-dc80-043c-752b7083e6c3
+		summarizeBy: none
+		sourceColumn: TicketId
+
+		annotation SummarizationSetBy = Automatic
+
+	column Product
+		dataType: string
+		lineageTag: 09189df7-12ba-3acf-d4fd-bb55940f4130
+		summarizeBy: none
+		sourceColumn: Product
+
+		annotation SummarizationSetBy = Automatic
+
+	column Priority
+		dataType: string
+		sortByColumn: PriorityOrder
+		lineageTag: 3cc15518-8811-a8e7-2e1d-b0dfe47b9e29
+		summarizeBy: none
+		sourceColumn: Priority
+
+		annotation SummarizationSetBy = Automatic
+
+	column PriorityOrder
+		dataType: int64
+		formatString: 0
+		lineageTag: bf077c89-5e2c-edec-9325-646056565608
+		summarizeBy: none
+		sourceColumn: PriorityOrder
+
+		annotation SummarizationSetBy = Automatic
+
+	column OpenedOn
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 0a625fc2-c54c-2dcb-37b6-1f3afda7e997
+		summarizeBy: none
+		sourceColumn: OpenedOn
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v05_PctStackedBar_SupportTickets = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v05_PctStackedBar_SupportTickets"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

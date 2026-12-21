@@ -1,0 +1,73 @@
+table v25_Slicer_Sales
+	lineageTag: f3b83150-27ce-5cda-85dd-a2937201151c
+
+	measure 'Total Sales' = SUM ( v25_Slicer_Sales[Sales] )
+		formatString: "£"#,0
+		lineageTag: e5262728-fc7c-d2e0-30bc-5e5a7c5a2655
+
+	measure 'Quantity Sold' = SUM ( v25_Slicer_Sales[Quantity] )
+		formatString: #,0
+		lineageTag: b2f4e7e4-735d-1021-2e99-4d7c6f1772af
+
+	column SaleId
+		dataType: int64
+		formatString: 0
+		lineageTag: f75c29b8-fb0e-688b-dda1-4e3acd449b27
+		summarizeBy: none
+		sourceColumn: SaleId
+
+		annotation SummarizationSetBy = Automatic
+
+	column SaleDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 8d96c277-114d-b454-a52b-fbd884b1335d
+		summarizeBy: none
+		sourceColumn: SaleDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: c4098a75-d728-df07-cd97-f67aa88bf914
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column Product
+		dataType: string
+		lineageTag: 9352d4b5-84a4-34c3-4e49-06bd9fefd221
+		summarizeBy: none
+		sourceColumn: Product
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quantity
+		dataType: int64
+		formatString: #,0
+		lineageTag: 552833d5-b8fd-bed0-9561-f71a8a9c5e9e
+		summarizeBy: none
+		sourceColumn: Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e90c9b0b-2a6b-a229-d41b-ba225f40618f
+		summarizeBy: none
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v25_Slicer_Sales = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v25_Slicer_Sales"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

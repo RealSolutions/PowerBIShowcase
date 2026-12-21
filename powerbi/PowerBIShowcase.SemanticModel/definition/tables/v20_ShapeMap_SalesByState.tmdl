@@ -1,0 +1,43 @@
+table v20_ShapeMap_SalesByState
+	lineageTag: 01b025d9-f02e-ab32-e858-f23b33beab25
+
+	measure 'Total Sales' = SUM ( v20_ShapeMap_SalesByState[Sales] )
+		formatString: "£"#,0
+		lineageTag: 12a81939-98ea-f211-f969-dfa2d7ad8357
+
+	column StateCode
+		dataType: string
+		lineageTag: 5dfe9b24-c3aa-06cf-c15e-16d907aab5cc
+		summarizeBy: none
+		sourceColumn: StateCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column StateName
+		dataType: string
+		dataCategory: StateOrProvince
+		lineageTag: 1dca4e6f-c485-0afd-3480-50cc3819c936
+		summarizeBy: none
+		sourceColumn: StateName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0dfec873-0f8d-aa50-7e66-91a60465f4fa
+		summarizeBy: none
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v20_ShapeMap_SalesByState = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v20_ShapeMap_SalesByState"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

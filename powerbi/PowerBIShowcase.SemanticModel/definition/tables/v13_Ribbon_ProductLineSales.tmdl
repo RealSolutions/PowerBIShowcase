@@ -1,0 +1,55 @@
+table v13_Ribbon_ProductLineSales
+	lineageTag: 08415745-b84b-538f-5603-0bffcdd9fa4d
+
+	measure 'Total Sales' = SUM ( v13_Ribbon_ProductLineSales[Sales] )
+		formatString: "£"#,0
+		lineageTag: 976394fc-d6cb-c979-7668-8aaf48508b4f
+
+	measure 'Sales Rank' = IF ( HASONEVALUE ( v13_Ribbon_ProductLineSales[ProductLine] ), RANKX ( ALLSELECTED ( v13_Ribbon_ProductLineSales[ProductLine] ), [Total Sales] ) )
+		formatString: 0
+		lineageTag: 44caa9e8-f908-499b-d5a0-07a3aa518818
+
+	column Id
+		dataType: int64
+		formatString: 0
+		lineageTag: 53d40ee0-44f0-bde1-df94-5e0dc6dcf165
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: string
+		lineageTag: 255db748-4901-a708-170b-6275f691539f
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductLine
+		dataType: string
+		lineageTag: 1f8a5bd1-d5ec-2baa-9af0-54ad2cc3ca79
+		summarizeBy: none
+		sourceColumn: ProductLine
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 17fe3eae-98f1-3358-ca92-4f54101bada2
+		summarizeBy: none
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v13_Ribbon_ProductLineSales = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v13_Ribbon_ProductLineSales"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table

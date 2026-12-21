@@ -1,0 +1,61 @@
+table v32_ButtonSlicer_SeasonalSales
+	lineageTag: 24ad49b3-3559-01b9-b95d-61b8bc63501d
+
+	measure 'Total Sales' = SUM ( v32_ButtonSlicer_SeasonalSales[Sales] )
+		formatString: "£"#,0
+		lineageTag: e4d458f0-9189-43a7-0e76-7b8ebdcc7d75
+
+	column Id
+		dataType: int64
+		formatString: 0
+		lineageTag: 3653458f-f8ff-17d3-cb64-d8032064551d
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column Season
+		dataType: string
+		sortByColumn: SeasonOrder
+		lineageTag: 3bc66ee8-b63c-4fa0-89af-47ee9bb985fa
+		summarizeBy: none
+		sourceColumn: Season
+
+		annotation SummarizationSetBy = Automatic
+
+	column SeasonOrder
+		dataType: int64
+		formatString: 0
+		lineageTag: 2d405a45-4cb6-8d1d-1602-f2066f94bd21
+		summarizeBy: none
+		sourceColumn: SeasonOrder
+
+		annotation SummarizationSetBy = Automatic
+
+	column Product
+		dataType: string
+		lineageTag: 3b43c3f3-7fdb-6835-9836-a146a03dd18b
+		summarizeBy: none
+		sourceColumn: Product
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 688b19cd-9c4f-5e34-bec2-5a6325b9d80b
+		summarizeBy: none
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+	partition v32_ButtonSlicer_SeasonalSales = m
+		mode: import
+		source =
+				let
+					Source = Sql.Database(SqlServer, SqlDatabase),
+					Data = Source{[Schema="dbo", Item="v32_ButtonSlicer_SeasonalSales"]}[Data]
+				in
+					Data
+
+	annotation PBI_ResultType = Table
