@@ -13,25 +13,6 @@
     "visualType": "azureMap",
     "query": {
       "queryState": {
-        "Category": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "v21_AzureMap_StoreLocations"
-                    }
-                  },
-                  "Property": "City"
-                }
-              },
-              "queryRef": "v21_AzureMap_StoreLocations.City",
-              "nativeQueryRef": "City",
-              "active": true
-            }
-          ]
-        },
         "Series": {
           "projections": [
             {

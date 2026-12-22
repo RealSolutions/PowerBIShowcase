@@ -227,15 +227,15 @@ page({ no: 20, title: 'Shape map', visual: 'Shape map', sql: '20_ShapeMap.sql', 
   manual: 'Preview visual: turn on File > Options > Preview features > "Shape map visual", restart Desktop. Default map is USA states; load a custom TopoJSON (e.g. UK counties) under Map settings.',
   measures: [[V20, 'Total Sales', `SUM ( ${V20}[Sales] )`, '"£"#,0']],
   wells: ['Location: StateName (data category: State or Province)', 'Color saturation: [Total Sales]', 'Map settings: USA: States (default)'],
-  visuals: (b) => [['main', b, chart('shapeMap', { Category: [col(V20, 'StateName')], Y: [msr(V20, 'Total Sales')] }, 'Sales by US state', { noAxes: true })]],
+  visuals: (b) => [['main', b, chart('shapeMap', { Category: [col(V20, 'StateName')], Value: [msr(V20, 'Total Sales')] }, 'Sales by US state', { noAxes: true })]],
 });
 const V21 = T(21, 'AzureMap_StoreLocations');
 page({ no: 21, title: 'Azure Maps', visual: 'Azure Maps', sql: '21_AzureMaps.sql', tables: [V21],
   useFor: 'Plot points (bubbles) by latitude/longitude or place name, with layers such as heat maps and traffic.',
   manual: 'Needs internet and the tenant setting "Use Azure Maps visual" allowed by your admin; Desktop may ask you to accept the Azure Maps terms the first time.',
   measures: [[V21, 'Store Sales', `SUM ( ${V21}[AnnualSales] )`, '"£"#,0']],
-  wells: ['Location: City', 'Latitude: Latitude', 'Longitude: Longitude', 'Size: [Store Sales]', 'Legend: StoreFormat'],
-  visuals: (b) => [['main', b, chart('azureMap', { Category: [col(V21, 'City')], Series: [col(V21, 'StoreFormat')], Y: [col(V21, 'Latitude')], X: [col(V21, 'Longitude')], Size: [msr(V21, 'Store Sales')] }, 'UK stores by annual sales', { noAxes: true })]],
+  wells: ['Latitude: Latitude', 'Longitude: Longitude', 'Size: [Store Sales]', 'Legend: StoreFormat', 'Location left empty: Azure Maps uses EITHER a place name OR latitude/longitude'],
+  visuals: (b) => [['main', b, chart('azureMap', { Series: [col(V21, 'StoreFormat')], Y: [col(V21, 'Latitude')], X: [col(V21, 'Longitude')], Size: [msr(V21, 'Store Sales')] }, 'UK stores by annual sales', { noAxes: true })]],
 });
 
 // ---- 22-24 single numbers
@@ -358,7 +358,7 @@ page({ no: 32, title: 'Button slicer', visual: 'Button slicer', sql: '32_ButtonS
   useFor: 'A few choices shown as large, styled buttons/tiles: great for touch screens and landing pages.',
   measures: [[V32, 'Total Sales', `SUM ( ${V32}[Sales] )`, '"£"#,0']],
   wells: ['Button slicer Field: Season (sorted by SeasonOrder)', 'Chart: Product by [Total Sales]'],
-  visuals: (b) => [['slicer', { ...b, h: 110 }, { visualType: 'advancedSlicerVisual', query: { queryState: { Values: projs([col(V32, 'Season')], true) } }, visualContainerObjects: titleObj('Pick a season') }],
+  visuals: (b) => [['slicer', { ...b, h: 110 }, { visualType: 'advancedSlicerVisual', query: { queryState: { Values: projs([col(V32, 'Season')], true) } }, objects: { value: [{ properties: { show: lit('true'), fontColor: colour('#0F1B2D'), fontSize: lit('14D'), horizontalAlignment: str('center') } }], layout: [{ properties: { orientation: lit('2D'), maxTiles: lit('4D') } }] }, visualContainerObjects: titleObj('Pick a season') }],
                    ['chart', { ...b, y: b.y + 122, h: b.h - 122 }, chart('clusteredBarChart', { Category: [col(V32, 'Product')], Y: [msr(V32, 'Total Sales')] }, 'Sales by product', { sortBy: msr(V32, 'Total Sales'), dir: 'Descending', labels: true })]],
 });
 const V33 = T(33, 'ListSlicer_StoreSales');
