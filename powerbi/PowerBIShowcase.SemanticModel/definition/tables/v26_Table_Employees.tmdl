@@ -79,3 +79,4 @@ table v26_Table_Employees
 					Data
 
 	annotation PBI_ResultType = Table
+

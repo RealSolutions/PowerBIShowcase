@@ -63,3 +63,4 @@ table v23_Card_Orders
 					Data
 
 	annotation PBI_ResultType = Table
+

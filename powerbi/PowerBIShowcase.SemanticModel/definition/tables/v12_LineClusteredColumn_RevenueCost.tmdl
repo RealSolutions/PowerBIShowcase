@@ -50,3 +50,4 @@ table v12_LineClusteredColumn_RevenueCost
 					Data
 
 	annotation PBI_ResultType = Table
+

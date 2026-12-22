@@ -58,3 +58,4 @@ table v01_StackedBar_SalesByRegion
 					Data
 
 	annotation PBI_ResultType = Table
+

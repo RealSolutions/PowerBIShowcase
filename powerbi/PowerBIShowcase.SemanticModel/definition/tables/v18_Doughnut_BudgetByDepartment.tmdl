@@ -32,3 +32,4 @@ table v18_Doughnut_BudgetByDepartment
 					Data
 
 	annotation PBI_ResultType = Table
+

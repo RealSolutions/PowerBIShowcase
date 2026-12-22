@@ -43,3 +43,4 @@ table v07_Line_WebsiteVisits
 					Data
 
 	annotation PBI_ResultType = Table
+

@@ -49,3 +49,4 @@ table v22_Gauge_MonthlySales
 					Data
 
 	annotation PBI_ResultType = Table
+

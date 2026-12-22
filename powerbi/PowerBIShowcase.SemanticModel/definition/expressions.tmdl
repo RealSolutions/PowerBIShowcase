@@ -7,3 +7,4 @@ expression SqlDatabase = "PowerBIShowcase" meta [IsParameterQuery=true, Type="Te
 	lineageTag: 94dcac01-4c26-64f0-5834-26af98db8f65
 
 	annotation PBI_ResultType = Text
+

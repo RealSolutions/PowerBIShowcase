@@ -69,3 +69,4 @@ table v30_Narrative_MonthlySales
 					Data
 
 	annotation PBI_ResultType = Table
+

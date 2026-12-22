@@ -1,1 +1,1208 @@
 cultureInfo en-GB
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "v01_stackedbar_salesbyregion.total_sales_01": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v01_StackedBar_SalesByRegion",
+			          "ConceptualProperty": "Total Sales (01)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Sales": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v02_stackedcolumn_headcount.headcount_02": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v02_StackedColumn_Headcount",
+			          "ConceptualProperty": "Headcount (02)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Headcount": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v03_clusteredbar_surveyscores.average_score_03": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v03_ClusteredBar_SurveyScores",
+			          "ConceptualProperty": "Average Score (03)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Average Score": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v04_clusteredcolumn_quarterlyrevenue.total_revenue_04": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v04_ClusteredColumn_QuarterlyRevenue",
+			          "ConceptualProperty": "Total Revenue (04)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Revenue": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v05_pctstackedbar_supporttickets.tickets_05": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v05_PctStackedBar_SupportTickets",
+			          "ConceptualProperty": "Tickets (05)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Tickets": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v05_pctstackedbar_supporttickets.share_of_product_tickets_05": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v05_PctStackedBar_SupportTickets",
+			          "ConceptualProperty": "Share of Product Tickets (05)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Share of Product Tickets": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v06_pctstackedcolumn_marketshare.units_sold_06": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v06_PctStackedColumn_MarketShare",
+			          "ConceptualProperty": "Units Sold (06)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Units Sold": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v06_pctstackedcolumn_marketshare.market_share_06": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v06_PctStackedColumn_MarketShare",
+			          "ConceptualProperty": "Market Share (06)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Market Share": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v07_line_websitevisits.total_visits_07": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v07_Line_WebsiteVisits",
+			          "ConceptualProperty": "Total Visits (07)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Visits": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v07_line_websitevisits.visits_7_day_avg_07": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v07_Line_WebsiteVisits",
+			          "ConceptualProperty": "Visits 7 Day Avg (07)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Visits 7 Day Avg": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v08_area_solaroutput.cumulative_output_mwh_08": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v08_Area_SolarOutput",
+			          "ConceptualProperty": "Cumulative Output MWh (08)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Cumulative Output MWh": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v08_area_solaroutput.output_mwh_08": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v08_Area_SolarOutput",
+			          "ConceptualProperty": "Output MWh (08)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Output MWh": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v09_stackedarea_energymix.generation_gwh_09": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v09_StackedArea_EnergyMix",
+			          "ConceptualProperty": "Generation GWh (09)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Generation GWh": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v10_pctstackedarea_devicetraffic.total_sessions_10": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v10_PctStackedArea_DeviceTraffic",
+			          "ConceptualProperty": "Total Sessions (10)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Sessions": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v10_pctstackedarea_devicetraffic.share_of_sessions_10": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v10_PctStackedArea_DeviceTraffic",
+			          "ConceptualProperty": "Share of Sessions (10)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Share of Sessions": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v11_linestackedcolumn_sales.actual_sales_11": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v11_LineStackedColumn_Sales",
+			          "ConceptualProperty": "Actual Sales (11)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Actual Sales": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v11_linestackedcolumn_sales.sales_target_11": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v11_LineStackedColumn_Sales",
+			          "ConceptualProperty": "Sales Target (11)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Sales Target": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v11_linestackedcolumn_sales.variance_to_target_11": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v11_LineStackedColumn_Sales",
+			          "ConceptualProperty": "Variance to Target (11)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Variance to Target": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v12_lineclusteredcolumn_revenuecost.total_revenue_12": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v12_LineClusteredColumn_RevenueCost",
+			          "ConceptualProperty": "Total Revenue (12)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Revenue": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v12_lineclusteredcolumn_revenuecost.total_cost_12": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v12_LineClusteredColumn_RevenueCost",
+			          "ConceptualProperty": "Total Cost (12)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Cost": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v12_lineclusteredcolumn_revenuecost.gross_margin__12": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v12_LineClusteredColumn_RevenueCost",
+			          "ConceptualProperty": "Gross Margin % (12)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Gross Margin %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v13_ribbon_productlinesales.total_sales_13": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v13_Ribbon_ProductLineSales",
+			          "ConceptualProperty": "Total Sales (13)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Sales": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v13_ribbon_productlinesales.sales_rank_13": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v13_Ribbon_ProductLineSales",
+			          "ConceptualProperty": "Sales Rank (13)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Sales Rank": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v14_waterfall_profitbridge.total_amount_14": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v14_Waterfall_ProfitBridge",
+			          "ConceptualProperty": "Total Amount (14)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Amount": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v15_funnel_salespipeline.opportunities_reaching_stage_15": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v15_Funnel_SalesPipeline",
+			          "ConceptualProperty": "Opportunities Reaching Stage (15)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Opportunities Reaching Stage": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v15_funnel_salespipeline.conversion_from_lead_15": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v15_Funnel_SalesPipeline",
+			          "ConceptualProperty": "Conversion from Lead (15)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Conversion from Lead": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v16_scatter_storeperformance.floor_space_sqm_16": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v16_Scatter_StorePerformance",
+			          "ConceptualProperty": "Floor Space sqm (16)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Floor Space sqm": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v16_scatter_storeperformance.annual_sales_16": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v16_Scatter_StorePerformance",
+			          "ConceptualProperty": "Annual Sales (16)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Annual Sales": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v16_scatter_storeperformance.total_staff_16": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v16_Scatter_StorePerformance",
+			          "ConceptualProperty": "Total Staff (16)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Staff": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v16_scatter_storeperformance.sales_per_sqm_16": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v16_Scatter_StorePerformance",
+			          "ConceptualProperty": "Sales per sqm (16)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Sales per sqm": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v17_pie_expenseclaims.claimed_amount_17": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v17_Pie_ExpenseClaims",
+			          "ConceptualProperty": "Claimed Amount (17)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Claimed Amount": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v18_doughnut_budgetbydepartment.total_budget_18": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v18_Doughnut_BudgetByDepartment",
+			          "ConceptualProperty": "Total Budget (18)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Budget": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v19_treemap_productsales.total_sales_19": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v19_Treemap_ProductSales",
+			          "ConceptualProperty": "Total Sales (19)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Sales": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v20_shapemap_salesbystate.total_sales_20": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v20_ShapeMap_SalesByState",
+			          "ConceptualProperty": "Total Sales (20)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Sales": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v21_azuremap_storelocations.store_sales_21": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v21_AzureMap_StoreLocations",
+			          "ConceptualProperty": "Store Sales (21)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Store Sales": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v22_gauge_monthlysales.sales_to_date_22": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v22_Gauge_MonthlySales",
+			          "ConceptualProperty": "Sales To Date (22)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Sales To Date": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v22_gauge_monthlysales.gauge_min_22": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v22_Gauge_MonthlySales",
+			          "ConceptualProperty": "Gauge Min (22)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Gauge Min": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v22_gauge_monthlysales.gauge_max_22": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v22_Gauge_MonthlySales",
+			          "ConceptualProperty": "Gauge Max (22)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Gauge Max": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v22_gauge_monthlysales.sales_target_22": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v22_Gauge_MonthlySales",
+			          "ConceptualProperty": "Sales Target (22)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Sales Target": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v22_gauge_monthlysales.of_target_22": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v22_Gauge_MonthlySales",
+			          "ConceptualProperty": "% of Target (22)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% of Target": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v23_card_orders.total_revenue_23": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v23_Card_Orders",
+			          "ConceptualProperty": "Total Revenue (23)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Revenue": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v23_card_orders.order_count_23": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v23_Card_Orders",
+			          "ConceptualProperty": "Order Count (23)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Order Count": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v23_card_orders.average_order_value_23": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v23_Card_Orders",
+			          "ConceptualProperty": "Average Order Value (23)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Average Order Value": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v23_card_orders.distinct_customers_23": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v23_Card_Orders",
+			          "ConceptualProperty": "Distinct Customers (23)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Distinct Customers": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v24_kpi_monthlyrevenue.total_revenue_24": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v24_KPI_MonthlyRevenue",
+			          "ConceptualProperty": "Total Revenue (24)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Revenue": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v24_kpi_monthlyrevenue.revenue_goal_24": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v24_KPI_MonthlyRevenue",
+			          "ConceptualProperty": "Revenue Goal (24)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Revenue Goal": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v25_slicer_sales.total_sales_25": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v25_Slicer_Sales",
+			          "ConceptualProperty": "Total Sales (25)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Sales": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v27_matrix_sales.total_sales_27": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v27_Matrix_Sales",
+			          "ConceptualProperty": "Total Sales (27)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Sales": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v27_matrix_sales.of_grand_total_27": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v27_Matrix_Sales",
+			          "ConceptualProperty": "% of Grand Total (27)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% of Grand Total": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v29_decomptree_sales.total_sales_29": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v29_DecompTree_Sales",
+			          "ConceptualProperty": "Total Sales (29)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Sales": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v30_narrative_monthlysales.total_sales_30": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v30_Narrative_MonthlySales",
+			          "ConceptualProperty": "Total Sales (30)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Sales": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v30_narrative_monthlysales.sales_narrative_30": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v30_Narrative_MonthlySales",
+			          "ConceptualProperty": "Sales Narrative (30)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Sales Narrative": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v32_buttonslicer_seasonalsales.total_sales_32": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v32_ButtonSlicer_SeasonalSales",
+			          "ConceptualProperty": "Total Sales (32)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Sales": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v33_listslicer_storesales.total_sales_33": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v33_ListSlicer_StoreSales",
+			          "ConceptualProperty": "Total Sales (33)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Total Sales": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v35_image_productratings.rating_stars_35": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v35_Image_ProductRatings",
+			          "ConceptualProperty": "Rating Stars (35)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Rating Stars": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v35_image_productratings.average_rating_35": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v35_Image_ProductRatings",
+			          "ConceptualProperty": "Average Rating (35)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Average Rating": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v35_image_productratings.reviews_35": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v35_Image_ProductRatings",
+			          "ConceptualProperty": "Reviews (35)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Reviews": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

@@ -12,10 +12,10 @@ table v15_Funnel_Stage
 
 	column Stage
 		dataType: string
-		sortByColumn: StageOrder
 		lineageTag: b7378b5f-8c77-e159-4661-dda480f3b188
 		summarizeBy: none
 		sourceColumn: Stage
+		sortByColumn: StageOrder
 
 		annotation SummarizationSetBy = Automatic
 
@@ -29,3 +29,4 @@ table v15_Funnel_Stage
 					Data
 
 	annotation PBI_ResultType = Table
+

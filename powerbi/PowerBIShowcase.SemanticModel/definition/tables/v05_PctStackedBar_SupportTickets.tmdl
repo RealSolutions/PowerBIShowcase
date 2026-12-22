@@ -28,10 +28,10 @@ table v05_PctStackedBar_SupportTickets
 
 	column Priority
 		dataType: string
-		sortByColumn: PriorityOrder
 		lineageTag: 3cc15518-8811-a8e7-2e1d-b0dfe47b9e29
 		summarizeBy: none
 		sourceColumn: Priority
+		sortByColumn: PriorityOrder
 
 		annotation SummarizationSetBy = Automatic
 
@@ -63,3 +63,4 @@ table v05_PctStackedBar_SupportTickets
 					Data
 
 	annotation PBI_ResultType = Table
+

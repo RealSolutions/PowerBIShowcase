@@ -53,3 +53,4 @@ table v13_Ribbon_ProductLineSales
 					Data
 
 	annotation PBI_ResultType = Table
+

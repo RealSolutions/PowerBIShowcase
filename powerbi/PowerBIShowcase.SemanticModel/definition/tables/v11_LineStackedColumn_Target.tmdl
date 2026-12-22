@@ -29,3 +29,4 @@ table v11_LineStackedColumn_Target
 					Data
 
 	annotation PBI_ResultType = Table
+

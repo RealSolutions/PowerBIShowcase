@@ -29,3 +29,4 @@ table v22_Gauge_Target
 					Data
 
 	annotation PBI_ResultType = Table
+

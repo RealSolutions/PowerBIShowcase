@@ -46,3 +46,4 @@ table v24_KPI_MonthlyRevenue
 					Data
 
 	annotation PBI_ResultType = Table
+

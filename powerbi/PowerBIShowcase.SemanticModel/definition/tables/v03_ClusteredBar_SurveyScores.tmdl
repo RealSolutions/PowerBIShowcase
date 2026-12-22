@@ -62,3 +62,4 @@ table v03_ClusteredBar_SurveyScores
 					Data
 
 	annotation PBI_ResultType = Table
+

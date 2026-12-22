@@ -50,3 +50,4 @@ table v17_Pie_ExpenseClaims
 					Data
 
 	annotation PBI_ResultType = Table
+

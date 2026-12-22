@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.0.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.5.0/schema.json",
   "themeCollection": {
     "customTheme": {
       "name": "ShowcaseTheme.json",
       "reportVersionAtImport": {
-        "visual": "2.4.0",
-        "page": "2.0.0",
-        "report": "3.0.0"
+        "visual": "2.16.0",
+        "report": "3.5.0",
+        "page": "2.4.0"
       },
       "type": "RegisteredResources"
     }
@@ -17,14 +17,14 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "ShowcaseTheme.json",
-          "path": "ShowcaseTheme.json",
-          "type": "CustomTheme"
-        },
-        {
           "name": "ShowcaseLogo.png",
           "path": "ShowcaseLogo.png",
           "type": "Image"
+        },
+        {
+          "name": "ShowcaseTheme.json",
+          "path": "ShowcaseTheme.json",
+          "type": "CustomTheme"
         }
       ]
     }
@@ -34,5 +34,6 @@
     "defaultDrillFilterOtherVisuals": true,
     "allowChangeFilterTypes": true,
     "useEnhancedTooltips": true
-  }
+  },
+  "linguisticSchemaSyncVersion": 2
 }

@@ -40,3 +40,4 @@ table v08_Area_SolarOutput
 					Data
 
 	annotation PBI_ResultType = Table
+

@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "main",
   "position": {
     "x": 16,
@@ -50,44 +50,6 @@
             }
           ]
         },
-        "X": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "v16_Scatter_StorePerformance"
-                    }
-                  },
-                  "Property": "Floor Space sqm (16)"
-                }
-              },
-              "queryRef": "v16_Scatter_StorePerformance.Floor Space sqm (16)",
-              "nativeQueryRef": "Floor Space sqm (16)",
-              "displayName": "Floor Space sqm"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "v16_Scatter_StorePerformance"
-                    }
-                  },
-                  "Property": "Annual Sales (16)"
-                }
-              },
-              "queryRef": "v16_Scatter_StorePerformance.Annual Sales (16)",
-              "nativeQueryRef": "Annual Sales (16)",
-              "displayName": "Annual Sales"
-            }
-          ]
-        },
         "Size": {
           "projections": [
             {
@@ -123,6 +85,45 @@
               "queryRef": "v16_Scatter_StorePerformance.Sales per sqm (16)",
               "nativeQueryRef": "Sales per sqm (16)",
               "displayName": "Sales per sqm"
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v16_Scatter_StorePerformance"
+                    }
+                  },
+                  "Property": "Floor Space sqm (16)"
+                }
+              },
+              "queryRef": "v16_Scatter_StorePerformance.Floor Space sqm (16)",
+              "nativeQueryRef": "Floor Space sqm (16)",
+              "active": true,
+              "displayName": "Floor Space sqm"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "v16_Scatter_StorePerformance"
+                    }
+                  },
+                  "Property": "Annual Sales (16)"
+                }
+              },
+              "queryRef": "v16_Scatter_StorePerformance.Annual Sales (16)",
+              "nativeQueryRef": "Annual Sales (16)",
+              "displayName": "Annual Sales"
             }
           ]
         }

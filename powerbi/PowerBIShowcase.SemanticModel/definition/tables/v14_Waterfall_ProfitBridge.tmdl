@@ -20,10 +20,10 @@ table v14_Waterfall_ProfitBridge
 
 	column Step
 		dataType: string
-		sortByColumn: StepOrder
 		lineageTag: 54cc94ec-59e0-02e5-05a1-2bf3c4543b74
 		summarizeBy: none
 		sourceColumn: Step
+		sortByColumn: StepOrder
 
 		annotation SummarizationSetBy = Automatic
 
@@ -46,3 +46,4 @@ table v14_Waterfall_ProfitBridge
 					Data
 
 	annotation PBI_ResultType = Table
+

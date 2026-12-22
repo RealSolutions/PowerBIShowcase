@@ -58,3 +58,4 @@ table v11_LineStackedColumn_Sales
 					Data
 
 	annotation PBI_ResultType = Table
+

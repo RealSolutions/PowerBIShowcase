@@ -15,8 +15,8 @@ table v20_ShapeMap_SalesByState
 
 	column StateName
 		dataType: string
-		dataCategory: StateOrProvince
 		lineageTag: 1dca4e6f-c485-0afd-3480-50cc3819c936
+		dataCategory: StateOrProvince
 		summarizeBy: none
 		sourceColumn: StateName
 
@@ -41,3 +41,4 @@ table v20_ShapeMap_SalesByState
 					Data
 
 	annotation PBI_ResultType = Table
+

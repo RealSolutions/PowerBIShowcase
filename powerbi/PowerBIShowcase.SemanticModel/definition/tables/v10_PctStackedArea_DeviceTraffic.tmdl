@@ -54,3 +54,4 @@ table v10_PctStackedArea_DeviceTraffic
 					Data
 
 	annotation PBI_ResultType = Table
+

@@ -57,3 +57,4 @@ table v15_Funnel_SalesPipeline
 					Data
 
 	annotation PBI_ResultType = Table
+

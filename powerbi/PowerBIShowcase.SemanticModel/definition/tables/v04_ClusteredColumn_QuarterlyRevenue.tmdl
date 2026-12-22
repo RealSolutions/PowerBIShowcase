@@ -49,3 +49,4 @@ table v04_ClusteredColumn_QuarterlyRevenue
 					Data
 
 	annotation PBI_ResultType = Table
+

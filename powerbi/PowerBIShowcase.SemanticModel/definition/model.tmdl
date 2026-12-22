@@ -10,6 +10,8 @@ annotation __PBI_TimeIntelligenceEnabled = 0
 
 annotation PBI_QueryOrder = ["SqlServer","SqlDatabase","v00_Contents_VisualCatalogue","v01_StackedBar_SalesByRegion","v02_StackedColumn_Headcount","v03_ClusteredBar_SurveyScores","v04_ClusteredColumn_QuarterlyRevenue","v05_PctStackedBar_SupportTickets","v06_PctStackedColumn_MarketShare","v07_Line_WebsiteVisits","v08_Area_SolarOutput","v09_StackedArea_EnergyMix","v10_PctStackedArea_DeviceTraffic","v11_LineStackedColumn_Month","v11_LineStackedColumn_Sales","v11_LineStackedColumn_Target","v12_LineClusteredColumn_RevenueCost","v13_Ribbon_ProductLineSales","v14_Waterfall_ProfitBridge","v15_Funnel_Stage","v15_Funnel_SalesPipeline","v16_Scatter_StorePerformance","v17_Pie_ExpenseClaims","v18_Doughnut_BudgetByDepartment","v19_Treemap_ProductSales","v20_ShapeMap_SalesByState","v21_AzureMap_StoreLocations","v22_Gauge_MonthlySales","v22_Gauge_Target","v23_Card_Orders","v24_KPI_MonthlyRevenue","v25_Slicer_Sales","v26_Table_Employees","v27_Matrix_Sales","v28_KeyInfluencers_CustomerChurn","v29_DecompTree_Sales","v30_Narrative_MonthlySales","v31_Paginated_InvoiceReport","v32_ButtonSlicer_SeasonalSales","v33_ListSlicer_StoreSales","v34_InputSlicer_Customers","v35_Image_ProductRatings","v36_ArcGIS_Incidents","v37_PowerApps_CustomerFeedback","v38_PowerAutomate_OverdueInvoices"]
 
+annotation PBI_ProTooling = ["DevMode"]
+
 ref table v00_Contents_VisualCatalogue
 ref table v01_StackedBar_SalesByRegion
 ref table v02_StackedColumn_Headcount
@@ -53,3 +55,6 @@ ref table v35_Image_ProductRatings
 ref table v36_ArcGIS_Incidents
 ref table v37_PowerApps_CustomerFeedback
 ref table v38_PowerAutomate_OverdueInvoices
+
+ref cultureInfo en-GB
+

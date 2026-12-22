@@ -96,3 +96,4 @@ table v31_Paginated_InvoiceReport
 					Data
 
 	annotation PBI_ResultType = Table
+

@@ -16,8 +16,8 @@ table v36_ArcGIS_Incidents
 
 	column Town
 		dataType: string
-		dataCategory: City
 		lineageTag: 1c2a24c9-7bf9-9735-809b-fc524426df95
+		dataCategory: City
 		summarizeBy: none
 		sourceColumn: Town
 
@@ -26,8 +26,8 @@ table v36_ArcGIS_Incidents
 	column Latitude
 		dataType: double
 		formatString: 0.000000
-		dataCategory: Latitude
 		lineageTag: 60545294-67fb-6481-5856-0c3597ebe8da
+		dataCategory: Latitude
 		summarizeBy: none
 		sourceColumn: Latitude
 
@@ -36,8 +36,8 @@ table v36_ArcGIS_Incidents
 	column Longitude
 		dataType: double
 		formatString: 0.000000
-		dataCategory: Longitude
 		lineageTag: cf098e42-c221-ee21-61cc-6b3297762f08
+		dataCategory: Longitude
 		summarizeBy: none
 		sourceColumn: Longitude
 
@@ -70,3 +70,4 @@ table v36_ArcGIS_Incidents
 					Data
 
 	annotation PBI_ResultType = Table
+

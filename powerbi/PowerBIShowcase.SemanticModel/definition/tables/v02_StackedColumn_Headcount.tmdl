@@ -33,10 +33,10 @@ table v02_StackedColumn_Headcount
 
 	column Grade
 		dataType: string
-		sortByColumn: GradeOrder
 		lineageTag: d6a3f688-96f3-18ac-17ba-e63ed528246f
 		summarizeBy: none
 		sourceColumn: Grade
+		sortByColumn: GradeOrder
 
 		annotation SummarizationSetBy = Automatic
 
@@ -59,3 +59,4 @@ table v02_StackedColumn_Headcount
 					Data
 
 	annotation PBI_ResultType = Table
+

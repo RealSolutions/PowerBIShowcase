@@ -16,10 +16,10 @@ table v32_ButtonSlicer_SeasonalSales
 
 	column Season
 		dataType: string
-		sortByColumn: SeasonOrder
 		lineageTag: 3bc66ee8-b63c-4fa0-89af-47ee9bb985fa
 		summarizeBy: none
 		sourceColumn: Season
+		sortByColumn: SeasonOrder
 
 		annotation SummarizationSetBy = Automatic
 
@@ -59,3 +59,4 @@ table v32_ButtonSlicer_SeasonalSales
 					Data
 
 	annotation PBI_ResultType = Table
+

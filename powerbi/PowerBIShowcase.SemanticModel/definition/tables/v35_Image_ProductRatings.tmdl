@@ -21,8 +21,8 @@ table v35_Image_ProductRatings
 			RETURN
 				IF ( NOT ISBLANK ( Stars ),
 					"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='20'>" & Shapes & "</svg>" )
-		dataCategory: ImageUrl
 		lineageTag: c201e9f9-fe0a-a202-be3c-f49826d826b5
+		dataCategory: ImageUrl
 
 	column ReviewId
 		dataType: int64
@@ -60,3 +60,4 @@ table v35_Image_ProductRatings
 					Data
 
 	annotation PBI_ResultType = Table
+
